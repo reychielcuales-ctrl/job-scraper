@@ -1,11 +1,31 @@
 {
-  "generatedAt": "2026-11-28T06:43:33.433Z",
-  "count": 163,
+  "generatedAt": "2026-11-28T19:39:08.008Z",
+  "count": 168,
   "sources": {
-    "node": 113,
-    "jobspy": 50
+    "node": 114,
+    "jobspy": 54
   },
   "jobs": [
+    {
+      "title": "Senior Data Engineer",
+      "company": "Lemon.io",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
+      "source": "RemoteOK",
+      "date": "2026-11-27T13:32:52+00:00",
+      "tags": [
+        "engineer",
+        "dev",
+        "full time",
+        "python",
+        "git",
+        "architecture",
+        "sql",
+        "mongo",
+        "remote",
+        "remote work",
+        "apache"
+      ]
+    },
     {
       "title": "Support Operations Lead",
       "company": "Zip",
@@ -136,14 +156,6 @@
       "url": "https://weworkremotely.com/remote-jobs/appsierra-group-zoho-crm-developer",
       "source": "We Work Remotely",
       "date": "Thu, 05 Nov 2026 06:51:29 +0000",
-      "tags": []
-    },
-    {
-      "title": "HubSpot CRM Administrator",
-      "company": "talaint",
-      "url": "https://weworkremotely.com/remote-jobs/talaint-hubspot-crm-administrator",
-      "source": "We Work Remotely",
-      "date": "Thu, 29 Oct 2026 16:04:16 +0000",
       "tags": []
     },
     {
@@ -309,6 +321,138 @@
       ]
     },
     {
+      "title": "Virtual Assistant - Tampa",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/9bdcs6ZPvCGop3uLFzQejY/remote-virtual-assistant---tampa-in-tampa-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-30T02:36:13.745Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Jacksonville",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/ft1jqh2TgBmovwKqAVMo27/remote-virtual-assistant---jacksonville-in-jacksonville-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-30T02:32:01.600Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Cincinnati",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/b54uKYku7f3VrCgQsrYvvL/remote-virtual-assistant---cincinnati-in-cincinnati-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:33:34.718Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Indianapolis",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/dmYXVZyHhPd3rR61mfrRbW/remote-virtual-assistant---indianapolis-in-indianapolis-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:40:47.149Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Memphis",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/9NoqEK8Zy8TrCcso5GEfX6/remote-virtual-assistant---memphis-in-memphis-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-30T02:29:56.708Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Nashville",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/rSfeTSVQ25BKwED6wqCCWU/remote-virtual-assistant---nashville-in-nashville-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-30T02:29:55.413Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Pittsburgh",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/pdoQEXjwtpKuSufpnrBkX8/remote-virtual-assistant---pittsburgh-in-pittsburgh-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:37:43.558Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Cleveland",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/fd9vxyPP8DW21Cksi8pStm/remote-virtual-assistant---cleveland-in-cleveland-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:34:37.354Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - St. Louis",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/9EJrEazp7TAr8Baat81e2d/remote-virtual-assistant---st.-louis-in-st.-louis-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:36:43.081Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Oklahoma City",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/42N8BTETAhuHRhXrZjtvjr/remote-virtual-assistant---oklahoma-city-in-oklahoma-city-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-30T02:33:05.297Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Kansas City",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/3FpiP2cHbzEcYB8tuBYLZ7/remote-virtual-assistant---kansas-city-in-kansas-city-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:39:44.724Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - San Antonio",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/bUiozKEDrmYGKNGqBRKH55/remote-virtual-assistant---san-antonio-in-san-antonio-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:32:35.030Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
       "title": "Virtual Assistant - PDX Area",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/twJD1du2KjU2zNPtkckK5H/hybrid-virtual-assistant---pdx-area-in-portland-at-the-boutique-coo",
@@ -327,137 +471,6 @@
       "date": "2026-11-15T03:12:11.228Z",
       "tags": [
         "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/eu2YMD99GgtHbYRWEGu7hu/remote-virtual-assistant-in-albuquerque-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-15T03:12:10.565Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/pueTgRacwX8CCxw8M55XJs/remote-virtual-assistant-in-las-vegas-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-15T03:12:09.273Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/bs9K4mw48wTNnwREGsLNt5/remote-virtual-assistant-in-new-york-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-15T03:12:10.892Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/nwsjwfFjwAY1PLA3HufQpN/remote-virtual-assistant-in-newark-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-15T03:12:10.224Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/k9uu664QkTG6CDHr5qRUj1/remote-virtual-assistant-in-manchester-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-15T03:12:09.808Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant-Full time",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/jCYNRMimgzL3eeUqkHdGCQ/remote-virtual-assistant-full-time-in-manchester-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-17T05:22:35.495Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant-Full time",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/3EPpxS21MUcb6p9n3kWagz/remote-virtual-assistant-full-time-in-las-vegas-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-17T05:22:34.798Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant-Full time",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/h3xN91SFYmRoWUKvWuQF5w/remote-virtual-assistant-full-time-in-charlotte-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-17T05:22:37.576Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant-Full time",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/6AzN7Zk8ZBho1zT3GNysVg/remote-virtual-assistant-full-time-in-new-york-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-17T05:22:37.210Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant-Full time",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/kqnrXSo1XxMCs9rJZAZYR7/remote-virtual-assistant-full-time-in-albuquerque-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-17T05:22:36.519Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant-Full time",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/5TpLFxMpaMfnU4BYDVnWby/remote-virtual-assistant-full-time-in-newark-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-17T05:22:35.908Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "BookWithMel",
-      "url": "https://jobs.workable.com/view/xyLPkgRZcniNQe4AKpxc8b/remote-virtual-assistant-in-philippines-at-bookwithmel",
-      "source": "Workable",
-      "date": "2026-02-11T16:55:26.593Z",
-      "tags": [
         "Remote"
       ]
     },
@@ -562,6 +575,16 @@
       "date": "2026-11-11T15:34:59.150Z",
       "tags": [
         "Remote"
+      ]
+    },
+    {
+      "title": "T Support Specialist Senior Level",
+      "company": "KPM",
+      "url": "https://jobs.workable.com/view/6X6jwaUdMNGReuEnwsfHpH/t-support-specialist-senior-level-in-houston-at-kpm",
+      "source": "Workable",
+      "date": "2026-08-29T12:15:04.739Z",
+      "tags": [
+        "Houston, Texas, United States"
       ]
     },
     {
@@ -1150,6 +1173,14 @@
       ]
     },
     {
+      "title": "Remote Personal/Administrative Assistant",
+      "company": "M&M Machines",
+      "url": "https://www.indeed.com/viewjob?jk=8776f0580ba947e2",
+      "source": "JobSpy/indeed",
+      "date": "2026-11-28",
+      "tags": []
+    },
+    {
       "title": "Administrative Assistant - Remote: 2nd Shift Tuesday-Saturday",
       "company": "Pyramid Healthcare",
       "url": "https://www.indeed.com/viewjob?jk=52a50f3063233a92",
@@ -1159,18 +1190,42 @@
     },
     {
       "title": "Virtual Assistant",
-      "company": "Burjline Builders",
-      "url": "https://www.linkedin.com/jobs/view/4496011296",
+      "company": "klean chores co",
+      "url": "https://www.indeed.com/viewjob?jk=06598be84a5cb799",
+      "source": "JobSpy/indeed",
+      "date": "2026-11-22",
+      "tags": []
+    },
+    {
+      "title": "Senior Executive Assistant",
+      "company": "Veta Virtual",
+      "url": "https://www.linkedin.com/jobs/view/4461393365",
       "source": "JobSpy/linkedin",
       "date": "2026-11-28",
       "tags": []
     },
     {
-      "title": "Virtual Assistant | Full-Time",
-      "company": "Weltons",
-      "url": "https://www.linkedin.com/jobs/view/4495596264",
+      "title": "Senior Executive Assistant",
+      "company": "Veta Virtual",
+      "url": "https://www.linkedin.com/jobs/view/4461379671",
       "source": "JobSpy/linkedin",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
+      "tags": []
+    },
+    {
+      "title": "Personal Administrative Assistant",
+      "company": "Sideletter Law",
+      "url": "https://www.linkedin.com/jobs/view/4495380336",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-28",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant to CEO (Remote)",
+      "company": "Viva Talent",
+      "url": "https://www.linkedin.com/jobs/view/4496034559",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-28",
       "tags": []
     },
     {
@@ -1190,25 +1245,25 @@
       "tags": []
     },
     {
-      "title": "Senior Executive Assistant",
-      "company": "Veta Virtual",
-      "url": "https://www.linkedin.com/jobs/view/4461394261",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-27",
-      "tags": []
-    },
-    {
-      "title": "Senior Executive Assistant",
-      "company": "Veta Virtual",
-      "url": "https://www.linkedin.com/jobs/view/4461393368",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-27",
-      "tags": []
-    },
-    {
       "title": "Operations Executive: Virtual Assistant",
       "company": "The Virtual Guides (TVG)",
       "url": "https://www.linkedin.com/jobs/view/4494909940",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-25",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "Slash Staffing",
+      "url": "https://www.linkedin.com/jobs/view/4493083810",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-25",
+      "tags": []
+    },
+    {
+      "title": "Real Estate Virtual Assistant",
+      "company": "ClearDesk",
+      "url": "https://www.linkedin.com/jobs/view/4493428280",
       "source": "JobSpy/linkedin",
       "date": "2026-11-25",
       "tags": []
@@ -1246,9 +1301,25 @@
       "tags": []
     },
     {
+      "title": "Real Estate Administrative Assistant",
+      "company": "Paylow Staffing",
+      "url": "https://www.linkedin.com/jobs/view/4493683730",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-23",
+      "tags": []
+    },
+    {
       "title": "Executive Assistant",
       "company": "Accumulus Technologies",
       "url": "https://www.indeed.com/viewjob?jk=fbbb42c837d6b286",
+      "source": "JobSpy/indeed",
+      "date": "2026-11-25",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant, EVP & CDO",
+      "company": "OTIS",
+      "url": "https://www.indeed.com/viewjob?jk=725edc8c67e8644e",
       "source": "JobSpy/indeed",
       "date": "2026-11-25",
       "tags": []
@@ -1270,25 +1341,17 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant, EVP & CDO",
-      "company": "OTIS",
-      "url": "https://www.indeed.com/viewjob?jk=725edc8c67e8644e",
+      "title": "Sr. Executive Assistant to Chief Medical Officer, The Cigna Group",
+      "company": "The Cigna Group",
+      "url": "https://www.indeed.com/viewjob?jk=40411591b95e211b",
       "source": "JobSpy/indeed",
-      "date": "2026-11-25",
+      "date": "2026-11-24",
       "tags": []
     },
     {
       "title": "Executive Assistant",
       "company": "The Heartland Roadshow",
       "url": "https://www.indeed.com/viewjob?jk=c22625c360edb1a6",
-      "source": "JobSpy/indeed",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "title": "Sr. Executive Assistant to Chief Medical Officer, The Cigna Group",
-      "company": "The Cigna Group",
-      "url": "https://www.indeed.com/viewjob?jk=40411591b95e211b",
       "source": "JobSpy/indeed",
       "date": "2026-11-24",
       "tags": []
@@ -1310,19 +1373,27 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant",
-      "company": "Kennametal",
-      "url": "https://www.indeed.com/viewjob?jk=2306fbc9a400dc5d",
-      "source": "JobSpy/indeed",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
       "title": "Real Estate Executive Assistant",
       "company": "Fair Share Property Solutions",
       "url": "https://www.indeed.com/viewjob?jk=da90ee12081d61bc",
       "source": "JobSpy/indeed",
       "date": "2026-11-22",
+      "tags": []
+    },
+    {
+      "title": "Executive assistant to director",
+      "company": "Neuraleap Group",
+      "url": "https://www.linkedin.com/jobs/view/4495363749",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-28",
+      "tags": []
+    },
+    {
+      "title": "Executive assistant to Director",
+      "company": "Neuraleap Group",
+      "url": "https://www.linkedin.com/jobs/view/4495354913",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-28",
       "tags": []
     },
     {
@@ -1342,9 +1413,9 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant",
-      "company": "D-Table Analytics",
-      "url": "https://www.linkedin.com/jobs/view/4493814653",
+      "title": "EXECUTIVE ASSISTANT | GLOBAL TECH GROUP",
+      "company": "PAN & COMPANY | HEADHUNTER",
+      "url": "https://www.linkedin.com/jobs/view/4495081498",
       "source": "JobSpy/linkedin",
       "date": "2026-11-27",
       "tags": []
@@ -1371,14 +1442,6 @@
       "url": "https://www.linkedin.com/jobs/view/4491505720",
       "source": "JobSpy/linkedin",
       "date": "2026-11-26",
-      "tags": []
-    },
-    {
-      "title": "Executive & Administrative Assistant",
-      "company": "Zepcruit",
-      "url": "https://www.linkedin.com/jobs/view/4494600856",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-25",
       "tags": []
     },
     {
@@ -1422,27 +1485,19 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant to SVP/MD - Capital Markets",
-      "company": "CIBC",
-      "url": "https://www.linkedin.com/jobs/view/4441608608",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-21",
-      "tags": []
-    },
-    {
-      "title": "Senior Executive Assistant to Officer",
-      "company": "Global Payments Inc.",
-      "url": "https://www.linkedin.com/jobs/view/4485624328",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-21",
-      "tags": []
-    },
-    {
       "title": "Regional Property Manager",
       "company": "Encore Property Management",
       "url": "https://www.indeed.com/viewjob?jk=d2c8dc0ad3f8e7a3",
       "source": "JobSpy/indeed",
       "date": "2026-11-27",
+      "tags": []
+    },
+    {
+      "title": "AI Automation Analyst",
+      "company": "OpenLoop",
+      "url": "https://www.linkedin.com/jobs/view/4461368119",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-28",
       "tags": []
     },
     {
@@ -1478,6 +1533,22 @@
       "tags": []
     },
     {
+      "title": "AI Automation Developer",
+      "company": "Ivy Partners",
+      "url": "https://www.linkedin.com/jobs/view/4493626450",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-23",
+      "tags": []
+    },
+    {
+      "title": "AI Automation Lead",
+      "company": "WELLSTAR Technologies",
+      "url": "https://www.linkedin.com/jobs/view/4493616434",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-23",
+      "tags": []
+    },
+    {
       "title": "Marketing Automation Specialist",
       "company": "enrollmentFUEL",
       "url": "https://www.indeed.com/viewjob?jk=fdd5c588f0aa1b91",
@@ -1486,17 +1557,17 @@
       "tags": []
     },
     {
-      "title": "Process Automation Engineer",
-      "company": "Fortress Information Security",
-      "url": "https://www.indeed.com/viewjob?jk=fc136ec5e1ecf410",
+      "title": "AI Automation Platform Reliability Engineer",
+      "company": "The Baer Group",
+      "url": "https://www.indeed.com/viewjob?jk=1a78e6e531689b78",
       "source": "JobSpy/indeed",
       "date": "2026-11-25",
       "tags": []
     },
     {
-      "title": "AI Automation Platform Reliability Engineer",
-      "company": "The Baer Group",
-      "url": "https://www.indeed.com/viewjob?jk=1a78e6e531689b78",
+      "title": "Process Automation Engineer",
+      "company": "Fortress Information Security",
+      "url": "https://www.indeed.com/viewjob?jk=fc136ec5e1ecf410",
       "source": "JobSpy/indeed",
       "date": "2026-11-25",
       "tags": []
@@ -1518,14 +1589,6 @@
       "tags": []
     },
     {
-      "title": "Automation Engineer",
-      "company": "Dijital Team",
-      "url": "https://www.linkedin.com/jobs/view/4495061517",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-27",
-      "tags": []
-    },
-    {
       "title": "Power Platform Automation Engineer",
       "company": "SILVARE",
       "url": "https://www.linkedin.com/jobs/view/4486169236",
@@ -1537,14 +1600,6 @@
       "title": "Process Automation Engineer",
       "company": "Fortress Information Security",
       "url": "https://www.linkedin.com/jobs/view/4494749031",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "title": "AI & Automation Engineer - Full Remote",
-      "company": "Michael Page",
-      "url": "https://www.linkedin.com/jobs/view/4493019849",
       "source": "JobSpy/linkedin",
       "date": "2026-11-24",
       "tags": []

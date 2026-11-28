@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-11-28T06:43:08.246Z",
-  "count": 113,
+  "generatedAt": "2026-11-28T19:38:40.460Z",
+  "count": 114,
   "jobs": [
+    {
+      "title": "Senior Data Engineer",
+      "company": "Lemon.io",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
+      "source": "RemoteOK",
+      "date": "2026-11-27T13:32:52+00:00",
+      "tags": [
+        "engineer",
+        "dev",
+        "full time",
+        "python",
+        "git",
+        "architecture",
+        "sql",
+        "mongo",
+        "remote",
+        "remote work",
+        "apache"
+      ]
+    },
     {
       "title": "Support Operations Lead",
       "company": "Zip",
@@ -132,14 +152,6 @@
       "url": "https://weworkremotely.com/remote-jobs/appsierra-group-zoho-crm-developer",
       "source": "We Work Remotely",
       "date": "Thu, 05 Nov 2026 06:51:29 +0000",
-      "tags": []
-    },
-    {
-      "title": "HubSpot CRM Administrator",
-      "company": "talaint",
-      "url": "https://weworkremotely.com/remote-jobs/talaint-hubspot-crm-administrator",
-      "source": "We Work Remotely",
-      "date": "Thu, 29 Oct 2026 16:04:16 +0000",
       "tags": []
     },
     {
@@ -305,6 +317,138 @@
       ]
     },
     {
+      "title": "Virtual Assistant - Tampa",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/9bdcs6ZPvCGop3uLFzQejY/remote-virtual-assistant---tampa-in-tampa-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-30T02:36:13.745Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Jacksonville",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/ft1jqh2TgBmovwKqAVMo27/remote-virtual-assistant---jacksonville-in-jacksonville-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-30T02:32:01.600Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Cincinnati",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/b54uKYku7f3VrCgQsrYvvL/remote-virtual-assistant---cincinnati-in-cincinnati-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:33:34.718Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Indianapolis",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/dmYXVZyHhPd3rR61mfrRbW/remote-virtual-assistant---indianapolis-in-indianapolis-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:40:47.149Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Memphis",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/9NoqEK8Zy8TrCcso5GEfX6/remote-virtual-assistant---memphis-in-memphis-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-30T02:29:56.708Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Nashville",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/rSfeTSVQ25BKwED6wqCCWU/remote-virtual-assistant---nashville-in-nashville-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-30T02:29:55.413Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Pittsburgh",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/pdoQEXjwtpKuSufpnrBkX8/remote-virtual-assistant---pittsburgh-in-pittsburgh-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:37:43.558Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Cleveland",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/fd9vxyPP8DW21Cksi8pStm/remote-virtual-assistant---cleveland-in-cleveland-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:34:37.354Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - St. Louis",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/9EJrEazp7TAr8Baat81e2d/remote-virtual-assistant---st.-louis-in-st.-louis-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:36:43.081Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Oklahoma City",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/42N8BTETAhuHRhXrZjtvjr/remote-virtual-assistant---oklahoma-city-in-oklahoma-city-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-30T02:33:05.297Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Kansas City",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/3FpiP2cHbzEcYB8tuBYLZ7/remote-virtual-assistant---kansas-city-in-kansas-city-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:39:44.724Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - San Antonio",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/bUiozKEDrmYGKNGqBRKH55/remote-virtual-assistant---san-antonio-in-san-antonio-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:32:35.030Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
       "title": "Virtual Assistant - PDX Area",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/twJD1du2KjU2zNPtkckK5H/hybrid-virtual-assistant---pdx-area-in-portland-at-the-boutique-coo",
@@ -323,137 +467,6 @@
       "date": "2026-11-15T03:12:11.228Z",
       "tags": [
         "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/eu2YMD99GgtHbYRWEGu7hu/remote-virtual-assistant-in-albuquerque-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-15T03:12:10.565Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/pueTgRacwX8CCxw8M55XJs/remote-virtual-assistant-in-las-vegas-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-15T03:12:09.273Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/bs9K4mw48wTNnwREGsLNt5/remote-virtual-assistant-in-new-york-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-15T03:12:10.892Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/nwsjwfFjwAY1PLA3HufQpN/remote-virtual-assistant-in-newark-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-15T03:12:10.224Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/k9uu664QkTG6CDHr5qRUj1/remote-virtual-assistant-in-manchester-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-15T03:12:09.808Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant-Full time",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/jCYNRMimgzL3eeUqkHdGCQ/remote-virtual-assistant-full-time-in-manchester-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-17T05:22:35.495Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant-Full time",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/3EPpxS21MUcb6p9n3kWagz/remote-virtual-assistant-full-time-in-las-vegas-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-17T05:22:34.798Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant-Full time",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/h3xN91SFYmRoWUKvWuQF5w/remote-virtual-assistant-full-time-in-charlotte-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-17T05:22:37.576Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant-Full time",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/6AzN7Zk8ZBho1zT3GNysVg/remote-virtual-assistant-full-time-in-new-york-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-17T05:22:37.210Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant-Full time",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/kqnrXSo1XxMCs9rJZAZYR7/remote-virtual-assistant-full-time-in-albuquerque-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-17T05:22:36.519Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant-Full time",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/5TpLFxMpaMfnU4BYDVnWby/remote-virtual-assistant-full-time-in-newark-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-17T05:22:35.908Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "BookWithMel",
-      "url": "https://jobs.workable.com/view/xyLPkgRZcniNQe4AKpxc8b/remote-virtual-assistant-in-philippines-at-bookwithmel",
-      "source": "Workable",
-      "date": "2026-02-11T16:55:26.593Z",
-      "tags": [
         "Remote"
       ]
     },
@@ -558,6 +571,16 @@
       "date": "2026-11-11T15:34:59.150Z",
       "tags": [
         "Remote"
+      ]
+    },
+    {
+      "title": "T Support Specialist Senior Level",
+      "company": "KPM",
+      "url": "https://jobs.workable.com/view/6X6jwaUdMNGReuEnwsfHpH/t-support-specialist-senior-level-in-houston-at-kpm",
+      "source": "Workable",
+      "date": "2026-08-29T12:15:04.739Z",
+      "tags": [
+        "Houston, Texas, United States"
       ]
     },
     {
