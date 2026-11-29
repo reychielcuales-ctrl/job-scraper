@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T06:02:30.222Z",
-  "count": 159,
+  "generatedAt": "2026-11-29T20:01:45.577Z",
+  "count": 174,
   "sources": {
-    "node": 117,
-    "jobspy": 42
+    "node": 118,
+    "jobspy": 56
   },
   "jobs": [
     {
@@ -57,24 +57,42 @@
       ]
     },
     {
-      "title": "Lifecycle Marketing Automation Specialist",
-      "company": "PadSplit",
-      "url": "https://jobicy.com/jobs/151881-lifecycle-marketing-automation-specialist",
+      "title": "Executive Assistant - C-suite",
+      "company": "Rithum",
+      "url": "https://jobicy.com/jobs/164825-executive-assistant-c-suite",
       "source": "Jobicy",
-      "date": "2026-11-29T03:01:27+00:00",
+      "date": "2026-11-29T09:20:52+00:00",
       "tags": [
-        "Marketing & Sales"
+        "Admin & Virtual Assistance"
       ]
     },
     {
-      "title": "Forward Deployed Product Manager - AI Agent (EMEA)",
-      "company": "Cresta",
-      "url": "https://jobicy.com/jobs/151832-forward-deployed-product-manager-ai-agent-emea",
+      "title": "Staff Software Engineer, AI Automation and Workflows",
+      "company": "AppOmni",
+      "url": "https://jobicy.com/jobs/164821-staff-software-engineer-ai-automation-and-workflows",
       "source": "Jobicy",
-      "date": "2026-11-29T03:00:23+00:00",
+      "date": "2026-11-29T09:20:22+00:00",
       "tags": [
-        "Product & Operations"
+        "Software Engineering"
       ]
+    },
+    {
+      "title": "Sr. Compliance Analyst",
+      "company": "Lemonade",
+      "url": "https://jobicy.com/jobs/164789-sr-compliance-analyst-2",
+      "source": "Jobicy",
+      "date": "2026-11-29T06:10:22+00:00",
+      "tags": [
+        "Legal & Compliance"
+      ]
+    },
+    {
+      "title": "Resident Solutions Architect",
+      "company": "Glean",
+      "url": "https://weworkremotely.com/remote-jobs/glean-resident-solutions-architect",
+      "source": "We Work Remotely",
+      "date": "Sun, 29 Nov 2026 06:03:23 +0000",
+      "tags": []
     },
     {
       "title": "Implementation Architect",
@@ -1064,23 +1082,23 @@
     {
       "title": "AI Workflow Engineer/Automation Architect",
       "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/xkHhxvB3BCg3ZnFyZkjoCG/hybrid-ai-workflow-engineer%2Fautomation-architect-in-dallas-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:51:56.805Z",
-      "tags": [
-        "Full-time",
-        "Dallas, Texas, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
       "url": "https://jobs.workable.com/view/fScP3SsqnpDGPcAcXfGuQp/hybrid-ai-workflow-engineer%2Fautomation-architect-in-oakland-at-modern-family-law",
       "source": "Workable",
       "date": "2026-11-12T20:52:07.121Z",
       "tags": [
         "Full-time",
         "Oakland, California, United States"
+      ]
+    },
+    {
+      "title": "AI Workflow Engineer/Automation Architect",
+      "company": "Modern Family Law",
+      "url": "https://jobs.workable.com/view/xkHhxvB3BCg3ZnFyZkjoCG/hybrid-ai-workflow-engineer%2Fautomation-architect-in-dallas-at-modern-family-law",
+      "source": "Workable",
+      "date": "2026-11-12T20:51:56.805Z",
+      "tags": [
+        "Full-time",
+        "Dallas, Texas, United States"
       ]
     },
     {
@@ -1193,16 +1211,6 @@
       ]
     },
     {
-      "title": "IT Support Manager",
-      "company": "Rayzone Group",
-      "url": "https://jobs.workable.com/view/7BroQShCxMZBGUsyxjjcGA/it-support-manager-in-tel-aviv-yafo-at-rayzone-group",
-      "source": "Workable",
-      "date": "2026-11-26T10:14:35.359Z",
-      "tags": [
-        "Tel Aviv-Yafo, Tel Aviv District, Israel"
-      ]
-    },
-    {
       "title": "Remote Personal/Administrative Assistant",
       "company": "M&M Machines",
       "url": "https://www.indeed.com/viewjob?jk=8776f0580ba947e2",
@@ -1219,17 +1227,89 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant",
-      "company": "Accumulus Technologies",
-      "url": "https://www.indeed.com/viewjob?jk=fbbb42c837d6b286",
-      "source": "JobSpy/indeed",
+      "title": "Senior Executive Assistant",
+      "company": "Veta Virtual",
+      "url": "https://www.linkedin.com/jobs/view/4461373745",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-29",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant – Remote Staffing",
+      "company": "Virtustant",
+      "url": "https://www.linkedin.com/jobs/view/4494290418",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-29",
+      "tags": []
+    },
+    {
+      "title": "Administrative Assistant",
+      "company": "ALIEN GEMZ CALLS || دعونا إعادة صنع التاريخ 🇹🇷 ™",
+      "url": "https://www.linkedin.com/jobs/view/4494276511",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-29",
+      "tags": []
+    },
+    {
+      "title": "Senior Executive Assistant",
+      "company": "Veta Virtual",
+      "url": "https://www.linkedin.com/jobs/view/4461393365",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-28",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "RealPR Ltd",
+      "url": "https://www.linkedin.com/jobs/view/4495597346",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-27",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "RealPR Ltd",
+      "url": "https://www.linkedin.com/jobs/view/4495598334",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-27",
+      "tags": []
+    },
+    {
+      "title": "Operations Executive: Virtual Assistant",
+      "company": "The Virtual Guides (TVG)",
+      "url": "https://www.linkedin.com/jobs/view/4494909940",
+      "source": "JobSpy/linkedin",
       "date": "2026-11-25",
       "tags": []
     },
     {
-      "title": "Executive Assistant, EVP & CDO",
-      "company": "OTIS",
-      "url": "https://www.indeed.com/viewjob?jk=725edc8c67e8644e",
+      "title": "Virtual Assistant: Be the Right Hand of Europe’s Top Founders 🤝",
+      "company": "Donna Pro",
+      "url": "https://www.linkedin.com/jobs/view/4493989435",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-24",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant: Be the Right Hand of Europe’s Top Founders 🤝",
+      "company": "Donna Pro",
+      "url": "https://www.linkedin.com/jobs/view/4493998194",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-24",
+      "tags": []
+    },
+    {
+      "title": "Virtual assistant",
+      "company": "none",
+      "url": "https://www.linkedin.com/jobs/view/4493100252",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-24",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "Accumulus Technologies",
+      "url": "https://www.indeed.com/viewjob?jk=fbbb42c837d6b286",
       "source": "JobSpy/indeed",
       "date": "2026-11-25",
       "tags": []
@@ -1246,6 +1326,14 @@
       "title": "Executive Assistant - CEO & COO",
       "company": "doctronic",
       "url": "https://www.indeed.com/viewjob?jk=e5c1b627c0b2904e",
+      "source": "JobSpy/indeed",
+      "date": "2026-11-25",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant, EVP & CDO",
+      "company": "OTIS",
+      "url": "https://www.indeed.com/viewjob?jk=725edc8c67e8644e",
       "source": "JobSpy/indeed",
       "date": "2026-11-25",
       "tags": []
@@ -1280,14 +1368,6 @@
       "url": "https://www.indeed.com/viewjob?jk=d59d3954431bb535",
       "source": "JobSpy/indeed",
       "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "title": "Real Estate Executive Assistant",
-      "company": "Fair Share Property Solutions",
-      "url": "https://www.indeed.com/viewjob?jk=da90ee12081d61bc",
-      "source": "JobSpy/indeed",
-      "date": "2026-11-22",
       "tags": []
     },
     {
@@ -1326,14 +1406,6 @@
       "title": "Executive Assistant to Chief Product Officer",
       "company": "The Washington Post",
       "url": "https://www.linkedin.com/jobs/view/4488079571",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-27",
-      "tags": []
-    },
-    {
-      "title": "EXECUTIVE ASSISTANT | GLOBAL TECH GROUP",
-      "company": "PAN & COMPANY | HEADHUNTER",
-      "url": "https://www.linkedin.com/jobs/view/4495081498",
       "source": "JobSpy/linkedin",
       "date": "2026-11-27",
       "tags": []
@@ -1444,6 +1516,22 @@
     },
     {
       "title": "Property Manager",
+      "company": "J.C. Hart Company, Inc.",
+      "url": "https://www.linkedin.com/jobs/view/4493437635",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-25",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "HomeServices of America",
+      "url": "https://www.linkedin.com/jobs/view/4494929561",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-25",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
       "company": "KW PROPERTY MANAGEMENT AND CONSULTING",
       "url": "https://www.linkedin.com/jobs/view/4494390824",
       "source": "JobSpy/linkedin",
@@ -1464,6 +1552,78 @@
       "url": "https://www.linkedin.com/jobs/view/4494717474",
       "source": "JobSpy/linkedin",
       "date": "2026-11-24",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Apartment Management Consultants",
+      "url": "https://www.linkedin.com/jobs/view/4494421344",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-24",
+      "tags": []
+    },
+    {
+      "title": "Property Manager - Durham Park",
+      "company": "Pegasus Residential",
+      "url": "https://www.linkedin.com/jobs/view/4493926935",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-24",
+      "tags": []
+    },
+    {
+      "title": "AI & Process Automation Engineer (Agents, Automation & Digitalisation)",
+      "company": "Zurich Insurance",
+      "url": "https://www.linkedin.com/jobs/view/4435258633",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-29",
+      "tags": []
+    },
+    {
+      "title": "AI Automation Engineer",
+      "company": "Deraah Trading Company",
+      "url": "https://www.linkedin.com/jobs/view/4494286073",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-29",
+      "tags": []
+    },
+    {
+      "title": "AI Automation Analyst",
+      "company": "OpenLoop",
+      "url": "https://www.linkedin.com/jobs/view/4461368119",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-28",
+      "tags": []
+    },
+    {
+      "title": "AI and Automation Specialist",
+      "company": "Hitachi Vantara",
+      "url": "https://www.linkedin.com/jobs/view/4487261117",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-26",
+      "tags": []
+    },
+    {
+      "title": "AI Automation Engineer",
+      "company": "WELL Health Technologies Corp. (TSX: WELL)",
+      "url": "https://www.linkedin.com/jobs/view/4494095359",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-24",
+      "tags": []
+    },
+    {
+      "title": "AI & Automation Engineer (entry level)",
+      "company": "Taptap Digital",
+      "url": "https://www.linkedin.com/jobs/view/4493042349",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-24",
+      "tags": []
+    },
+    {
+      "title": "Marketing Automation Specialist",
+      "company": "enrollmentFUEL",
+      "url": "https://www.indeed.com/viewjob?jk=fdd5c588f0aa1b91",
+      "source": "JobSpy/indeed",
+      "date": "2026-11-26",
       "tags": []
     },
     {
@@ -1496,46 +1656,6 @@
       "url": "https://www.indeed.com/viewjob?jk=ca15a2d3e6d11928",
       "source": "JobSpy/indeed",
       "date": "2026-11-23",
-      "tags": []
-    },
-    {
-      "title": "AI Automation Analyst",
-      "company": "OpenLoop",
-      "url": "https://www.linkedin.com/jobs/view/4461368119",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-28",
-      "tags": []
-    },
-    {
-      "title": "Automation Engineer",
-      "company": "Dijital Team",
-      "url": "https://www.linkedin.com/jobs/view/4495061517",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-27",
-      "tags": []
-    },
-    {
-      "title": "Power Platform Automation Engineer",
-      "company": "SILVARE",
-      "url": "https://www.linkedin.com/jobs/view/4486169236",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-25",
-      "tags": []
-    },
-    {
-      "title": "Process Automation Engineer",
-      "company": "Fortress Information Security",
-      "url": "https://www.linkedin.com/jobs/view/4494749031",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-24",
-      "tags": []
-    },
-    {
-      "title": "AI & Automation Engineer - Full Remote",
-      "company": "Michael Page",
-      "url": "https://www.linkedin.com/jobs/view/4493019849",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-24",
       "tags": []
     }
   ]
