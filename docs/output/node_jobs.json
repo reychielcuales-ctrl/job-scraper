@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-11-28T19:38:40.460Z",
-  "count": 114,
+  "generatedAt": "2026-11-29T06:02:11.979Z",
+  "count": 117,
   "jobs": [
+    {
+      "title": "Talent Operations Specialist",
+      "company": "TRM Labs",
+      "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242",
+      "source": "RemoteOK",
+      "date": "2026-11-28T03:00:48+00:00",
+      "tags": [
+        "exec"
+      ]
+    },
     {
       "title": "Senior Data Engineer",
       "company": "Lemon.io",
@@ -40,6 +50,26 @@
       "date": "2026-11-26T07:00:16+00:00",
       "tags": [
         "programming"
+      ]
+    },
+    {
+      "title": "Lifecycle Marketing Automation Specialist",
+      "company": "PadSplit",
+      "url": "https://jobicy.com/jobs/151881-lifecycle-marketing-automation-specialist",
+      "source": "Jobicy",
+      "date": "2026-11-29T03:01:27+00:00",
+      "tags": [
+        "Marketing & Sales"
+      ]
+    },
+    {
+      "title": "Forward Deployed Product Manager - AI Agent (EMEA)",
+      "company": "Cresta",
+      "url": "https://jobicy.com/jobs/151832-forward-deployed-product-manager-ai-agent-emea",
+      "source": "Jobicy",
+      "date": "2026-11-29T03:00:23+00:00",
+      "tags": [
+        "Product & Operations"
       ]
     },
     {
