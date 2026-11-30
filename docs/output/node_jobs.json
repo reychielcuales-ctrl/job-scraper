@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:01:25.541Z",
+  "generatedAt": "2026-11-30T06:43:26.917Z",
   "count": 118,
   "jobs": [
     {
@@ -53,33 +53,23 @@
       ]
     },
     {
-      "title": "Executive Assistant - C-suite",
-      "company": "Rithum",
-      "url": "https://jobicy.com/jobs/164825-executive-assistant-c-suite",
+      "title": "Technical Partnerships Manager",
+      "company": "Apaleo",
+      "url": "https://jobicy.com/jobs/157964-technical-partnerships-manager",
       "source": "Jobicy",
-      "date": "2026-11-29T09:20:52+00:00",
+      "date": "2026-11-30T03:35:14+00:00",
       "tags": [
-        "Admin & Virtual Assistance"
+        "Technical Support"
       ]
     },
     {
-      "title": "Staff Software Engineer, AI Automation and Workflows",
-      "company": "AppOmni",
-      "url": "https://jobicy.com/jobs/164821-staff-software-engineer-ai-automation-and-workflows",
+      "title": "Senior Backend Engineer, Platform (f/m/d)",
+      "company": "Apaleo",
+      "url": "https://jobicy.com/jobs/157956-senior-backend-engineer-platform-f-m-d",
       "source": "Jobicy",
-      "date": "2026-11-29T09:20:22+00:00",
+      "date": "2026-11-30T03:30:36+00:00",
       "tags": [
-        "Software Engineering"
-      ]
-    },
-    {
-      "title": "Sr. Compliance Analyst",
-      "company": "Lemonade",
-      "url": "https://jobicy.com/jobs/164789-sr-compliance-analyst-2",
-      "source": "Jobicy",
-      "date": "2026-11-29T06:10:22+00:00",
-      "tags": [
-        "Legal & Compliance"
+        "DevOps & Infrastructure"
       ]
     },
     {
@@ -299,72 +289,6 @@
       "tags": []
     },
     {
-      "title": "Virtual Assistant",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/nRbmrPNnvT7JCakaT4AkjZ/remote-virtual-assistant-in-newark-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-19T09:15:42.877Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/tzjzgvgos3Mih21yNXm8TC/remote-virtual-assistant-in-manchester-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-19T09:15:42.489Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/mr9axbmPtE1w5bHmQozsFe/remote-virtual-assistant-in-las-vegas-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-19T09:15:42.072Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/n7EL1EeGvDg1VMhvvGnESU/remote-virtual-assistant-in-charlotte-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-19T09:15:43.940Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/qJqR2JEXe9rpNxGjqLTa68/remote-virtual-assistant-in-new-york-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-19T09:15:43.566Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "DLN Consulting Group",
-      "url": "https://jobs.workable.com/view/wBqTB6dATxQMdAVy4eMbSy/remote-virtual-assistant-in-albuquerque-at-dln-consulting-group",
-      "source": "Workable",
-      "date": "2026-11-19T09:15:43.239Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
       "title": "Virtual Assistant - Tampa",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/9bdcs6ZPvCGop3uLFzQejY/remote-virtual-assistant---tampa-in-tampa-at-the-boutique-coo",
@@ -493,6 +417,72 @@
       "date": "2026-08-29T17:32:35.030Z",
       "tags": [
         "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "DLN Consulting Group",
+      "url": "https://jobs.workable.com/view/nRbmrPNnvT7JCakaT4AkjZ/remote-virtual-assistant-in-newark-at-dln-consulting-group",
+      "source": "Workable",
+      "date": "2026-11-19T09:15:42.877Z",
+      "tags": [
+        "Full-time",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "DLN Consulting Group",
+      "url": "https://jobs.workable.com/view/tzjzgvgos3Mih21yNXm8TC/remote-virtual-assistant-in-manchester-at-dln-consulting-group",
+      "source": "Workable",
+      "date": "2026-11-19T09:15:42.489Z",
+      "tags": [
+        "Full-time",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "DLN Consulting Group",
+      "url": "https://jobs.workable.com/view/mr9axbmPtE1w5bHmQozsFe/remote-virtual-assistant-in-las-vegas-at-dln-consulting-group",
+      "source": "Workable",
+      "date": "2026-11-19T09:15:42.072Z",
+      "tags": [
+        "Full-time",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "DLN Consulting Group",
+      "url": "https://jobs.workable.com/view/n7EL1EeGvDg1VMhvvGnESU/remote-virtual-assistant-in-charlotte-at-dln-consulting-group",
+      "source": "Workable",
+      "date": "2026-11-19T09:15:43.940Z",
+      "tags": [
+        "Full-time",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "DLN Consulting Group",
+      "url": "https://jobs.workable.com/view/qJqR2JEXe9rpNxGjqLTa68/remote-virtual-assistant-in-new-york-at-dln-consulting-group",
+      "source": "Workable",
+      "date": "2026-11-19T09:15:43.566Z",
+      "tags": [
+        "Full-time",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "DLN Consulting Group",
+      "url": "https://jobs.workable.com/view/wBqTB6dATxQMdAVy4eMbSy/remote-virtual-assistant-in-albuquerque-at-dln-consulting-group",
+      "source": "Workable",
+      "date": "2026-11-19T09:15:43.239Z",
+      "tags": [
+        "Full-time",
         "Remote"
       ]
     },
@@ -1010,6 +1000,17 @@
       ]
     },
     {
+      "title": "QA Automation specialist",
+      "company": "Tecsys Inc.",
+      "url": "https://jobs.workable.com/view/my5dHtyWm94yi5DaVd85Kr/hybrid-qa-automation-specialist-in-montreal-at-tecsys-inc.",
+      "source": "Workable",
+      "date": "2026-11-30T03:36:33.320Z",
+      "tags": [
+        "Full-time",
+        "Montreal, Quebec, Canada"
+      ]
+    },
+    {
       "title": "Freelance - M&A Deal Sourcing & AI Automation Specialist - Remote",
       "company": "The People Group",
       "url": "https://jobs.workable.com/view/meAHfhR3YTVubtPzshA93j/freelance---m%26a-deal-sourcing-%26-ai-automation-specialist---remote-in-philippines-at-the-people-group",
@@ -1078,23 +1079,23 @@
     {
       "title": "AI Workflow Engineer/Automation Architect",
       "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/fScP3SsqnpDGPcAcXfGuQp/hybrid-ai-workflow-engineer%2Fautomation-architect-in-oakland-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:52:07.121Z",
-      "tags": [
-        "Full-time",
-        "Oakland, California, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
       "url": "https://jobs.workable.com/view/xkHhxvB3BCg3ZnFyZkjoCG/hybrid-ai-workflow-engineer%2Fautomation-architect-in-dallas-at-modern-family-law",
       "source": "Workable",
       "date": "2026-11-12T20:51:56.805Z",
       "tags": [
         "Full-time",
         "Dallas, Texas, United States"
+      ]
+    },
+    {
+      "title": "AI Workflow Engineer/Automation Architect",
+      "company": "Modern Family Law",
+      "url": "https://jobs.workable.com/view/fScP3SsqnpDGPcAcXfGuQp/hybrid-ai-workflow-engineer%2Fautomation-architect-in-oakland-at-modern-family-law",
+      "source": "Workable",
+      "date": "2026-11-12T20:52:07.121Z",
+      "tags": [
+        "Full-time",
+        "Oakland, California, United States"
       ]
     },
     {
