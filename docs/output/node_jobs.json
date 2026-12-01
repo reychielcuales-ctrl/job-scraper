@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T06:43:26.917Z",
-  "count": 118,
+  "generatedAt": "2026-12-01T01:18:53.001Z",
+  "count": 113,
   "jobs": [
     {
       "title": "Talent Operations Specialist",
@@ -50,26 +50,6 @@
       "date": "2026-11-26T07:00:16+00:00",
       "tags": [
         "programming"
-      ]
-    },
-    {
-      "title": "Technical Partnerships Manager",
-      "company": "Apaleo",
-      "url": "https://jobicy.com/jobs/157964-technical-partnerships-manager",
-      "source": "Jobicy",
-      "date": "2026-11-30T03:35:14+00:00",
-      "tags": [
-        "Technical Support"
-      ]
-    },
-    {
-      "title": "Senior Backend Engineer, Platform (f/m/d)",
-      "company": "Apaleo",
-      "url": "https://jobicy.com/jobs/157956-senior-backend-engineer-platform-f-m-d",
-      "source": "Jobicy",
-      "date": "2026-11-30T03:30:36+00:00",
-      "tags": [
-        "DevOps & Infrastructure"
       ]
     },
     {
@@ -421,6 +401,17 @@
       ]
     },
     {
+      "title": "Virtual Assistant - PDX Area",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/twJD1du2KjU2zNPtkckK5H/hybrid-virtual-assistant---pdx-area-in-portland-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T04:33:53.111Z",
+      "tags": [
+        "Contract",
+        "Portland, Oregon, United States"
+      ]
+    },
+    {
       "title": "Virtual Assistant",
       "company": "DLN Consulting Group",
       "url": "https://jobs.workable.com/view/nRbmrPNnvT7JCakaT4AkjZ/remote-virtual-assistant-in-newark-at-dln-consulting-group",
@@ -487,17 +478,6 @@
       ]
     },
     {
-      "title": "Virtual Assistant - PDX Area",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/twJD1du2KjU2zNPtkckK5H/hybrid-virtual-assistant---pdx-area-in-portland-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-08-29T04:33:53.111Z",
-      "tags": [
-        "Contract",
-        "Portland, Oregon, United States"
-      ]
-    },
-    {
       "title": "Virtual Assistant",
       "company": "DLN Consulting Group",
       "url": "https://jobs.workable.com/view/jTBagBjBBkjb5ZGFaxAAkY/remote-virtual-assistant-in-charlotte-at-dln-consulting-group",
@@ -505,6 +485,28 @@
       "date": "2026-11-15T03:12:11.228Z",
       "tags": [
         "Full-time",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Property Management Maintenance Coordinator (Remote - Real Estate)",
+      "company": "Propertyse",
+      "url": "https://jobs.workable.com/view/dHmFjcxrzBggZUbZUG1hyi/property-management-maintenance-coordinator-(remote---real-estate)-in-mexico-at-propertyse",
+      "source": "Workable",
+      "date": "2026-11-30T19:43:41.316Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Property Management Maintenance Coordinator (Remote - Real Estate)",
+      "company": "Propertyse",
+      "url": "https://jobs.workable.com/view/fJyxVF9Q32EpYfDErHYQCj/property-management-maintenance-coordinator-(remote---real-estate)-in-colombia-at-propertyse",
+      "source": "Workable",
+      "date": "2026-11-30T19:43:40.928Z",
+      "tags": [
+        "Contract",
         "Remote"
       ]
     },
@@ -552,63 +554,90 @@
       ]
     },
     {
-      "title": "Head of Property Management",
-      "company": "ACS Group",
-      "url": "https://jobs.workable.com/view/gSoGvPKDr6vXrgqXX92WSr/remote-head-of-property-management-in-spain-at-acs-group",
+      "title": "Property Manager (Remote)",
+      "company": "Propertyse",
+      "url": "https://jobs.workable.com/view/ezaanpwX7tB2JSPT8sJh8N/property-manager-(remote)-in-bogot%C3%A1-at-propertyse",
       "source": "Workable",
-      "date": "2026-11-11T15:35:00.316Z",
+      "date": "2026-11-30T19:43:14.982Z",
       "tags": [
+        "Contract",
         "Remote"
       ]
     },
     {
-      "title": "Head of Property Management",
-      "company": "ACS Group",
-      "url": "https://jobs.workable.com/view/qS6anyue8GZYK2tcsWBFgp/remote-head-of-property-management-in-switzerland-at-acs-group",
+      "title": "Property Manager (Remote)",
+      "company": "Propertyse",
+      "url": "https://jobs.workable.com/view/57Z22mzQ9whKp8xR9g5Zze/property-manager-(remote)-in-mexico-city-at-propertyse",
       "source": "Workable",
-      "date": "2026-11-11T15:34:59.735Z",
+      "date": "2026-11-30T19:43:14.736Z",
       "tags": [
+        "Contract",
         "Remote"
       ]
     },
     {
-      "title": "Head of Property Management",
-      "company": "ACS Group",
-      "url": "https://jobs.workable.com/view/v8aGYpjHcXkmHUucmxPFxE/remote-head-of-property-management-in-united-arab-emirates-at-acs-group",
+      "title": "Property Manager",
+      "company": "PeakMade Real Estate",
+      "url": "https://jobs.workable.com/view/bFY3YaRduSXfqvzaJ9iTuo/property-manager-in-davis-at-peakmade-real-estate",
       "source": "Workable",
-      "date": "2026-11-11T15:34:59.482Z",
+      "date": "2026-11-30T16:57:42.008Z",
       "tags": [
+        "Full-time",
+        "Davis, California, United States"
+      ]
+    },
+    {
+      "title": "Senior Property Manager",
+      "company": "Sewell Group",
+      "url": "https://jobs.workable.com/view/7tLLt148vy9yJGuEDbUged/senior-property-manager-in-nottingham-at-sewell-group",
+      "source": "Workable",
+      "date": "2026-11-30T15:15:57.368Z",
+      "tags": [
+        "Full-time",
+        "Nottingham, England, United Kingdom"
+      ]
+    },
+    {
+      "title": "Director of Operations",
+      "company": "City Wide Facility Solutions",
+      "url": "https://jobs.workable.com/view/iwMtkvB3mJfWyo4vhVFJTy/director-of-operations-in-perrysburg-at-city-wide-facility-solutions",
+      "source": "Workable",
+      "date": "2026-11-30T21:42:32.838Z",
+      "tags": [
+        "Full-time",
+        "Perrysburg, Ohio, United States"
+      ]
+    },
+    {
+      "title": "Director of Operations",
+      "company": "City Wide Facility Solutions",
+      "url": "https://jobs.workable.com/view/hAQxQTkJNShUo225SuuBdj/director-of-operations-in-toledo-at-city-wide-facility-solutions",
+      "source": "Workable",
+      "date": "2026-11-30T21:42:33.361Z",
+      "tags": [
+        "Full-time",
+        "Toledo, Ohio, United States"
+      ]
+    },
+    {
+      "title": "Senior Product Manager, AI",
+      "company": "Funnel Leasing",
+      "url": "https://jobs.workable.com/view/fvgbZ2jY9U6dWKz1u8C876/remote-senior-product-manager%2C-ai-in-united-states-at-funnel-leasing",
+      "source": "Workable",
+      "date": "2026-11-30T18:43:03.582Z",
+      "tags": [
+        "Full-time",
         "Remote"
       ]
     },
     {
-      "title": "Head of Property Management",
-      "company": "ACS Group",
-      "url": "https://jobs.workable.com/view/msB4v3JUujqJqwfR85E6UV/remote-head-of-property-management-in-france-at-acs-group",
+      "title": "Property Manager, Commercial Retail",
+      "company": "Bridge33 Capital",
+      "url": "https://jobs.workable.com/view/wB9uQ4qhX8e7zme2zGzriW/property-manager%2C-commercial-retail-in-las-vegas-at-bridge33-capital",
       "source": "Workable",
-      "date": "2026-11-11T15:35:00.689Z",
+      "date": "2026-08-31T15:49:08.951Z",
       "tags": [
-        "Remote"
-      ]
-    },
-    {
-      "title": "Head of Property Management",
-      "company": "ACS Group",
-      "url": "https://jobs.workable.com/view/2Hpu1DW2YzRqzVmMQjwc86/remote-head-of-property-management-in-italy-at-acs-group",
-      "source": "Workable",
-      "date": "2026-11-11T15:34:59.969Z",
-      "tags": [
-        "Remote"
-      ]
-    },
-    {
-      "title": "Head of Property Management",
-      "company": "ACS Group",
-      "url": "https://jobs.workable.com/view/57az9k5AAwMH4SuiThasbG/remote-head-of-property-management-in-united-kingdom-at-acs-group",
-      "source": "Workable",
-      "date": "2026-11-11T15:34:59.150Z",
-      "tags": [
-        "Remote"
+        "Las Vegas, Nevada, United States"
       ]
     },
     {
@@ -619,48 +648,6 @@
       "date": "2026-08-29T12:15:04.739Z",
       "tags": [
         "Houston, Texas, United States"
-      ]
-    },
-    {
-      "title": "Leasing Executive (6-Month Contract)",
-      "company": "ESR Group",
-      "url": "https://jobs.workable.com/view/86Lo2Auat66iyKgiUbKzwP/leasing-executive-(6-month-contract)-in-singapore-at-esr-group",
-      "source": "Workable",
-      "date": "2026-11-27T01:00:45.170Z",
-      "tags": [
-        "Singapore, Singapore, Singapore"
-      ]
-    },
-    {
-      "title": "Guest Experience Assistant - French or Portuguese Speaker",
-      "company": "Ukio",
-      "url": "https://jobs.workable.com/view/bKedcTbWG7cGnWEaDEDPDD/hybrid-guest-experience-assistant---french-or-portuguese-speaker-in-barcelona-at-ukio",
-      "source": "Workable",
-      "date": "2026-11-25T13:14:56.881Z",
-      "tags": [
-        "Barcelona, Catalonia, Spain"
-      ]
-    },
-    {
-      "title": "Resident Services Coordinator",
-      "company": "Pacifica Housing",
-      "url": "https://jobs.workable.com/view/6QYV5g53fJGbkynmugMev7/resident-services-coordinator-in-nanaimo-at-pacifica-housing",
-      "source": "Workable",
-      "date": "2026-11-24T22:44:53.377Z",
-      "tags": [
-        "Full-time",
-        "Nanaimo, British Columbia, Canada"
-      ]
-    },
-    {
-      "title": "Property Manager",
-      "company": "PeakMade Real Estate",
-      "url": "https://jobs.workable.com/view/7C8oYy8wQCLsTxNuQryvvg/property-manager-in-kingston-at-peakmade-real-estate",
-      "source": "Workable",
-      "date": "2026-11-24T16:04:36.923Z",
-      "tags": [
-        "Full-time",
-        "Kingston, Ontario, Canada"
       ]
     },
     {
@@ -682,6 +669,17 @@
       "tags": [
         "Full-time",
         "Indian Trail, North Carolina, United States"
+      ]
+    },
+    {
+      "title": "BIlingual Underwriting Assistant, Surety",
+      "company": "Liberty Mutual Canada",
+      "url": "https://jobs.workable.com/view/eCkFTVgeu9tM32Wps1dj9r/hybrid-bilingual-underwriting-assistant%2C-surety-in-toronto-at-liberty-mutual-canada",
+      "source": "Workable",
+      "date": "2026-11-30T21:52:42.664Z",
+      "tags": [
+        "Full-time",
+        "Toronto, Ontario, Canada"
       ]
     },
     {
@@ -857,17 +855,6 @@
       ]
     },
     {
-      "title": "AI Agent Engineer Intern (Internship)",
-      "company": "GetVocal AI",
-      "url": "https://jobs.workable.com/view/hreJS89B4PnfveJLqLFyE2/hybrid-ai-agent-engineer-intern-(internship)-in-paris-at-getvocal-ai",
-      "source": "Workable",
-      "date": "2026-08-04T10:50:47.865Z",
-      "tags": [
-        "Other",
-        "Paris, Île-de-France, France"
-      ]
-    },
-    {
       "title": "Automation Specialist - PL#79239",
       "company": "Peter Lucas Project Management Inc.",
       "url": "https://jobs.workable.com/view/4Z7fXVvQes7zz8WrxevYNQ/automation-specialist---pl%2379239-in-saskatoon-at-peter-lucas-project-management-inc.",
@@ -1000,44 +987,22 @@
       ]
     },
     {
-      "title": "QA Automation specialist",
-      "company": "Tecsys Inc.",
-      "url": "https://jobs.workable.com/view/my5dHtyWm94yi5DaVd85Kr/hybrid-qa-automation-specialist-in-montreal-at-tecsys-inc.",
-      "source": "Workable",
-      "date": "2026-11-30T03:36:33.320Z",
-      "tags": [
-        "Full-time",
-        "Montreal, Quebec, Canada"
-      ]
-    },
-    {
-      "title": "Freelance - M&A Deal Sourcing & AI Automation Specialist - Remote",
+      "title": "Freelance - AI Specialist with Lead Sourcing Automation Experience - Remote",
       "company": "The People Group",
-      "url": "https://jobs.workable.com/view/meAHfhR3YTVubtPzshA93j/freelance---m%26a-deal-sourcing-%26-ai-automation-specialist---remote-in-philippines-at-the-people-group",
+      "url": "https://jobs.workable.com/view/r7WnEf9Ti7gSUuAv7XpRZg/freelance---ai-specialist-with-lead-sourcing-automation-experience---remote-in-south-africa-at-the-people-group",
       "source": "Workable",
-      "date": "2026-11-27T16:54:41.369Z",
+      "date": "2026-11-30T16:56:48.863Z",
       "tags": [
         "Contract",
         "Remote"
       ]
     },
     {
-      "title": "Freelance - M&A Deal Sourcing & AI Automation Specialist - Remote",
+      "title": "Freelance - AI Specialist with Lead Sourcing Automation Experience - Remote",
       "company": "The People Group",
-      "url": "https://jobs.workable.com/view/ocXZ2AGyVg5Pa1MXXxorei/freelance---m%26a-deal-sourcing-%26-ai-automation-specialist---remote-in-colombia-at-the-people-group",
+      "url": "https://jobs.workable.com/view/4ywuVcBA7cS9Nor4NbN1bg/freelance---ai-specialist-with-lead-sourcing-automation-experience---remote-in-philippines-at-the-people-group",
       "source": "Workable",
-      "date": "2026-11-27T16:54:42.255Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Freelance - M&A Deal Sourcing & AI Automation Specialist - Remote",
-      "company": "The People Group",
-      "url": "https://jobs.workable.com/view/rN1Pz6gPDXLoBa1hb7BYwd/freelance---m%26a-deal-sourcing-%26-ai-automation-specialist---remote-in-argentina-at-the-people-group",
-      "source": "Workable",
-      "date": "2026-11-27T16:54:41.881Z",
+      "date": "2026-11-30T16:56:48.492Z",
       "tags": [
         "Contract",
         "Remote"
@@ -1195,16 +1160,6 @@
       "tags": [
         "Full-time",
         "Alpharetta, Georgia, United States"
-      ]
-    },
-    {
-      "title": "Technology Product Owner (Retail Domain)",
-      "company": "CP Axtra",
-      "url": "https://jobs.workable.com/view/fsXWuBDZ9yQ5j2BtTmwaBz/technology-product-owner-(retail-domain)-in-nawamin-road-at-cp-axtra",
-      "source": "Workable",
-      "date": "2026-11-27T03:52:21.818Z",
-      "tags": [
-        "Nawamin Road, Bangkok, Thailand"
       ]
     }
   ]
