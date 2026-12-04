@@ -1,21 +1,7 @@
 {
-  "generatedAt": "2026-12-04T07:35:11.553Z",
-  "count": 108,
+  "generatedAt": "2026-12-04T20:26:02.127Z",
+  "count": 106,
   "jobs": [
-    {
-      "title": "AI Marketer",
-      "company": "Sermo",
-      "url": "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
-      "source": "RemoteOK",
-      "date": "2026-12-03T06:18:51+00:00",
-      "tags": [
-        "marketing",
-        "ai",
-        "ads",
-        "automation engineering",
-        "Growth"
-      ]
-    },
     {
       "title": "Marketing Insights Analyst, Growth Marketing",
       "company": "Coinbase",
@@ -24,26 +10,6 @@
       "date": "2026-12-02T17:20:22+00:00",
       "tags": [
         "marketing"
-      ]
-    },
-    {
-      "title": "Lead Engineer - AI Agent Voice Experience",
-      "company": "Cresta",
-      "url": "https://jobicy.com/jobs/158822-lead-engineer-ai-agent-voice-experience",
-      "source": "Jobicy",
-      "date": "2026-12-04T03:30:01+00:00",
-      "tags": [
-        "Data Science & Analytics"
-      ]
-    },
-    {
-      "title": "Kernel Build Automation Engineer - Ubuntu Linux",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/158610-kernel-build-automation-engineer-ubuntu-linux",
-      "source": "Jobicy",
-      "date": "2026-12-04T03:26:29+00:00",
-      "tags": [
-        "Software Engineering"
       ]
     },
     {
@@ -188,6 +154,14 @@
       "url": "https://weworkremotely.com/remote-jobs/appsierra-group-zoho-crm-developer",
       "source": "We Work Remotely",
       "date": "Thu, 05 Nov 2026 06:51:29 +0000",
+      "tags": []
+    },
+    {
+      "title": "Director, Corporate FP&amp;A",
+      "company": "BeyondTrust",
+      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-director-corporate-fp-a",
+      "source": "We Work Remotely",
+      "date": "Fri, 04 Dec 2026 18:32:57 +0000",
       "tags": []
     },
     {
@@ -583,6 +557,17 @@
       ]
     },
     {
+      "title": "Community Manager | Rambler - Austin, TX",
+      "company": "LV Collective",
+      "url": "https://jobs.workable.com/view/jnRMqzkxf29D6GtDF5Wybv/community-manager-%7C-rambler---austin%2C-tx-in-austin-at-lv-collective",
+      "source": "Workable",
+      "date": "2026-12-04T19:36:55.149Z",
+      "tags": [
+        "Full-time",
+        "Austin, Texas, United States"
+      ]
+    },
+    {
       "title": "Account Representative / Account Manager / Project Manager",
       "company": "City Wide Facility Solutions",
       "url": "https://jobs.workable.com/view/7XRwqMksAFvQSPNwXhYKJW/account-representative-%2F-account-manager-%2F-project-manager-in-burnaby-at-city-wide-facility-solutions",
@@ -616,11 +601,11 @@
       ]
     },
     {
-      "title": "Contracts & Performance Senior Manager",
+      "title": "Contracts & amp ; Performance Senior Manager",
       "company": "Lamda Development SA",
-      "url": "https://jobs.workable.com/view/n2Pv7un7x4mGPuoESeaUZK/contracts-%26-performance-senior-manager-in-greece-at-lamda-development-sa",
+      "url": "https://jobs.workable.com/view/n2Pv7un7x4mGPuoESeaUZK/contracts-%26-amp-%3B-performance-senior-manager-in-greece-at-lamda-development-sa",
       "source": "Workable",
-      "date": "2026-12-03T09:24:29.549Z",
+      "date": "2026-12-04T08:57:51.487Z",
       "tags": [
         "Greece"
       ]
@@ -666,27 +651,6 @@
       "tags": [
         "Full-time",
         "Limassol, Limassol, Cyprus"
-      ]
-    },
-    {
-      "title": "Accounting Team Leader",
-      "company": "Moving Doors",
-      "url": "https://jobs.workable.com/view/51hjzbuhr25Axub57xDMi1/hybrid-accounting-team-leader-in-athens-at-moving-doors",
-      "source": "Workable",
-      "date": "2026-12-02T11:33:07.674Z",
-      "tags": [
-        "Full-time",
-        "Athens, Attica, Greece"
-      ]
-    },
-    {
-      "title": "Leasing Consultant",
-      "company": "KPM",
-      "url": "https://jobs.workable.com/view/qaKEqiNaZEoo2cu6b77cSL/leasing-consultant-in-arlington-at-kpm",
-      "source": "Workable",
-      "date": "2026-09-02T18:09:35.052Z",
-      "tags": [
-        "Arlington, Texas, United States"
       ]
     },
     {
@@ -806,17 +770,6 @@
       "tags": [
         "Full-time",
         "Remote"
-      ]
-    },
-    {
-      "title": "AI Agent Engineer Intern (Internship)",
-      "company": "GetVocal AI",
-      "url": "https://jobs.workable.com/view/hreJS89B4PnfveJLqLFyE2/hybrid-ai-agent-engineer-intern-(internship)-in-paris-at-getvocal-ai",
-      "source": "Workable",
-      "date": "2026-08-04T10:50:47.865Z",
-      "tags": [
-        "Other",
-        "Paris, Île-de-France, France"
       ]
     },
     {
@@ -954,45 +907,12 @@
     {
       "title": "AI Workflow Engineer/Automation Architect",
       "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/fScP3SsqnpDGPcAcXfGuQp/hybrid-ai-workflow-engineer%2Fautomation-architect-in-oakland-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:52:07.121Z",
-      "tags": [
-        "Full-time",
-        "Oakland, California, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
       "url": "https://jobs.workable.com/view/jDuzuR2KStCUAtZxZQM5Wi/hybrid-ai-workflow-engineer%2Fautomation-architect-in-bellevue-at-modern-family-law",
       "source": "Workable",
       "date": "2026-11-12T20:52:04.614Z",
       "tags": [
         "Full-time",
         "Bellevue, Washington, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/28GHTUdtmHsrLU4twZLeZV/hybrid-ai-workflow-engineer%2Fautomation-architect-in-seattle-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:52:03.948Z",
-      "tags": [
-        "Full-time",
-        "Seattle, Washington, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/snGFpW4pG19xLnUvdSLncD/hybrid-ai-workflow-engineer%2Fautomation-architect-in-fort-collins-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:52:02.165Z",
-      "tags": [
-        "Full-time",
-        "Fort Collins, Colorado, United States"
       ]
     },
     {
@@ -1009,12 +929,45 @@
     {
       "title": "AI Workflow Engineer/Automation Architect",
       "company": "Modern Family Law",
+      "url": "https://jobs.workable.com/view/fScP3SsqnpDGPcAcXfGuQp/hybrid-ai-workflow-engineer%2Fautomation-architect-in-oakland-at-modern-family-law",
+      "source": "Workable",
+      "date": "2026-11-12T20:52:07.121Z",
+      "tags": [
+        "Full-time",
+        "Oakland, California, United States"
+      ]
+    },
+    {
+      "title": "AI Workflow Engineer/Automation Architect",
+      "company": "Modern Family Law",
+      "url": "https://jobs.workable.com/view/28GHTUdtmHsrLU4twZLeZV/hybrid-ai-workflow-engineer%2Fautomation-architect-in-seattle-at-modern-family-law",
+      "source": "Workable",
+      "date": "2026-11-12T20:52:03.948Z",
+      "tags": [
+        "Full-time",
+        "Seattle, Washington, United States"
+      ]
+    },
+    {
+      "title": "AI Workflow Engineer/Automation Architect",
+      "company": "Modern Family Law",
       "url": "https://jobs.workable.com/view/xkHhxvB3BCg3ZnFyZkjoCG/hybrid-ai-workflow-engineer%2Fautomation-architect-in-dallas-at-modern-family-law",
       "source": "Workable",
       "date": "2026-11-12T20:51:56.805Z",
       "tags": [
         "Full-time",
         "Dallas, Texas, United States"
+      ]
+    },
+    {
+      "title": "AI Workflow Engineer/Automation Architect",
+      "company": "Modern Family Law",
+      "url": "https://jobs.workable.com/view/snGFpW4pG19xLnUvdSLncD/hybrid-ai-workflow-engineer%2Fautomation-architect-in-fort-collins-at-modern-family-law",
+      "source": "Workable",
+      "date": "2026-11-12T20:52:02.165Z",
+      "tags": [
+        "Full-time",
+        "Fort Collins, Colorado, United States"
       ]
     },
     {
@@ -1092,6 +1045,26 @@
       "tags": [
         "Full-time",
         "Alpharetta, Georgia, United States"
+      ]
+    },
+    {
+      "title": "Senior AI Engineer",
+      "company": "Intrepid Asia",
+      "url": "https://jobs.workable.com/view/4qQAu3DJiHfzDqPdzTHAdo/hybrid-senior-ai-engineer-in-kuala-lumpur-at-intrepid-asia",
+      "source": "Workable",
+      "date": "2026-12-04T09:15:23.264Z",
+      "tags": [
+        "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia"
+      ]
+    },
+    {
+      "title": "Senior AI Engineer",
+      "company": "Intrepid Asia",
+      "url": "https://jobs.workable.com/view/nS5V6fHv9149D25EpX2U2h/hybrid-senior-ai-engineer-in-ho-chi-minh-city-at-intrepid-asia",
+      "source": "Workable",
+      "date": "2026-12-04T09:15:23.074Z",
+      "tags": [
+        "Ho Chi Minh City, Ho Chi Minh, Vietnam"
       ]
     }
   ]
