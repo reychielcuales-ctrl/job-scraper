@@ -1,45 +1,49 @@
 {
-  "generatedAt": "2026-12-03T06:28:35.298Z",
-  "count": 114,
+  "generatedAt": "2026-12-04T07:35:11.553Z",
+  "count": 108,
   "jobs": [
     {
-      "title": "Senior Applied AI Specialist",
-      "company": "LaunchDarkly",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-applied-ai-specialist-launchdarkly-1138431",
+      "title": "AI Marketer",
+      "company": "Sermo",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
       "source": "RemoteOK",
-      "date": "2026-12-02T00:20:28+00:00",
+      "date": "2026-12-03T06:18:51+00:00",
       "tags": [
-        "other"
+        "marketing",
+        "ai",
+        "ads",
+        "automation engineering",
+        "Growth"
       ]
     },
     {
-      "title": "Talent Operations Specialist",
-      "company": "TRM Labs",
-      "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242",
+      "title": "Marketing Insights Analyst, Growth Marketing",
+      "company": "Coinbase",
+      "url": "https://remoteOK.com/remote-jobs/remote-marketing-insights-analyst-growth-marketing-coinbase-1138466",
       "source": "RemoteOK",
-      "date": "2026-11-28T03:00:48+00:00",
+      "date": "2026-12-02T17:20:22+00:00",
       "tags": [
-        "exec"
+        "marketing"
       ]
     },
     {
-      "title": "Senior Data Engineer",
-      "company": "Lemon.io",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
-      "source": "RemoteOK",
-      "date": "2026-11-27T13:32:52+00:00",
+      "title": "Lead Engineer - AI Agent Voice Experience",
+      "company": "Cresta",
+      "url": "https://jobicy.com/jobs/158822-lead-engineer-ai-agent-voice-experience",
+      "source": "Jobicy",
+      "date": "2026-12-04T03:30:01+00:00",
       "tags": [
-        "engineer",
-        "dev",
-        "full time",
-        "python",
-        "git",
-        "architecture",
-        "sql",
-        "mongo",
-        "remote",
-        "remote work",
-        "apache"
+        "Data Science & Analytics"
+      ]
+    },
+    {
+      "title": "Kernel Build Automation Engineer - Ubuntu Linux",
+      "company": "Canonical",
+      "url": "https://jobicy.com/jobs/158610-kernel-build-automation-engineer-ubuntu-linux",
+      "source": "Jobicy",
+      "date": "2026-12-04T03:26:29+00:00",
+      "tags": [
+        "Software Engineering"
       ]
     },
     {
@@ -283,6 +287,17 @@
       "tags": []
     },
     {
+      "title": "Virtual Assistant",
+      "company": "Onramp Lab",
+      "url": "https://jobs.workable.com/view/at2iy6ZVvz77dyJmku1YZZ/remote-virtual-assistant-in-metro-manila-at-onramp-lab",
+      "source": "Workable",
+      "date": "2026-09-03T08:06:26.344Z",
+      "tags": [
+        "Full-time",
+        "Remote"
+      ]
+    },
+    {
       "title": "Virtual Assistant - Tampa",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/9bdcs6ZPvCGop3uLFzQejY/remote-virtual-assistant---tampa-in-tampa-at-the-boutique-coo",
@@ -492,80 +507,25 @@
       ]
     },
     {
-      "title": "Virtual Assistant",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/2d6upfjMnrCKVmq376bwZR/remote-virtual-assistant-in-united-states-at-the-boutique-coo",
+      "title": "Property Management Maintenance Lead - $500 Sign on Bonus",
+      "company": "Wendover Management, LLC",
+      "url": "https://jobs.workable.com/view/15Sz6XU9Er4sRkg6Nyp9Md/property-management-maintenance-lead---%24500-sign-on-bonus-in-atlanta-at-wendover-management%2C-llc",
       "source": "Workable",
-      "date": "2026-10-09T18:57:23.372Z",
+      "date": "2026-09-04T21:18:15.604Z",
       "tags": [
-        "Contract",
-        "Remote"
+        "Full-time",
+        "Atlanta, Georgia, United States"
       ]
     },
     {
-      "title": "Senior Property Management / Leasing Coordinator",
-      "company": "Vertu Agent",
-      "url": "https://jobs.workable.com/view/8YR79ca97esaoCeeUGEEQq/remote-senior-property-management-%2F-leasing-coordinator-in-costa-rica-at-vertu-agent",
+      "title": "Senior Property Management Surveyor",
+      "company": "Workman LLP",
+      "url": "https://jobs.workable.com/view/tHR2RLo1K7yV543rhJ5aUr/hybrid-senior-property-management-surveyor-in-london-at-workman-llp",
       "source": "Workable",
-      "date": "2026-12-02T19:05:57.232Z",
+      "date": "2026-12-03T10:21:40.631Z",
       "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Senior Property Management / Leasing Coordinator",
-      "company": "Vertu Agent",
-      "url": "https://jobs.workable.com/view/nnnpUwZ8ardyqqZAUKVU5j/remote-senior-property-management-%2F-leasing-coordinator-in-argentina-at-vertu-agent",
-      "source": "Workable",
-      "date": "2026-12-02T19:05:56.533Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Senior Property Management / Leasing Coordinator",
-      "company": "Vertu Agent",
-      "url": "https://jobs.workable.com/view/6HqEMkbdhf6w7Pkb3XY5cm/remote-senior-property-management-%2F-leasing-coordinator-in-colombia-at-vertu-agent",
-      "source": "Workable",
-      "date": "2026-12-02T19:05:56.092Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Senior Property Management / Leasing Coordinator",
-      "company": "Vertu Agent",
-      "url": "https://jobs.workable.com/view/cmFFexkDgEQuv6Rk3idXNM/remote-senior-property-management-%2F-leasing-coordinator-in-mexico-at-vertu-agent",
-      "source": "Workable",
-      "date": "2026-12-02T19:05:56.666Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Senior Property Management / Leasing Coordinator",
-      "company": "Vertu Agent",
-      "url": "https://jobs.workable.com/view/9FfMhEgkAgi7gKRVT3peWL/remote-senior-property-management-%2F-leasing-coordinator-in-nicaragua-at-vertu-agent",
-      "source": "Workable",
-      "date": "2026-12-02T19:05:57.481Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Senior Property Management / Leasing Coordinator",
-      "company": "Vertu Agent",
-      "url": "https://jobs.workable.com/view/r9sMM3RzWRgD2osvaX6PtQ/remote-senior-property-management-%2F-leasing-coordinator-in-philippines-at-vertu-agent",
-      "source": "Workable",
-      "date": "2026-12-02T19:05:56.906Z",
-      "tags": [
-        "Contract",
-        "Remote"
+        "Full-time",
+        "London, England, United Kingdom"
       ]
     },
     {
@@ -620,6 +580,49 @@
       "tags": [
         "Full-time",
         "Manchester, England, United Kingdom"
+      ]
+    },
+    {
+      "title": "Account Representative / Account Manager / Project Manager",
+      "company": "City Wide Facility Solutions",
+      "url": "https://jobs.workable.com/view/7XRwqMksAFvQSPNwXhYKJW/account-representative-%2F-account-manager-%2F-project-manager-in-burnaby-at-city-wide-facility-solutions",
+      "source": "Workable",
+      "date": "2026-12-04T04:56:58.380Z",
+      "tags": [
+        "Full-time",
+        "Burnaby, British Columbia, Canada"
+      ]
+    },
+    {
+      "title": "Human Resources Generalist",
+      "company": "Admiral Communities",
+      "url": "https://jobs.workable.com/view/cjMuJB2w6ALowgajEhEMen/human-resources-generalist-in-knoxville-at-admiral-communities",
+      "source": "Workable",
+      "date": "2026-12-04T02:16:02.795Z",
+      "tags": [
+        "Full-time",
+        "Knoxville, Tennessee, United States"
+      ]
+    },
+    {
+      "title": "Onsite Resident Manager - Part-time : Pacific Beach & Carlsbad",
+      "company": "F&F Properties",
+      "url": "https://jobs.workable.com/view/czmM9smKN6La3Reb9iFm3g/onsite-resident-manager---part-time-%3A-pacific-beach-%26-carlsbad-in-san-diego-at-f%26f-properties",
+      "source": "Workable",
+      "date": "2026-12-03T23:59:37.683Z",
+      "tags": [
+        "Part-time",
+        "San Diego, California, United States"
+      ]
+    },
+    {
+      "title": "Contracts & Performance Senior Manager",
+      "company": "Lamda Development SA",
+      "url": "https://jobs.workable.com/view/n2Pv7un7x4mGPuoESeaUZK/contracts-%26-performance-senior-manager-in-greece-at-lamda-development-sa",
+      "source": "Workable",
+      "date": "2026-12-03T09:24:29.549Z",
+      "tags": [
+        "Greece"
       ]
     },
     {
@@ -729,28 +732,6 @@
       ]
     },
     {
-      "title": "Senior Account Executive - Enterprise",
-      "company": "Leena AI",
-      "url": "https://jobs.workable.com/view/iQG2rcdiSaVtDViHzmci1h/remote-senior-account-executive---enterprise-in-united-kingdom-at-leena-ai",
-      "source": "Workable",
-      "date": "2026-11-17T19:34:51.448Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Client Tech VA",
-      "company": "AI Acquisition",
-      "url": "https://jobs.workable.com/view/pUYrwox9PCrNGhTCuZUVtv/remote-client-tech-va-in-philippines-at-ai-acquisition",
-      "source": "Workable",
-      "date": "2026-05-28T09:58:41.283Z",
-      "tags": [
-        "Other",
-        "Remote"
-      ]
-    },
-    {
       "title": "Client Tech VA",
       "company": "AI Acquisition",
       "url": "https://jobs.workable.com/view/sor2grntdSpapD7yceLzz7/remote-client-tech-va-in-poland-at-ai-acquisition",
@@ -767,6 +748,17 @@
       "url": "https://jobs.workable.com/view/c5v7qQim6eCdqCZ5kKbZUA/remote-client-tech-va-in-south-africa-at-ai-acquisition",
       "source": "Workable",
       "date": "2026-05-28T09:58:41.187Z",
+      "tags": [
+        "Other",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Client Tech VA",
+      "company": "AI Acquisition",
+      "url": "https://jobs.workable.com/view/pUYrwox9PCrNGhTCuZUVtv/remote-client-tech-va-in-philippines-at-ai-acquisition",
+      "source": "Workable",
+      "date": "2026-05-28T09:58:41.283Z",
       "tags": [
         "Other",
         "Remote"
@@ -817,14 +809,14 @@
       ]
     },
     {
-      "title": "Automation Specialist - Generative Biology Institute",
-      "company": "Ellison Institute of Technology",
-      "url": "https://jobs.workable.com/view/tgqBLJFRcm4i2TyXZiW7rf/automation-specialist---generative-biology-institute-in-oxford-at-ellison-institute-of-technology",
+      "title": "AI Agent Engineer Intern (Internship)",
+      "company": "GetVocal AI",
+      "url": "https://jobs.workable.com/view/hreJS89B4PnfveJLqLFyE2/hybrid-ai-agent-engineer-intern-(internship)-in-paris-at-getvocal-ai",
       "source": "Workable",
-      "date": "2026-12-02T08:20:47.727Z",
+      "date": "2026-08-04T10:50:47.865Z",
       "tags": [
-        "Full-time",
-        "Oxford, England, United Kingdom"
+        "Other",
+        "Paris, Île-de-France, France"
       ]
     },
     {
@@ -894,69 +886,14 @@
       ]
     },
     {
-      "title": "AI Automation Specialist",
-      "company": "Vertu Agent",
-      "url": "https://jobs.workable.com/view/ncAm4jXTqiwzQCdKR2zE1a/remote-ai-automation-specialist-in-nicaragua-at-vertu-agent",
+      "title": "Senior CRM & Marketing Automation Specialist",
+      "company": "INTERAMERICAN HELLENIC LIFE INSURANCE COMPANY S.A.",
+      "url": "https://jobs.workable.com/view/bLxeAxKu8nP31uUQdFekcn/senior-crm-%26-marketing-automation-specialist-in-athens-at-interamerican-hellenic-life-insurance-company-s.a.",
       "source": "Workable",
-      "date": "2026-11-17T22:06:01.428Z",
+      "date": "2026-12-03T16:40:43.776Z",
       "tags": [
         "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "AI Automation Specialist",
-      "company": "Vertu Agent",
-      "url": "https://jobs.workable.com/view/6swWHfEWKkn8EpsADmAcaQ/remote-ai-automation-specialist-in-san-jos%C3%A9-province-at-vertu-agent",
-      "source": "Workable",
-      "date": "2026-11-17T22:06:01.232Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "AI Automation Specialist",
-      "company": "Vertu Agent",
-      "url": "https://jobs.workable.com/view/xzR5LhG8gxLbht4oU2RdNm/remote-ai-automation-specialist-in-tegucigalpa-at-vertu-agent",
-      "source": "Workable",
-      "date": "2026-11-17T22:06:01.053Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "AI Automation Specialist",
-      "company": "Vertu Agent",
-      "url": "https://jobs.workable.com/view/pwhUwjjiN3NxGdcH5eTAuh/remote-ai-automation-specialist-in-bogota-at-vertu-agent",
-      "source": "Workable",
-      "date": "2026-11-17T22:06:00.194Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "AI Automation Specialist",
-      "company": "Vertu Agent",
-      "url": "https://jobs.workable.com/view/tYor7tQxMxjNTzKtMEgP1c/remote-ai-automation-specialist-in-lima-at-vertu-agent",
-      "source": "Workable",
-      "date": "2026-11-17T22:06:00.407Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "AI Automation Specialist",
-      "company": "Vertu Agent",
-      "url": "https://jobs.workable.com/view/a6evwjvW3zn6L8GWVRfgJC/remote-ai-automation-specialist-in-quito-at-vertu-agent",
-      "source": "Workable",
-      "date": "2026-11-17T22:06:00.823Z",
-      "tags": [
-        "Full-time",
-        "Remote"
+        "Athens, Central Athens, Greece"
       ]
     },
     {
@@ -982,14 +919,36 @@
       ]
     },
     {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/jDuzuR2KStCUAtZxZQM5Wi/hybrid-ai-workflow-engineer%2Fautomation-architect-in-bellevue-at-modern-family-law",
+      "title": "QA Automation specialist",
+      "company": "Tecsys Inc.",
+      "url": "https://jobs.workable.com/view/my5dHtyWm94yi5DaVd85Kr/hybrid-qa-automation-specialist-in-montreal-at-tecsys-inc.",
       "source": "Workable",
-      "date": "2026-11-12T20:52:04.614Z",
+      "date": "2026-12-03T12:18:45.042Z",
       "tags": [
         "Full-time",
-        "Bellevue, Washington, United States"
+        "Montreal, Quebec, Canada"
+      ]
+    },
+    {
+      "title": "Legal Automation & Operations Specialist",
+      "company": "Cepal Hellas Financial Services S.A.",
+      "url": "https://jobs.workable.com/view/n9xYDEWqjDCuCozAB3BPMR/hybrid-legal-automation-%26-operations-specialist-in-nea-smyrni-at-cepal-hellas-financial-services-s.a.",
+      "source": "Workable",
+      "date": "2026-11-18T11:37:25.737Z",
+      "tags": [
+        "Full-time",
+        "Nea Smyrni, Attica, Greece"
+      ]
+    },
+    {
+      "title": "Field Automation Specialist II",
+      "company": "Albireo Energy",
+      "url": "https://jobs.workable.com/view/nCggb1k82GTFVRAKfgPPfB/field-automation-specialist-ii-in-cedar-rapids-at-albireo-energy",
+      "source": "Workable",
+      "date": "2026-11-14T17:12:47.317Z",
+      "tags": [
+        "Full-time",
+        "Cedar Rapids, Iowa, United States"
       ]
     },
     {
@@ -1006,12 +965,12 @@
     {
       "title": "AI Workflow Engineer/Automation Architect",
       "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/iEUjnzBrSMSJWF3LJhJSCX/hybrid-ai-workflow-engineer%2Fautomation-architect-in-colorado-springs-at-modern-family-law",
+      "url": "https://jobs.workable.com/view/jDuzuR2KStCUAtZxZQM5Wi/hybrid-ai-workflow-engineer%2Fautomation-architect-in-bellevue-at-modern-family-law",
       "source": "Workable",
-      "date": "2026-11-12T20:52:01.640Z",
+      "date": "2026-11-12T20:52:04.614Z",
       "tags": [
         "Full-time",
-        "Colorado Springs, Colorado, United States"
+        "Bellevue, Washington, United States"
       ]
     },
     {
@@ -1034,6 +993,17 @@
       "tags": [
         "Full-time",
         "Fort Collins, Colorado, United States"
+      ]
+    },
+    {
+      "title": "AI Workflow Engineer/Automation Architect",
+      "company": "Modern Family Law",
+      "url": "https://jobs.workable.com/view/iEUjnzBrSMSJWF3LJhJSCX/hybrid-ai-workflow-engineer%2Fautomation-architect-in-colorado-springs-at-modern-family-law",
+      "source": "Workable",
+      "date": "2026-11-12T20:52:01.640Z",
+      "tags": [
+        "Full-time",
+        "Colorado Springs, Colorado, United States"
       ]
     },
     {
@@ -1122,46 +1092,6 @@
       "tags": [
         "Full-time",
         "Alpharetta, Georgia, United States"
-      ]
-    },
-    {
-      "title": "IT Systems Lead",
-      "company": "Gallo Mechanical",
-      "url": "https://jobs.workable.com/view/vVnTSXfHkV21zEe7ZzbEPi/hybrid-it-systems-lead-in-new-orleans-at-gallo-mechanical",
-      "source": "Workable",
-      "date": "2026-12-02T21:07:13.769Z",
-      "tags": [
-        "New Orleans, Louisiana, United States"
-      ]
-    },
-    {
-      "title": "IT Systems Lead",
-      "company": "Gallo Mechanical",
-      "url": "https://jobs.workable.com/view/rn3yFdqcoBwUsofmbtAGq7/hybrid-it-systems-lead-in-charlotte-at-gallo-mechanical",
-      "source": "Workable",
-      "date": "2026-12-02T21:07:13.233Z",
-      "tags": [
-        "Charlotte, North Carolina, United States"
-      ]
-    },
-    {
-      "title": "IT Systems Lead",
-      "company": "Gallo Mechanical",
-      "url": "https://jobs.workable.com/view/ofbXeM4hUxDTE1MRnsSZSB/hybrid-it-systems-lead-in-raleigh-at-gallo-mechanical",
-      "source": "Workable",
-      "date": "2026-12-02T21:07:12.757Z",
-      "tags": [
-        "Raleigh, North Carolina, United States"
-      ]
-    },
-    {
-      "title": "Application Support Engineer",
-      "company": "Man Group",
-      "url": "https://jobs.workable.com/view/9q8gLLGUP5ETgUTxJhcVCm/hybrid-application-support-engineer-in-sofia-at-man-group",
-      "source": "Workable",
-      "date": "2026-12-02T16:39:42.682Z",
-      "tags": [
-        "Sofia, Sofia City Province, Bulgaria"
       ]
     }
   ]
