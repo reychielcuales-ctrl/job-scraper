@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T20:26:28.638Z",
-  "count": 159,
+  "generatedAt": "2026-12-05T06:29:36.864Z",
+  "count": 158,
   "sources": {
     "node": 106,
-    "jobspy": 53
+    "jobspy": 52
   },
   "jobs": [
     {
@@ -17,9 +17,17 @@
       ]
     },
     {
+      "title": "IT Support Specialist",
+      "company": "Carrot",
+      "url": "https://weworkremotely.com/remote-jobs/carrot-it-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
+      "source": "We Work Remotely",
+      "date": "Sat, 05 Dec 2026 06:03:49 +0000",
+      "tags": []
+    },
+    {
       "title": "Senior Manager, Support Operations - Eastern Time Zone (USA Remote)",
       "company": "Turnitin, LLC",
-      "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-senior-manager-support-operations-eastern-time-zone-usa-remote",
+      "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-senior-manager-support-operations-eastern-time-zone-usa-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Tue, 01 Dec 2026 23:00:46 +0000",
       "tags": []
@@ -27,7 +35,7 @@
     {
       "title": "Senior Manager, Support Operations (UK Remote)",
       "company": "Turnitin, LLC",
-      "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-senior-manager-support-operations-uk-remote",
+      "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-senior-manager-support-operations-uk-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Tue, 01 Dec 2026 21:20:33 +0000",
       "tags": []
@@ -35,7 +43,7 @@
     {
       "title": "Customer Success Enablement Business Partner",
       "company": "Stripe",
-      "url": "https://weworkremotely.com/remote-jobs/stripe-customer-success-enablement-business-partner",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-customer-success-enablement-business-partner?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Tue, 01 Dec 2026 06:01:29 +0000",
       "tags": []
@@ -43,7 +51,7 @@
     {
       "title": "Resident Solutions Architect",
       "company": "Glean",
-      "url": "https://weworkremotely.com/remote-jobs/glean-resident-solutions-architect",
+      "url": "https://weworkremotely.com/remote-jobs/glean-resident-solutions-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Sun, 29 Nov 2026 06:03:23 +0000",
       "tags": []
@@ -51,7 +59,7 @@
     {
       "title": "Implementation Architect",
       "company": "Dropbox",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-implementation-architect",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-implementation-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Wed, 25 Nov 2026 18:31:11 +0000",
       "tags": []
@@ -59,7 +67,7 @@
     {
       "title": "Executive Assistant",
       "company": "LaunchDarkly",
-      "url": "https://weworkremotely.com/remote-jobs/launchdarkly-executive-assistant",
+      "url": "https://weworkremotely.com/remote-jobs/launchdarkly-executive-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Wed, 25 Nov 2026 06:02:45 +0000",
       "tags": []
@@ -67,7 +75,7 @@
     {
       "title": "CPC Processor Customer Support- 8706",
       "company": "Datavant",
-      "url": "https://weworkremotely.com/remote-jobs/datavant-cpc-processor-customer-support-8706",
+      "url": "https://weworkremotely.com/remote-jobs/datavant-cpc-processor-customer-support-8706?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Mon, 23 Nov 2026 17:00:14 +0000",
       "tags": []
@@ -75,7 +83,7 @@
     {
       "title": "CPC Processor Customer Support I",
       "company": "Datavant",
-      "url": "https://weworkremotely.com/remote-jobs/datavant-cpc-processor-customer-support-i",
+      "url": "https://weworkremotely.com/remote-jobs/datavant-cpc-processor-customer-support-i?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Mon, 23 Nov 2026 17:00:12 +0000",
       "tags": []
@@ -83,7 +91,7 @@
     {
       "title": "CPC Processor Customer Support - Afterhours",
       "company": "Datavant",
-      "url": "https://weworkremotely.com/remote-jobs/datavant-cpc-processor-customer-support-afterhours",
+      "url": "https://weworkremotely.com/remote-jobs/datavant-cpc-processor-customer-support-afterhours?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Mon, 23 Nov 2026 17:00:10 +0000",
       "tags": []
@@ -91,7 +99,7 @@
     {
       "title": "Digital Adoption &amp; Lifecycle Manager (Customer Success)",
       "company": "Mixpanel",
-      "url": "https://weworkremotely.com/remote-jobs/mixpanel-digital-adoption-lifecycle-manager-customer-success",
+      "url": "https://weworkremotely.com/remote-jobs/mixpanel-digital-adoption-lifecycle-manager-customer-success?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Sun, 22 Nov 2026 18:31:46 +0000",
       "tags": []
@@ -99,7 +107,7 @@
     {
       "title": "Paralegal",
       "company": "Tines",
-      "url": "https://weworkremotely.com/remote-jobs/tines-paralegal",
+      "url": "https://weworkremotely.com/remote-jobs/tines-paralegal?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Sun, 22 Nov 2026 06:02:33 +0000",
       "tags": []
@@ -107,7 +115,7 @@
     {
       "title": "Remote Customer Support Specialist",
       "company": "Resolv.Global",
-      "url": "https://weworkremotely.com/remote-jobs/resolv-global-remote-customer-support-specialist",
+      "url": "https://weworkremotely.com/remote-jobs/resolv-global-remote-customer-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Sat, 21 Nov 2026 17:00:09 +0000",
       "tags": []
@@ -115,7 +123,7 @@
     {
       "title": "Customer Success Manager (AI Success Architect)",
       "company": "Asana",
-      "url": "https://weworkremotely.com/remote-jobs/asana-customer-success-manager-ai-success-architect",
+      "url": "https://weworkremotely.com/remote-jobs/asana-customer-success-manager-ai-success-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Fri, 20 Nov 2026 18:30:52 +0000",
       "tags": []
@@ -123,7 +131,7 @@
     {
       "title": "Customer Success Manager II - EMEA",
       "company": "Tines",
-      "url": "https://weworkremotely.com/remote-jobs/tines-customer-success-manager-ii-emea",
+      "url": "https://weworkremotely.com/remote-jobs/tines-customer-success-manager-ii-emea?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Fri, 20 Nov 2026 06:01:44 +0000",
       "tags": []
@@ -131,7 +139,7 @@
     {
       "title": "Customer Success Manager",
       "company": "Airtable",
-      "url": "https://weworkremotely.com/remote-jobs/airtable-customer-success-manager",
+      "url": "https://weworkremotely.com/remote-jobs/airtable-customer-success-manager?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Thu, 19 Nov 2026 18:31:14 +0000",
       "tags": []
@@ -139,7 +147,7 @@
     {
       "title": "CPC Processor Customer Support",
       "company": "Datavant",
-      "url": "https://weworkremotely.com/remote-jobs/datavant-cpc-processor-customer-support",
+      "url": "https://weworkremotely.com/remote-jobs/datavant-cpc-processor-customer-support?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Thu, 19 Nov 2026 17:00:24 +0000",
       "tags": []
@@ -147,7 +155,7 @@
     {
       "title": "CRM Software Engineer",
       "company": "Partner One Capital",
-      "url": "https://weworkremotely.com/remote-jobs/partner-one-capital-crm-software-engineer",
+      "url": "https://weworkremotely.com/remote-jobs/partner-one-capital-crm-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Tue, 10 Nov 2026 16:39:41 +0000",
       "tags": []
@@ -155,7 +163,7 @@
     {
       "title": "Zoho CRM Developer",
       "company": "Appsierra Group",
-      "url": "https://weworkremotely.com/remote-jobs/appsierra-group-zoho-crm-developer",
+      "url": "https://weworkremotely.com/remote-jobs/appsierra-group-zoho-crm-developer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Thu, 05 Nov 2026 06:51:29 +0000",
       "tags": []
@@ -163,7 +171,7 @@
     {
       "title": "Director, Corporate FP&amp;A",
       "company": "BeyondTrust",
-      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-director-corporate-fp-a",
+      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-director-corporate-fp-a?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Fri, 04 Dec 2026 18:32:57 +0000",
       "tags": []
@@ -171,7 +179,7 @@
     {
       "title": "Director of Technology &amp; AI (2214)",
       "company": "Kooner Fleet Management Solutions",
-      "url": "https://weworkremotely.com/remote-jobs/kooner-fleet-management-solutions-director-of-technology-ai-2214",
+      "url": "https://weworkremotely.com/remote-jobs/kooner-fleet-management-solutions-director-of-technology-ai-2214?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Wed, 02 Dec 2026 16:20:22 +0000",
       "tags": []
@@ -179,7 +187,7 @@
     {
       "title": "Data Strategy Operations Manager",
       "company": "Abnormal",
-      "url": "https://weworkremotely.com/remote-jobs/abnormal-data-strategy-operations-manager",
+      "url": "https://weworkremotely.com/remote-jobs/abnormal-data-strategy-operations-manager?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Fri, 27 Nov 2026 06:02:03 +0000",
       "tags": []
@@ -187,7 +195,7 @@
     {
       "title": "Director, Revenue Accounting",
       "company": "6sense",
-      "url": "https://weworkremotely.com/remote-jobs/6sense-director-revenue-accounting",
+      "url": "https://weworkremotely.com/remote-jobs/6sense-director-revenue-accounting?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Thu, 26 Nov 2026 06:02:34 +0000",
       "tags": []
@@ -195,7 +203,7 @@
     {
       "title": "Lead Integration Architect",
       "company": "Oddball",
-      "url": "https://weworkremotely.com/remote-jobs/oddball-lead-integration-architect",
+      "url": "https://weworkremotely.com/remote-jobs/oddball-lead-integration-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Mon, 23 Nov 2026 17:01:36 +0000",
       "tags": []
@@ -203,7 +211,7 @@
     {
       "title": "Senior Accounting Manager",
       "company": "LaunchDarkly",
-      "url": "https://weworkremotely.com/remote-jobs/launchdarkly-senior-accounting-manager",
+      "url": "https://weworkremotely.com/remote-jobs/launchdarkly-senior-accounting-manager?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Mon, 23 Nov 2026 06:01:42 +0000",
       "tags": []
@@ -211,7 +219,7 @@
     {
       "title": "Sr. Security Operations Manager",
       "company": "Carrot",
-      "url": "https://weworkremotely.com/remote-jobs/carrot-sr-security-operations-manager",
+      "url": "https://weworkremotely.com/remote-jobs/carrot-sr-security-operations-manager?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Mon, 23 Nov 2026 06:00:54 +0000",
       "tags": []
@@ -219,7 +227,7 @@
     {
       "title": "Executive Assistant",
       "company": "Maven Clinic",
-      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-executive-assistant",
+      "url": "https://weworkremotely.com/remote-jobs/maven-clinic-executive-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Sun, 22 Nov 2026 18:32:30 +0000",
       "tags": []
@@ -227,7 +235,7 @@
     {
       "title": "Senior Accountant",
       "company": "A La C.A.R.T.E. Solutions",
-      "url": "https://weworkremotely.com/remote-jobs/a-la-c-a-r-t-e-solutions-senior-accountant",
+      "url": "https://weworkremotely.com/remote-jobs/a-la-c-a-r-t-e-solutions-senior-accountant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Wed, 18 Nov 2026 11:31:51 +0000",
       "tags": []
@@ -235,7 +243,7 @@
     {
       "title": "Shield Program Lead",
       "company": "Guesty",
-      "url": "https://weworkremotely.com/remote-jobs/guesty-shield-program-lead",
+      "url": "https://weworkremotely.com/remote-jobs/guesty-shield-program-lead?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Fri, 06 Nov 2026 07:13:02 +0000",
       "tags": []
@@ -243,7 +251,7 @@
     {
       "title": "Offshore Virtual Executive Assistant to the CEO",
       "company": "Collective Residential",
-      "url": "https://weworkremotely.com/remote-jobs/collective-residential-offshore-virtual-executive-assistant-to-the-ceo",
+      "url": "https://weworkremotely.com/remote-jobs/collective-residential-offshore-virtual-executive-assistant-to-the-ceo?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Fri, 06 Nov 2026 07:13:00 +0000",
       "tags": []
@@ -251,7 +259,7 @@
     {
       "title": "Accounts Payable Accountant",
       "company": "Stayd Collective",
-      "url": "https://weworkremotely.com/remote-jobs/stayd-collective-accounts-payable-accountant",
+      "url": "https://weworkremotely.com/remote-jobs/stayd-collective-accounts-payable-accountant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Fri, 06 Nov 2026 04:39:12 +0000",
       "tags": []
@@ -259,7 +267,7 @@
     {
       "title": "AI Enablement Consultant",
       "company": "RGP",
-      "url": "https://weworkremotely.com/remote-jobs/rgp-ai-enablement-consultant",
+      "url": "https://weworkremotely.com/remote-jobs/rgp-ai-enablement-consultant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Fri, 06 Nov 2026 04:39:06 +0000",
       "tags": []
@@ -561,6 +569,17 @@
       ]
     },
     {
+      "title": "Senior Property Accountant",
+      "company": "iSupport Worldwide",
+      "url": "https://jobs.workable.com/view/kJHRvhNe18D7zD9iQ54YkJ/senior-property-accountant-in-pasig-at-isupport-worldwide",
+      "source": "Workable",
+      "date": "2026-12-05T00:19:07.368Z",
+      "tags": [
+        "Full-time",
+        "Pasig, Metro Manila, Philippines"
+      ]
+    },
+    {
       "title": "Community Manager | Rambler - Austin, TX",
       "company": "LV Collective",
       "url": "https://jobs.workable.com/view/jnRMqzkxf29D6GtDF5Wybv/community-manager-%7C-rambler---austin%2C-tx-in-austin-at-lv-collective",
@@ -576,7 +595,7 @@
       "company": "City Wide Facility Solutions",
       "url": "https://jobs.workable.com/view/7XRwqMksAFvQSPNwXhYKJW/account-representative-%2F-account-manager-%2F-project-manager-in-burnaby-at-city-wide-facility-solutions",
       "source": "Workable",
-      "date": "2026-12-04T04:56:58.380Z",
+      "date": "2026-12-05T03:44:12.287Z",
       "tags": [
         "Full-time",
         "Burnaby, British Columbia, Canada"
@@ -636,28 +655,6 @@
       ]
     },
     {
-      "title": "Move-In Coordinator",
-      "company": "VSF Rentals",
-      "url": "https://jobs.workable.com/view/kB3PXGBv6ANgynn9F5oYeG/remote-move-in-coordinator-in-philippines-at-vsf-rentals",
-      "source": "Workable",
-      "date": "2026-12-02T18:07:25.940Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Accounting Team Leader",
-      "company": "Moving Doors",
-      "url": "https://jobs.workable.com/view/5Jr7MyC9syAkGxXjH8GHFV/hybrid-accounting-team-leader-in-limassol-at-moving-doors",
-      "source": "Workable",
-      "date": "2026-12-02T11:34:12.885Z",
-      "tags": [
-        "Full-time",
-        "Limassol, Limassol, Cyprus"
-      ]
-    },
-    {
       "title": "Health Operations Executive- Insurance Platform",
       "company": "Aura Technologies",
       "url": "https://jobs.workable.com/view/mRGqAkD9uXdgQmcrctWyyu/health-operations-executive--insurance-platform-in-dubai-at-aura-technologies",
@@ -702,6 +699,17 @@
     {
       "title": "Client Tech VA",
       "company": "AI Acquisition",
+      "url": "https://jobs.workable.com/view/pUYrwox9PCrNGhTCuZUVtv/remote-client-tech-va-in-philippines-at-ai-acquisition",
+      "source": "Workable",
+      "date": "2026-05-28T09:58:41.283Z",
+      "tags": [
+        "Other",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Client Tech VA",
+      "company": "AI Acquisition",
       "url": "https://jobs.workable.com/view/sor2grntdSpapD7yceLzz7/remote-client-tech-va-in-poland-at-ai-acquisition",
       "source": "Workable",
       "date": "2026-05-28T09:58:42.143Z",
@@ -716,17 +724,6 @@
       "url": "https://jobs.workable.com/view/c5v7qQim6eCdqCZ5kKbZUA/remote-client-tech-va-in-south-africa-at-ai-acquisition",
       "source": "Workable",
       "date": "2026-05-28T09:58:41.187Z",
-      "tags": [
-        "Other",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Client Tech VA",
-      "company": "AI Acquisition",
-      "url": "https://jobs.workable.com/view/pUYrwox9PCrNGhTCuZUVtv/remote-client-tech-va-in-philippines-at-ai-acquisition",
-      "source": "Workable",
-      "date": "2026-05-28T09:58:41.283Z",
       "tags": [
         "Other",
         "Remote"
@@ -922,23 +919,23 @@
     {
       "title": "AI Workflow Engineer/Automation Architect",
       "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/iEUjnzBrSMSJWF3LJhJSCX/hybrid-ai-workflow-engineer%2Fautomation-architect-in-colorado-springs-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:52:01.640Z",
-      "tags": [
-        "Full-time",
-        "Colorado Springs, Colorado, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
       "url": "https://jobs.workable.com/view/fScP3SsqnpDGPcAcXfGuQp/hybrid-ai-workflow-engineer%2Fautomation-architect-in-oakland-at-modern-family-law",
       "source": "Workable",
       "date": "2026-11-12T20:52:07.121Z",
       "tags": [
         "Full-time",
         "Oakland, California, United States"
+      ]
+    },
+    {
+      "title": "AI Workflow Engineer/Automation Architect",
+      "company": "Modern Family Law",
+      "url": "https://jobs.workable.com/view/iEUjnzBrSMSJWF3LJhJSCX/hybrid-ai-workflow-engineer%2Fautomation-architect-in-colorado-springs-at-modern-family-law",
+      "source": "Workable",
+      "date": "2026-11-12T20:52:01.640Z",
+      "tags": [
+        "Full-time",
+        "Colorado Springs, Colorado, United States"
       ]
     },
     {
@@ -955,23 +952,23 @@
     {
       "title": "AI Workflow Engineer/Automation Architect",
       "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/xkHhxvB3BCg3ZnFyZkjoCG/hybrid-ai-workflow-engineer%2Fautomation-architect-in-dallas-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:51:56.805Z",
-      "tags": [
-        "Full-time",
-        "Dallas, Texas, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
       "url": "https://jobs.workable.com/view/snGFpW4pG19xLnUvdSLncD/hybrid-ai-workflow-engineer%2Fautomation-architect-in-fort-collins-at-modern-family-law",
       "source": "Workable",
       "date": "2026-11-12T20:52:02.165Z",
       "tags": [
         "Full-time",
         "Fort Collins, Colorado, United States"
+      ]
+    },
+    {
+      "title": "AI Workflow Engineer/Automation Architect",
+      "company": "Modern Family Law",
+      "url": "https://jobs.workable.com/view/xkHhxvB3BCg3ZnFyZkjoCG/hybrid-ai-workflow-engineer%2Fautomation-architect-in-dallas-at-modern-family-law",
+      "source": "Workable",
+      "date": "2026-11-12T20:51:56.805Z",
+      "tags": [
+        "Full-time",
+        "Dallas, Texas, United States"
       ]
     },
     {
@@ -1088,27 +1085,19 @@
       "tags": []
     },
     {
+      "title": "Part-Time Community Manager & Virtual Assistant",
+      "company": "Own Your Money",
+      "url": "https://www.indeed.com/viewjob?jk=f4d8db7cefd0c486",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-01",
+      "tags": []
+    },
+    {
       "title": "Mental Health Virtual Assistant - US ONLY",
       "company": "Therapy Practice Solutions",
       "url": "https://www.indeed.com/viewjob?jk=197dcbc098186e58",
       "source": "JobSpy/indeed",
       "date": "2026-11-29",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant Administrator / Data Entry Specialist",
-      "company": "Rankwell Global",
-      "url": "https://www.linkedin.com/jobs/view/4498503054",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-04",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "Rankwell Global",
-      "url": "https://www.linkedin.com/jobs/view/4498286802",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-04",
       "tags": []
     },
     {
@@ -1144,6 +1133,14 @@
       "tags": []
     },
     {
+      "title": "Virtual Assistant | Full-Time",
+      "company": "Wincrest Technologies",
+      "url": "https://www.linkedin.com/jobs/view/4498110296",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
       "title": "Virtual Assistant – Be the Driving Force Behind Smarter Systems and Seamless Operations",
       "company": "Elephant Teams",
       "url": "https://www.linkedin.com/jobs/view/4496310205",
@@ -1169,16 +1166,32 @@
     },
     {
       "title": "Senior Executive Assistant",
-      "company": "Veta Virtual",
-      "url": "https://www.linkedin.com/jobs/view/4461393365",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-28",
+      "company": "Cornerstone OnDemand",
+      "url": "https://www.indeed.com/viewjob?jk=d117cc1c045606f1",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-05",
       "tags": []
     },
     {
       "title": "Executive Assistant",
       "company": "UL Research Institutes",
       "url": "https://www.indeed.com/viewjob?jk=990fd58cd16948a1",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-04",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant (U.S.A. Remote)",
+      "company": "LS Group Staff",
+      "url": "https://www.indeed.com/viewjob?jk=1a5db67e66be021b",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-04",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "Thrivent",
+      "url": "https://www.indeed.com/viewjob?jk=42fc68d94978a9a5",
       "source": "JobSpy/indeed",
       "date": "2026-12-04",
       "tags": []
@@ -1193,32 +1206,8 @@
     },
     {
       "title": "Executive Assistant",
-      "company": "Thrivent",
-      "url": "https://www.indeed.com/viewjob?jk=42fc68d94978a9a5",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-04",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant- Business Operations",
-      "company": "Inspired Interiors",
-      "url": "https://www.indeed.com/viewjob?jk=c31372dc020939f6",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-03",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant",
       "company": "Cellebrite",
       "url": "https://www.indeed.com/viewjob?jk=b417d11994cdb48a",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-03",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant and Project Coordinator - Diagnostics Platform",
-      "company": "DX Group Staff",
-      "url": "https://www.indeed.com/viewjob?jk=46ae16a9f0382d1f",
       "source": "JobSpy/indeed",
       "date": "2026-12-03",
       "tags": []
@@ -1256,6 +1245,14 @@
       "tags": []
     },
     {
+      "title": "Property Management - Back-Office Support (Bilingual: English & Spanish)",
+      "company": "MagaHire",
+      "url": "https://www.indeed.com/viewjob?jk=00fbc8fb1c9c946f",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-04",
+      "tags": []
+    },
+    {
       "title": "Assistant Property Manager",
       "company": "Olive Tree Management",
       "url": "https://www.indeed.com/viewjob?jk=af4a7c995f58b973",
@@ -1280,14 +1277,6 @@
       "tags": []
     },
     {
-      "title": "Regional Property Manager",
-      "company": "Encore Property Management",
-      "url": "https://www.indeed.com/viewjob?jk=d2c8dc0ad3f8e7a3",
-      "source": "JobSpy/indeed",
-      "date": "2026-11-27",
-      "tags": []
-    },
-    {
       "title": "Property Manager - Condominiums",
       "company": "F3 Marina",
       "url": "https://www.linkedin.com/jobs/view/4496132713",
@@ -1299,6 +1288,14 @@
       "title": "Property Manager",
       "company": "Mission Rock Residential, LLC",
       "url": "https://www.linkedin.com/jobs/view/4498288390",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-04",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Mission Rock Residential, LLC",
+      "url": "https://www.linkedin.com/jobs/view/4498815717",
       "source": "JobSpy/linkedin",
       "date": "2026-12-04",
       "tags": []
@@ -1321,8 +1318,24 @@
     },
     {
       "title": "Property Manager",
+      "company": "KW PROPERTY MANAGEMENT AND CONSULTING",
+      "url": "https://www.linkedin.com/jobs/view/4494390824",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
       "company": "Point Real Estate Management LLC | PRM",
       "url": "https://www.linkedin.com/jobs/view/4497891011",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Harbor Group Management Company",
+      "url": "https://www.linkedin.com/jobs/view/4496985728",
       "source": "JobSpy/linkedin",
       "date": "2026-12-03",
       "tags": []
@@ -1339,14 +1352,6 @@
       "title": "Property Manager - Satori Town Center",
       "company": "Pegasus Residential",
       "url": "https://www.linkedin.com/jobs/view/4496533589",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-02",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "KW PROPERTY MANAGEMENT AND CONSULTING",
-      "url": "https://www.linkedin.com/jobs/view/4494396459",
       "source": "JobSpy/linkedin",
       "date": "2026-12-02",
       "tags": []
@@ -1376,35 +1381,11 @@
       "tags": []
     },
     {
-      "title": "Property Manager",
-      "company": "NM Residential",
-      "url": "https://www.linkedin.com/jobs/view/4495341355",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-27",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Armco",
-      "url": "https://www.linkedin.com/jobs/view/4495879946",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-27",
-      "tags": []
-    },
-    {
       "title": "Senior Analyst, Insurance Operations",
       "company": "Lemonade Insurance Company",
       "url": "https://www.indeed.com/viewjob?jk=781bfef45fadbe2e",
       "source": "JobSpy/indeed",
       "date": "2026-12-04",
-      "tags": []
-    },
-    {
-      "title": "Cloud Automation Specialist",
-      "company": "BV Teck",
-      "url": "https://www.indeed.com/viewjob?jk=19a018412ad72395",
-      "source": "JobSpy/indeed",
-      "date": "2026-11-30",
       "tags": []
     },
     {
@@ -1416,11 +1397,27 @@
       "tags": []
     },
     {
+      "title": "Cloud Automation Specialist",
+      "company": "BV Teck",
+      "url": "https://www.indeed.com/viewjob?jk=19a018412ad72395",
+      "source": "JobSpy/indeed",
+      "date": "2026-11-30",
+      "tags": []
+    },
+    {
       "title": "AI Automation & Workflow Developer",
       "company": "Navguide Solutions",
       "url": "https://www.linkedin.com/jobs/view/4495477571",
       "source": "JobSpy/linkedin",
       "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "title": "AI / Automation Engineer",
+      "company": "RETAL",
+      "url": "https://www.linkedin.com/jobs/view/4495164549",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-02",
       "tags": []
     },
     {
@@ -1440,14 +1437,6 @@
       "tags": []
     },
     {
-      "title": "Senior Agent Test Automation Engineer",
-      "company": "Halcyon Tech",
-      "url": "https://www.indeed.com/viewjob?jk=ad1ef3387badcfc9",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-04",
-      "tags": []
-    },
-    {
       "title": "QA Automation Engineer",
       "company": "Whisker Labs",
       "url": "https://www.indeed.com/viewjob?jk=28d7a3b7b02cd590",
@@ -1464,19 +1453,19 @@
       "tags": []
     },
     {
-      "title": "AI Workflow & Automation Engineer (Remote - Balkans & Philippines only) Remote",
-      "company": "CAKE.com",
-      "url": "https://www.indeed.com/viewjob?jk=8be9c87928ea1ef1",
+      "title": "Senior Test Automation Engineer I (SDET)",
+      "company": "iRhythm Technologies",
+      "url": "https://www.indeed.com/viewjob?jk=4e2b99fd5e6a906c",
       "source": "JobSpy/indeed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "tags": []
     },
     {
-      "title": "AI Workflow Automation Consultant",
-      "company": "BV Teck",
-      "url": "https://www.indeed.com/viewjob?jk=f2c72bc133421620",
+      "title": "QA Automation Engineer",
+      "company": "Technatomy Corporation",
+      "url": "https://www.indeed.com/viewjob?jk=2becdc1029fd4e11",
       "source": "JobSpy/indeed",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "tags": []
     },
     {
