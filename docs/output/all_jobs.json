@@ -1,11 +1,41 @@
 {
-  "generatedAt": "2026-12-06T06:15:50.659Z",
-  "count": 150,
+  "generatedAt": "2026-12-06T19:58:38.311Z",
+  "count": 153,
   "sources": {
-    "node": 103,
-    "jobspy": 47
+    "node": 105,
+    "jobspy": 48
   },
   "jobs": [
+    {
+      "title": "QA Lead, AI Quality Engineering",
+      "company": "Urrly",
+      "url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+      "source": "RemoteOK",
+      "date": "2026-12-05T15:40:04+00:00",
+      "tags": [
+        "devops"
+      ]
+    },
+    {
+      "title": "Director, Strategy & Operations",
+      "company": "Urrly",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
+      "source": "RemoteOK",
+      "date": "2026-12-05T15:20:04+00:00",
+      "tags": [
+        "exec"
+      ]
+    },
+    {
+      "title": "LATAM - Jr Solutions Developer",
+      "company": "Ruvixx",
+      "url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
+      "source": "RemoteOK",
+      "date": "2026-12-05T13:00:04+00:00",
+      "tags": [
+        "programming"
+      ]
+    },
     {
       "title": "LATAM- Virtual Events Coordinator  (Argentina Listed for Platform Purposes)",
       "company": "Ruvixx",
@@ -17,11 +47,21 @@
       ]
     },
     {
-      "title": "Forward Deployed Engineer",
-      "company": "Fin",
-      "url": "https://jobicy.com/jobs/163496-forward-deployed-engineer-14",
+      "title": "Site Reliability Engineer (Forward Deployed)",
+      "company": "Teleport",
+      "url": "https://jobicy.com/jobs/167781-site-reliability-engineer-forward-deployed",
       "source": "Jobicy",
-      "date": "2026-12-06T03:14:09+00:00",
+      "date": "2026-12-06T15:02:22+00:00",
+      "tags": [
+        "DevOps & Infrastructure"
+      ]
+    },
+    {
+      "title": "Senior Backend Engineer",
+      "company": "Teleport",
+      "url": "https://jobicy.com/jobs/167777-senior-backend-engineer-20",
+      "source": "Jobicy",
+      "date": "2026-12-06T15:01:56+00:00",
       "tags": [
         "Software Engineering"
       ]
@@ -240,22 +280,6 @@
       "url": "https://weworkremotely.com/remote-jobs/a-la-c-a-r-t-e-solutions-senior-accountant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Wed, 18 Nov 2026 11:31:51 +0000",
-      "tags": []
-    },
-    {
-      "title": "Shield Program Lead",
-      "company": "Guesty",
-      "url": "https://weworkremotely.com/remote-jobs/guesty-shield-program-lead?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
-      "source": "We Work Remotely",
-      "date": "Fri, 06 Nov 2026 07:13:02 +0000",
-      "tags": []
-    },
-    {
-      "title": "Offshore Virtual Executive Assistant to the CEO",
-      "company": "Collective Residential",
-      "url": "https://weworkremotely.com/remote-jobs/collective-residential-offshore-virtual-executive-assistant-to-the-ceo?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
-      "source": "We Work Remotely",
-      "date": "Fri, 06 Nov 2026 07:13:00 +0000",
       "tags": []
     },
     {
@@ -570,7 +594,7 @@
       "company": "City Wide Facility Solutions",
       "url": "https://jobs.workable.com/view/7XRwqMksAFvQSPNwXhYKJW/account-representative-%2F-account-manager-%2F-project-manager-in-burnaby-at-city-wide-facility-solutions",
       "source": "Workable",
-      "date": "2026-12-05T16:32:28.373Z",
+      "date": "2026-12-06T16:35:25.544Z",
       "tags": [
         "Full-time",
         "Burnaby, British Columbia, Canada"
@@ -916,23 +940,23 @@
     {
       "title": "AI Workflow Engineer/Automation Architect",
       "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/28GHTUdtmHsrLU4twZLeZV/hybrid-ai-workflow-engineer%2Fautomation-architect-in-seattle-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:52:03.948Z",
-      "tags": [
-        "Full-time",
-        "Seattle, Washington, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
       "url": "https://jobs.workable.com/view/xkHhxvB3BCg3ZnFyZkjoCG/hybrid-ai-workflow-engineer%2Fautomation-architect-in-dallas-at-modern-family-law",
       "source": "Workable",
       "date": "2026-11-12T20:51:56.805Z",
       "tags": [
         "Full-time",
         "Dallas, Texas, United States"
+      ]
+    },
+    {
+      "title": "AI Workflow Engineer/Automation Architect",
+      "company": "Modern Family Law",
+      "url": "https://jobs.workable.com/view/28GHTUdtmHsrLU4twZLeZV/hybrid-ai-workflow-engineer%2Fautomation-architect-in-seattle-at-modern-family-law",
+      "source": "Workable",
+      "date": "2026-11-12T20:52:03.948Z",
+      "tags": [
+        "Full-time",
+        "Seattle, Washington, United States"
       ]
     },
     {
@@ -1044,9 +1068,9 @@
       ]
     },
     {
-      "title": "Executive Assistant (U.S.A. Remote)",
-      "company": "LS Group Staff",
-      "url": "https://www.indeed.com/viewjob?jk=1a5db67e66be021b",
+      "title": "Video Editor / Creative Virtual Assistant",
+      "company": "Brian Davila Ltd.",
+      "url": "https://www.indeed.com/viewjob?jk=15c376701a2b219c",
       "source": "JobSpy/indeed",
       "date": "2026-12-04",
       "tags": []
@@ -1060,43 +1084,19 @@
       "tags": []
     },
     {
+      "title": "Part-Time Community Manager & Virtual Assistant",
+      "company": "Own Your Money",
+      "url": "https://www.indeed.com/viewjob?jk=f4d8db7cefd0c486",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-01",
+      "tags": []
+    },
+    {
       "title": "Mental Health Virtual Assistant - US ONLY",
       "company": "Therapy Practice Solutions",
       "url": "https://www.indeed.com/viewjob?jk=197dcbc098186e58",
       "source": "JobSpy/indeed",
       "date": "2026-11-29",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "Zeynel Şahin Call Center",
-      "url": "https://www.linkedin.com/jobs/view/4498931813",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-06",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "Zeynel Şahin Call Center",
-      "url": "https://www.linkedin.com/jobs/view/4498934756",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-06",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "Breakwater Psychology",
-      "url": "https://www.linkedin.com/jobs/view/4498931815",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-06",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant – Remote Staffing",
-      "company": "Virtustant",
-      "url": "https://www.linkedin.com/jobs/view/4496196233",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-06",
       "tags": []
     },
     {
@@ -1148,6 +1148,14 @@
       "tags": []
     },
     {
+      "title": "Executive Assistant",
+      "company": "Scoutly",
+      "url": "https://www.linkedin.com/jobs/view/4475944009",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
       "title": "Virtual Assistant – Be the Driving Force Behind Smarter Systems and Seamless Operations",
       "company": "Elephant Teams",
       "url": "https://www.linkedin.com/jobs/view/4496310205",
@@ -1156,25 +1164,17 @@
       "tags": []
     },
     {
-      "title": "Senior Executive Assistant",
-      "company": "Veta Virtual",
-      "url": "https://www.linkedin.com/jobs/view/4461373745",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-29",
-      "tags": []
-    },
-    {
-      "title": "Senior Executive Assistant",
-      "company": "Cornerstone OnDemand",
-      "url": "https://www.indeed.com/viewjob?jk=d117cc1c045606f1",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-05",
-      "tags": []
-    },
-    {
       "title": "Executive Assistant",
       "company": "UL Research Institutes",
       "url": "https://www.indeed.com/viewjob?jk=990fd58cd16948a1",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-04",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant (U.S.A. Remote)",
+      "company": "LS Group Staff",
+      "url": "https://www.indeed.com/viewjob?jk=1a5db67e66be021b",
       "source": "JobSpy/indeed",
       "date": "2026-12-04",
       "tags": []
@@ -1228,99 +1228,11 @@
       "tags": []
     },
     {
-      "title": "Executive assistant to director",
-      "company": "Neuraleap Group",
-      "url": "https://www.linkedin.com/jobs/view/4497726967",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-05",
-      "tags": []
-    },
-    {
-      "title": "Sr. Executive Assistant",
-      "company": "Viral Nation",
-      "url": "https://www.linkedin.com/jobs/view/4497568492",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-04",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant to Chief Executive Officer",
-      "company": "SocialPost DigitalMedia",
-      "url": "https://www.linkedin.com/jobs/view/4495486965",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-03",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant to the Managing Partner",
-      "company": "Davidson & Company LLP",
-      "url": "https://www.linkedin.com/jobs/view/4495436665",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-03",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant to the CFO",
-      "company": "The Washington Post",
-      "url": "https://www.linkedin.com/jobs/view/4481795561",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-02",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant to CEO / President",
-      "company": "Seva Enterprise LLP",
-      "url": "https://www.linkedin.com/jobs/view/4497625090",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-02",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant to Adviser",
-      "company": "nextjobz",
-      "url": "https://www.linkedin.com/jobs/view/4487407793",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-01",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant to Chief Financial Officer",
-      "company": "Team Computers",
-      "url": "https://www.linkedin.com/jobs/view/4496277531",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-01",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant to Managing Director",
-      "company": "White Force Group",
-      "url": "https://www.linkedin.com/jobs/view/4496740935",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-01",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant",
-      "company": "Valard Construction",
-      "url": "https://www.linkedin.com/jobs/view/4496396934",
-      "source": "JobSpy/linkedin",
-      "date": "2026-11-30",
-      "tags": []
-    },
-    {
       "title": "Property Management - Back-Office Support (Bilingual: English & Spanish)",
       "company": "MagaHire",
       "url": "https://www.indeed.com/viewjob?jk=00fbc8fb1c9c946f",
       "source": "JobSpy/indeed",
       "date": "2026-12-04",
-      "tags": []
-    },
-    {
-      "title": "Assistant Property Manager",
-      "company": "Olive Tree Management",
-      "url": "https://www.indeed.com/viewjob?jk=af4a7c995f58b973",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-03",
       "tags": []
     },
     {
@@ -1336,6 +1248,118 @@
       "company": "Allstates Property Management",
       "url": "https://www.indeed.com/viewjob?jk=1ea1398062db92f3",
       "source": "JobSpy/indeed",
+      "date": "2026-11-30",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Realestate",
+      "url": "https://www.linkedin.com/jobs/view/4497733355",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-05",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Harbor Group Management Company",
+      "url": "https://www.linkedin.com/jobs/view/4489801675",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-05",
+      "tags": []
+    },
+    {
+      "title": "Property Manager - Condominiums",
+      "company": "F3 Marina",
+      "url": "https://www.linkedin.com/jobs/view/4496132713",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-04",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Mission Rock Residential, LLC",
+      "url": "https://www.linkedin.com/jobs/view/4498288390",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-04",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Mission Rock Residential, LLC",
+      "url": "https://www.linkedin.com/jobs/view/4498815717",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-04",
+      "tags": []
+    },
+    {
+      "title": "Community Property Manager",
+      "company": "Summit Property Management",
+      "url": "https://www.linkedin.com/jobs/view/4496137167",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-04",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Harbor Group Management Company",
+      "url": "https://www.linkedin.com/jobs/view/4496983735",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "KW PROPERTY MANAGEMENT AND CONSULTING",
+      "url": "https://www.linkedin.com/jobs/view/4494390824",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Point Real Estate Management LLC | PRM",
+      "url": "https://www.linkedin.com/jobs/view/4497891011",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "title": "Property Manager - Large Scale Luxury",
+      "company": "KW PROPERTY MANAGEMENT AND CONSULTING",
+      "url": "https://www.linkedin.com/jobs/view/4496972870",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-02",
+      "tags": []
+    },
+    {
+      "title": "Property Manager - Satori Town Center",
+      "company": "Pegasus Residential",
+      "url": "https://www.linkedin.com/jobs/view/4496533589",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-02",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "UniLodge Living Group",
+      "url": "https://www.linkedin.com/jobs/view/4496305518",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-30",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "LyvWell Apartments",
+      "url": "https://www.linkedin.com/jobs/view/4478257540",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-30",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Apartment Management Consultants",
+      "url": "https://www.linkedin.com/jobs/view/4496367719",
+      "source": "JobSpy/linkedin",
       "date": "2026-11-30",
       "tags": []
     },
@@ -1372,6 +1396,38 @@
       "tags": []
     },
     {
+      "title": "Workflow & AI Automation Specialist",
+      "company": "TOMRA",
+      "url": "https://www.linkedin.com/jobs/view/4498975399",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-06",
+      "tags": []
+    },
+    {
+      "title": "AI Automation & Workflow Developer",
+      "company": "Navguide Solutions",
+      "url": "https://www.linkedin.com/jobs/view/4495477571",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-03",
+      "tags": []
+    },
+    {
+      "title": "AI and Automation Specialist",
+      "company": "Compare Club",
+      "url": "https://www.linkedin.com/jobs/view/4487876983",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-02",
+      "tags": []
+    },
+    {
+      "title": "AI and Automation Engineer",
+      "company": "Blue Light Card",
+      "url": "https://www.linkedin.com/jobs/view/4487915860",
+      "source": "JobSpy/linkedin",
+      "date": "2026-11-30",
+      "tags": []
+    },
+    {
       "title": "QA Automation Engineer",
       "company": "Whisker Labs",
       "url": "https://www.indeed.com/viewjob?jk=28d7a3b7b02cd590",
@@ -1392,30 +1448,6 @@
       "company": "iRhythm Technologies",
       "url": "https://www.indeed.com/viewjob?jk=4e2b99fd5e6a906c",
       "source": "JobSpy/indeed",
-      "date": "2026-12-01",
-      "tags": []
-    },
-    {
-      "title": "Automation Engineer",
-      "company": "Voyager Technologies",
-      "url": "https://www.linkedin.com/jobs/view/4467113347",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-03",
-      "tags": []
-    },
-    {
-      "title": "AI / Automation Engineer",
-      "company": "RETAL",
-      "url": "https://www.linkedin.com/jobs/view/4495164549",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-02",
-      "tags": []
-    },
-    {
-      "title": "Enterprise Automation Engineer - Onsite Louisville, KY",
-      "company": "Stock Yards Bank & Trust",
-      "url": "https://www.linkedin.com/jobs/view/4494875852",
-      "source": "JobSpy/linkedin",
       "date": "2026-12-01",
       "tags": []
     }

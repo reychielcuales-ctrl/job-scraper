@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-06T06:15:26.933Z",
-  "count": 103,
+  "generatedAt": "2026-12-06T19:58:14.687Z",
+  "count": 105,
   "jobs": [
+    {
+      "title": "QA Lead, AI Quality Engineering",
+      "company": "Urrly",
+      "url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+      "source": "RemoteOK",
+      "date": "2026-12-05T15:40:04+00:00",
+      "tags": [
+        "devops"
+      ]
+    },
+    {
+      "title": "Director, Strategy & Operations",
+      "company": "Urrly",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
+      "source": "RemoteOK",
+      "date": "2026-12-05T15:20:04+00:00",
+      "tags": [
+        "exec"
+      ]
+    },
+    {
+      "title": "LATAM - Jr Solutions Developer",
+      "company": "Ruvixx",
+      "url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
+      "source": "RemoteOK",
+      "date": "2026-12-05T13:00:04+00:00",
+      "tags": [
+        "programming"
+      ]
+    },
     {
       "title": "LATAM- Virtual Events Coordinator  (Argentina Listed for Platform Purposes)",
       "company": "Ruvixx",
@@ -13,11 +43,21 @@
       ]
     },
     {
-      "title": "Forward Deployed Engineer",
-      "company": "Fin",
-      "url": "https://jobicy.com/jobs/163496-forward-deployed-engineer-14",
+      "title": "Site Reliability Engineer (Forward Deployed)",
+      "company": "Teleport",
+      "url": "https://jobicy.com/jobs/167781-site-reliability-engineer-forward-deployed",
       "source": "Jobicy",
-      "date": "2026-12-06T03:14:09+00:00",
+      "date": "2026-12-06T15:02:22+00:00",
+      "tags": [
+        "DevOps & Infrastructure"
+      ]
+    },
+    {
+      "title": "Senior Backend Engineer",
+      "company": "Teleport",
+      "url": "https://jobicy.com/jobs/167777-senior-backend-engineer-20",
+      "source": "Jobicy",
+      "date": "2026-12-06T15:01:56+00:00",
       "tags": [
         "Software Engineering"
       ]
@@ -236,22 +276,6 @@
       "url": "https://weworkremotely.com/remote-jobs/a-la-c-a-r-t-e-solutions-senior-accountant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Wed, 18 Nov 2026 11:31:51 +0000",
-      "tags": []
-    },
-    {
-      "title": "Shield Program Lead",
-      "company": "Guesty",
-      "url": "https://weworkremotely.com/remote-jobs/guesty-shield-program-lead?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
-      "source": "We Work Remotely",
-      "date": "Fri, 06 Nov 2026 07:13:02 +0000",
-      "tags": []
-    },
-    {
-      "title": "Offshore Virtual Executive Assistant to the CEO",
-      "company": "Collective Residential",
-      "url": "https://weworkremotely.com/remote-jobs/collective-residential-offshore-virtual-executive-assistant-to-the-ceo?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
-      "source": "We Work Remotely",
-      "date": "Fri, 06 Nov 2026 07:13:00 +0000",
       "tags": []
     },
     {
@@ -566,7 +590,7 @@
       "company": "City Wide Facility Solutions",
       "url": "https://jobs.workable.com/view/7XRwqMksAFvQSPNwXhYKJW/account-representative-%2F-account-manager-%2F-project-manager-in-burnaby-at-city-wide-facility-solutions",
       "source": "Workable",
-      "date": "2026-12-05T16:32:28.373Z",
+      "date": "2026-12-06T16:35:25.544Z",
       "tags": [
         "Full-time",
         "Burnaby, British Columbia, Canada"
@@ -912,23 +936,23 @@
     {
       "title": "AI Workflow Engineer/Automation Architect",
       "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/28GHTUdtmHsrLU4twZLeZV/hybrid-ai-workflow-engineer%2Fautomation-architect-in-seattle-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:52:03.948Z",
-      "tags": [
-        "Full-time",
-        "Seattle, Washington, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
       "url": "https://jobs.workable.com/view/xkHhxvB3BCg3ZnFyZkjoCG/hybrid-ai-workflow-engineer%2Fautomation-architect-in-dallas-at-modern-family-law",
       "source": "Workable",
       "date": "2026-11-12T20:51:56.805Z",
       "tags": [
         "Full-time",
         "Dallas, Texas, United States"
+      ]
+    },
+    {
+      "title": "AI Workflow Engineer/Automation Architect",
+      "company": "Modern Family Law",
+      "url": "https://jobs.workable.com/view/28GHTUdtmHsrLU4twZLeZV/hybrid-ai-workflow-engineer%2Fautomation-architect-in-seattle-at-modern-family-law",
+      "source": "Workable",
+      "date": "2026-11-12T20:52:03.948Z",
+      "tags": [
+        "Full-time",
+        "Seattle, Washington, United States"
       ]
     },
     {
