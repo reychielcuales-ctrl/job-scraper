@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T19:58:14.687Z",
-  "count": 105,
+  "generatedAt": "2026-12-07T06:44:01.307Z",
+  "count": 103,
   "jobs": [
     {
       "title": "QA Lead, AI Quality Engineering",
@@ -936,23 +936,23 @@
     {
       "title": "AI Workflow Engineer/Automation Architect",
       "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/xkHhxvB3BCg3ZnFyZkjoCG/hybrid-ai-workflow-engineer%2Fautomation-architect-in-dallas-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:51:56.805Z",
-      "tags": [
-        "Full-time",
-        "Dallas, Texas, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
       "url": "https://jobs.workable.com/view/28GHTUdtmHsrLU4twZLeZV/hybrid-ai-workflow-engineer%2Fautomation-architect-in-seattle-at-modern-family-law",
       "source": "Workable",
       "date": "2026-11-12T20:52:03.948Z",
       "tags": [
         "Full-time",
         "Seattle, Washington, United States"
+      ]
+    },
+    {
+      "title": "AI Workflow Engineer/Automation Architect",
+      "company": "Modern Family Law",
+      "url": "https://jobs.workable.com/view/xkHhxvB3BCg3ZnFyZkjoCG/hybrid-ai-workflow-engineer%2Fautomation-architect-in-dallas-at-modern-family-law",
+      "source": "Workable",
+      "date": "2026-11-12T20:51:56.805Z",
+      "tags": [
+        "Full-time",
+        "Dallas, Texas, United States"
       ]
     },
     {
@@ -1041,26 +1041,6 @@
       "tags": [
         "Full-time",
         "Alpharetta, Georgia, United States"
-      ]
-    },
-    {
-      "title": "Senior AI Engineer",
-      "company": "Intrepid Asia",
-      "url": "https://jobs.workable.com/view/4qQAu3DJiHfzDqPdzTHAdo/hybrid-senior-ai-engineer-in-kuala-lumpur-at-intrepid-asia",
-      "source": "Workable",
-      "date": "2026-12-04T09:15:23.264Z",
-      "tags": [
-        "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia"
-      ]
-    },
-    {
-      "title": "Senior AI Engineer",
-      "company": "Intrepid Asia",
-      "url": "https://jobs.workable.com/view/nS5V6fHv9149D25EpX2U2h/hybrid-senior-ai-engineer-in-ho-chi-minh-city-at-intrepid-asia",
-      "source": "Workable",
-      "date": "2026-12-04T09:15:23.074Z",
-      "tags": [
-        "Ho Chi Minh City, Ho Chi Minh, Vietnam"
       ]
     }
   ]
