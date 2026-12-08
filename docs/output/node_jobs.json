@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-07T06:44:01.307Z",
-  "count": 103,
+  "generatedAt": "2026-12-08T01:28:15.052Z",
+  "count": 106,
   "jobs": [
+    {
+      "title": "Staff Integration Engineer",
+      "company": "ÅURA",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
+      "source": "RemoteOK",
+      "date": "2026-12-07T01:00:12+00:00",
+      "tags": [
+        "devops"
+      ]
+    },
+    {
+      "title": "Senior Integration Engineer",
+      "company": "ÅURA",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
+      "source": "RemoteOK",
+      "date": "2026-12-07T00:40:04+00:00",
+      "tags": [
+        "devops"
+      ]
+    },
     {
       "title": "QA Lead, AI Quality Engineering",
       "company": "Urrly",
@@ -43,24 +63,32 @@
       ]
     },
     {
-      "title": "Site Reliability Engineer (Forward Deployed)",
+      "title": "Senior Backend Engineer - Performance - UK",
       "company": "Teleport",
-      "url": "https://jobicy.com/jobs/167781-site-reliability-engineer-forward-deployed",
+      "url": "https://jobicy.com/jobs/167891-senior-backend-engineer-performance-uk",
       "source": "Jobicy",
-      "date": "2026-12-06T15:02:22+00:00",
-      "tags": [
-        "DevOps & Infrastructure"
-      ]
-    },
-    {
-      "title": "Senior Backend Engineer",
-      "company": "Teleport",
-      "url": "https://jobicy.com/jobs/167777-senior-backend-engineer-20",
-      "source": "Jobicy",
-      "date": "2026-12-06T15:01:56+00:00",
+      "date": "2026-12-07T12:31:12+00:00",
       "tags": [
         "Software Engineering"
       ]
+    },
+    {
+      "title": "Senior Backend Engineer - Performance - Ireland",
+      "company": "Teleport",
+      "url": "https://jobicy.com/jobs/167879-senior-backend-engineer-performance-ireland",
+      "source": "Jobicy",
+      "date": "2026-12-07T12:29:47+00:00",
+      "tags": [
+        "Software Engineering"
+      ]
+    },
+    {
+      "title": "GRC Analyst",
+      "company": "Tines",
+      "url": "https://weworkremotely.com/remote-jobs/tines-grc-analyst?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
+      "source": "We Work Remotely",
+      "date": "Mon, 07 Dec 2026 18:33:29 +0000",
+      "tags": []
     },
     {
       "title": "IT Support Specialist",
@@ -499,6 +527,17 @@
       ]
     },
     {
+      "title": "Snr Manager/ Associate Director, Property Management, East China",
+      "company": "ESR Group",
+      "url": "https://jobs.workable.com/view/pjRrK8xCczgdT8TpwwDRma/snr-manager%2F-associate-director%2C-property-management%2C-east-china-in-shanghai-at-esr-group",
+      "source": "Workable",
+      "date": "2026-09-07T09:59:10.721Z",
+      "tags": [
+        "Full-time",
+        "shanghai, Shanghai Shi, China"
+      ]
+    },
+    {
       "title": "Property Management Maintenance Lead - $500 Sign on Bonus",
       "company": "Wendover Management, LLC",
       "url": "https://jobs.workable.com/view/15Sz6XU9Er4sRkg6Nyp9Md/property-management-maintenance-lead---%24500-sign-on-bonus-in-atlanta-at-wendover-management%2C-llc",
@@ -564,99 +603,134 @@
       ]
     },
     {
-      "title": "Senior Property Accountant",
-      "company": "iSupport Worldwide",
-      "url": "https://jobs.workable.com/view/kJHRvhNe18D7zD9iQ54YkJ/senior-property-accountant-in-pasig-at-isupport-worldwide",
+      "title": "Property Manager-Leasing and Operations",
+      "company": "MGVG Living",
+      "url": "https://jobs.workable.com/view/79yAgd6KwkbFcYT8skt49t/hybrid-property-manager-leasing-and-operations-in-dublin-at-mgvg-living",
       "source": "Workable",
-      "date": "2026-12-05T00:19:07.368Z",
+      "date": "2026-12-07T15:18:46.476Z",
       "tags": [
         "Full-time",
-        "Pasig, Metro Manila, Philippines"
+        "Dublin, Georgia, United States"
       ]
     },
     {
-      "title": "Community Manager | Rambler - Austin, TX",
+      "title": "Property Manager",
+      "company": "Kaizen Asset Management Services",
+      "url": "https://jobs.workable.com/view/cQoWv2Zxi9Su6LC3FpfdRU/property-manager-in-dubai-at-kaizen-asset-management-services",
+      "source": "Workable",
+      "date": "2026-12-07T11:17:33.836Z",
+      "tags": [
+        "Full-time",
+        "Dubai, Dubai, United Arab Emirates"
+      ]
+    },
+    {
+      "title": "Community Manager | Rambler College Park North - College Park, MD",
       "company": "LV Collective",
-      "url": "https://jobs.workable.com/view/jnRMqzkxf29D6GtDF5Wybv/community-manager-%7C-rambler---austin%2C-tx-in-austin-at-lv-collective",
+      "url": "https://jobs.workable.com/view/1ActiVnXm4zPQvDx6wu8qt/community-manager-%7C-rambler-college-park-north---college-park%2C-md-in-college-park-at-lv-collective",
       "source": "Workable",
-      "date": "2026-12-04T19:36:55.149Z",
+      "date": "2026-12-07T18:46:20.233Z",
       "tags": [
         "Full-time",
-        "Austin, Texas, United States"
+        "College Park, Maryland, United States"
       ]
     },
     {
-      "title": "Account Representative / Account Manager / Project Manager",
-      "company": "City Wide Facility Solutions",
-      "url": "https://jobs.workable.com/view/7XRwqMksAFvQSPNwXhYKJW/account-representative-%2F-account-manager-%2F-project-manager-in-burnaby-at-city-wide-facility-solutions",
+      "title": "Community Manager | The Jay - College Station, TX",
+      "company": "LV Collective",
+      "url": "https://jobs.workable.com/view/dhVQvJwdLeD9etRjxPMagx/community-manager-%7C-the-jay---college-station%2C-tx-in-college-station-at-lv-collective",
       "source": "Workable",
-      "date": "2026-12-06T16:35:25.544Z",
+      "date": "2026-12-07T18:35:42.959Z",
       "tags": [
         "Full-time",
-        "Burnaby, British Columbia, Canada"
+        "College Station, Texas, United States"
       ]
     },
     {
-      "title": "Human Resources Generalist",
-      "company": "Admiral Communities",
-      "url": "https://jobs.workable.com/view/cjMuJB2w6ALowgajEhEMen/human-resources-generalist-in-knoxville-at-admiral-communities",
+      "title": "Community Manager | Rambler Riverfront - West Lafayette, IN",
+      "company": "LV Collective",
+      "url": "https://jobs.workable.com/view/wRbZbScs9NRWdnmE62EJ9K/community-manager-%7C-rambler-riverfront---west-lafayette%2C-in-in-west-lafayette-at-lv-collective",
       "source": "Workable",
-      "date": "2026-12-04T02:16:02.795Z",
+      "date": "2026-12-07T18:37:03.985Z",
       "tags": [
         "Full-time",
-        "Knoxville, Tennessee, United States"
+        "West Lafayette, Indiana, United States"
       ]
     },
     {
-      "title": "Onsite Resident Manager - Part-time : Pacific Beach & Carlsbad",
-      "company": "F&F Properties",
-      "url": "https://jobs.workable.com/view/czmM9smKN6La3Reb9iFm3g/onsite-resident-manager---part-time-%3A-pacific-beach-%26-carlsbad-in-san-diego-at-f%26f-properties",
+      "title": "Community Manager | Rambler Ann Arbor - Ann Arbor, MI",
+      "company": "LV Collective",
+      "url": "https://jobs.workable.com/view/r4KUVnzXKQrX9gEmcXriq7/community-manager-%7C-rambler-ann-arbor---ann-arbor%2C-mi-in-ann-arbor-at-lv-collective",
       "source": "Workable",
-      "date": "2026-12-03T23:59:37.683Z",
-      "tags": [
-        "Part-time",
-        "San Diego, California, United States"
-      ]
-    },
-    {
-      "title": "Contracts & amp ; Performance Senior Manager",
-      "company": "Lamda Development SA",
-      "url": "https://jobs.workable.com/view/n2Pv7un7x4mGPuoESeaUZK/contracts-%26-amp-%3B-performance-senior-manager-in-greece-at-lamda-development-sa",
-      "source": "Workable",
-      "date": "2026-12-04T08:57:51.487Z",
-      "tags": [
-        "Greece"
-      ]
-    },
-    {
-      "title": "High-Ticket Closer for Digital Marketing Agency Focused on Short-Term Rentals",
-      "company": "Limitless Agency",
-      "url": "https://jobs.workable.com/view/a2dRSAPz25m53nAGNzTDaE/remote-high-ticket-closer-for-digital-marketing-agency-focused-on-short-term-rentals-in-united-states-at-limitless-agency",
-      "source": "Workable",
-      "date": "2026-12-03T00:29:58.912Z",
+      "date": "2026-12-07T18:34:38.303Z",
       "tags": [
         "Full-time",
+        "Ann Arbor, Michigan, United States"
+      ]
+    },
+    {
+      "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
+      "company": "SupportYourApp",
+      "url": "https://jobs.workable.com/view/qqDJhA4mdKhoCFJXgbiK6W/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-antananarivo-at-supportyourapp",
+      "source": "Workable",
+      "date": "2026-12-07T10:37:08.204Z",
+      "tags": [
+        "Contract",
         "Remote"
       ]
     },
     {
-      "title": "Leasing Agent",
-      "company": "KPM",
-      "url": "https://jobs.workable.com/view/nzxqcK8qDu6MPnreWov2wW/leasing-agent-in-phoenix-at-kpm",
+      "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
+      "company": "SupportYourApp",
+      "url": "https://jobs.workable.com/view/nsbeasmtKwH4oujkEkxbGb/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-port-louis-at-supportyourapp",
       "source": "Workable",
-      "date": "2026-12-02T22:30:00.465Z",
+      "date": "2026-12-07T10:37:08.473Z",
       "tags": [
-        "Phoenix, Arizona, United States"
+        "Contract",
+        "Remote"
       ]
     },
     {
-      "title": "Move-In Coordinator",
-      "company": "VSF Rentals",
-      "url": "https://jobs.workable.com/view/kB3PXGBv6ANgynn9F5oYeG/remote-move-in-coordinator-in-philippines-at-vsf-rentals",
+      "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
+      "company": "SupportYourApp",
+      "url": "https://jobs.workable.com/view/nUSQESc3x9URuEaSF5KknN/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-tunis-at-supportyourapp",
       "source": "Workable",
-      "date": "2026-12-02T18:07:25.940Z",
+      "date": "2026-12-07T10:37:04.237Z",
       "tags": [
-        "Full-time",
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
+      "company": "SupportYourApp",
+      "url": "https://jobs.workable.com/view/tkHEqhEjaWoq1izCqgjKAc/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-c%C3%B4te-d'ivoire-at-supportyourapp",
+      "source": "Workable",
+      "date": "2026-12-07T10:37:08.126Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
+      "company": "SupportYourApp",
+      "url": "https://jobs.workable.com/view/qWnH1W1jXRLZZ2Zbi8HKpu/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-algiers-province-at-supportyourapp",
+      "source": "Workable",
+      "date": "2026-12-07T10:37:07.878Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
+      "company": "SupportYourApp",
+      "url": "https://jobs.workable.com/view/2irda7eigp8Fddf7hq5RcT/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-tangier-at-supportyourapp",
+      "source": "Workable",
+      "date": "2026-12-07T10:37:06.964Z",
+      "tags": [
+        "Contract",
         "Remote"
       ]
     },
@@ -700,6 +774,17 @@
       "tags": [
         "Full-time",
         "Toronto, Ontario, Canada"
+      ]
+    },
+    {
+      "title": "Senior QA Automation Engineer",
+      "company": "Blue Machines AI",
+      "url": "https://jobs.workable.com/view/fGbJJvdkYYR6G2YQP5JVzw/senior-qa-automation-engineer-in-bengaluru-at-blue-machines-ai",
+      "source": "Workable",
+      "date": "2026-09-07T11:53:27.978Z",
+      "tags": [
+        "Full-time",
+        "Bengaluru, Karnataka, India"
       ]
     },
     {
@@ -765,17 +850,6 @@
       "date": "2026-11-06T12:07:46.866Z",
       "tags": [
         "Other",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Forward Deployed Engineer",
-      "company": "Leena AI",
-      "url": "https://jobs.workable.com/view/nMVrzeQ2CTxHLiW4ihwxXw/remote-forward-deployed-engineer-in-united-kingdom-at-leena-ai",
-      "source": "Workable",
-      "date": "2026-11-03T21:07:58.981Z",
-      "tags": [
-        "Full-time",
         "Remote"
       ]
     },
@@ -846,6 +920,17 @@
       ]
     },
     {
+      "title": "Legal Automation & Operations Specialist",
+      "company": "Cepal Hellas Financial Services S.A.",
+      "url": "https://jobs.workable.com/view/n9xYDEWqjDCuCozAB3BPMR/hybrid-legal-automation-%26-operations-specialist-in-nea-smyrni-at-cepal-hellas-financial-services-s.a.",
+      "source": "Workable",
+      "date": "2026-12-07T13:07:08.340Z",
+      "tags": [
+        "Full-time",
+        "Nea Smyrni, Attica, Greece"
+      ]
+    },
+    {
       "title": "Senior CRM & Marketing Automation Specialist",
       "company": "INTERAMERICAN HELLENIC LIFE INSURANCE COMPANY S.A.",
       "url": "https://jobs.workable.com/view/bLxeAxKu8nP31uUQdFekcn/senior-crm-%26-marketing-automation-specialist-in-athens-at-interamerican-hellenic-life-insurance-company-s.a.",
@@ -879,6 +964,28 @@
       ]
     },
     {
+      "title": "Freelance - AI Specialist with Lead Sourcing Automation Experience - Remote",
+      "company": "The People Group",
+      "url": "https://jobs.workable.com/view/r7WnEf9Ti7gSUuAv7XpRZg/freelance---ai-specialist-with-lead-sourcing-automation-experience---remote-in-south-africa-at-the-people-group",
+      "source": "Workable",
+      "date": "2026-12-07T08:59:17.704Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Freelance - AI Specialist with Lead Sourcing Automation Experience - Remote",
+      "company": "The People Group",
+      "url": "https://jobs.workable.com/view/4ywuVcBA7cS9Nor4NbN1bg/freelance---ai-specialist-with-lead-sourcing-automation-experience---remote-in-philippines-at-the-people-group",
+      "source": "Workable",
+      "date": "2026-12-07T08:59:16.923Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
       "title": "QA Automation specialist",
       "company": "Tecsys Inc.",
       "url": "https://jobs.workable.com/view/my5dHtyWm94yi5DaVd85Kr/hybrid-qa-automation-specialist-in-montreal-at-tecsys-inc.",
@@ -890,157 +997,78 @@
       ]
     },
     {
-      "title": "Legal Automation & Operations Specialist",
-      "company": "Cepal Hellas Financial Services S.A.",
-      "url": "https://jobs.workable.com/view/n9xYDEWqjDCuCozAB3BPMR/hybrid-legal-automation-%26-operations-specialist-in-nea-smyrni-at-cepal-hellas-financial-services-s.a.",
+      "title": "Senior Data & AI Engineer (Munich, Germany)",
+      "company": "D ONE",
+      "url": "https://jobs.workable.com/view/d59pn1gLm68j7dS87ni7vh/hybrid-senior-data-%26-ai-engineer-(munich%2C-germany)-in-munich-at-d-one",
       "source": "Workable",
-      "date": "2026-11-18T11:37:25.737Z",
+      "date": "2025-12-10T16:50:18.994Z",
       "tags": [
         "Full-time",
-        "Nea Smyrni, Attica, Greece"
+        "Munich, Bavaria, Germany"
       ]
     },
     {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/jDuzuR2KStCUAtZxZQM5Wi/hybrid-ai-workflow-engineer%2Fautomation-architect-in-bellevue-at-modern-family-law",
+      "title": "Senior AI Engineer",
+      "company": "Intrepid Asia",
+      "url": "https://jobs.workable.com/view/nS5V6fHv9149D25EpX2U2h/hybrid-senior-ai-engineer-in-ho-chi-minh-city-at-intrepid-asia",
       "source": "Workable",
-      "date": "2026-11-12T20:52:04.614Z",
+      "date": "2026-12-04T09:15:23.074Z",
       "tags": [
-        "Full-time",
-        "Bellevue, Washington, United States"
+        "Ho Chi Minh City, Ho Chi Minh, Vietnam"
       ]
     },
     {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/iEUjnzBrSMSJWF3LJhJSCX/hybrid-ai-workflow-engineer%2Fautomation-architect-in-colorado-springs-at-modern-family-law",
+      "title": "Senior AI Engineer",
+      "company": "Intrepid Asia",
+      "url": "https://jobs.workable.com/view/4qQAu3DJiHfzDqPdzTHAdo/hybrid-senior-ai-engineer-in-kuala-lumpur-at-intrepid-asia",
       "source": "Workable",
-      "date": "2026-11-12T20:52:01.640Z",
+      "date": "2026-12-04T09:15:23.264Z",
       "tags": [
-        "Full-time",
-        "Colorado Springs, Colorado, United States"
+        "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia"
       ]
     },
     {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/fScP3SsqnpDGPcAcXfGuQp/hybrid-ai-workflow-engineer%2Fautomation-architect-in-oakland-at-modern-family-law",
+      "title": "Senior Security and Automation Engineer",
+      "company": "Modern IT",
+      "url": "https://jobs.workable.com/view/uffRCahWxY6ZM56Wud69vC/remote-senior-security-and-automation-engineer-in-philippines-at-modern-it",
       "source": "Workable",
-      "date": "2026-11-12T20:52:07.121Z",
+      "date": "2026-12-03T17:48:21.731Z",
       "tags": [
         "Full-time",
-        "Oakland, California, United States"
+        "Remote"
       ]
     },
     {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/28GHTUdtmHsrLU4twZLeZV/hybrid-ai-workflow-engineer%2Fautomation-architect-in-seattle-at-modern-family-law",
+      "title": "Senior Security and Automation Engineer",
+      "company": "Modern IT",
+      "url": "https://jobs.workable.com/view/cs15pDAFATTWiNsXR6uhtu/remote-senior-security-and-automation-engineer-in-colombia-at-modern-it",
       "source": "Workable",
-      "date": "2026-11-12T20:52:03.948Z",
+      "date": "2026-12-03T17:48:23.474Z",
       "tags": [
         "Full-time",
-        "Seattle, Washington, United States"
+        "Remote"
       ]
     },
     {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/xkHhxvB3BCg3ZnFyZkjoCG/hybrid-ai-workflow-engineer%2Fautomation-architect-in-dallas-at-modern-family-law",
+      "title": "Senior Security and Automation Engineer",
+      "company": "Modern IT",
+      "url": "https://jobs.workable.com/view/dJf3Cx23FeR1MCLs7FAn7a/remote-senior-security-and-automation-engineer-in-peru-at-modern-it",
       "source": "Workable",
-      "date": "2026-11-12T20:51:56.805Z",
+      "date": "2026-12-03T17:48:21.552Z",
       "tags": [
         "Full-time",
-        "Dallas, Texas, United States"
+        "Remote"
       ]
     },
     {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/snGFpW4pG19xLnUvdSLncD/hybrid-ai-workflow-engineer%2Fautomation-architect-in-fort-collins-at-modern-family-law",
+      "title": "Senior Security and Automation Engineer",
+      "company": "Modern IT",
+      "url": "https://jobs.workable.com/view/6UxRsCKUNq9J8mpr8emoso/remote-senior-security-and-automation-engineer-in-costa-rica-at-modern-it",
       "source": "Workable",
-      "date": "2026-11-12T20:52:02.165Z",
+      "date": "2026-12-03T17:48:20.756Z",
       "tags": [
         "Full-time",
-        "Fort Collins, Colorado, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/5CEh4dpxxuw9Hm6TDSvpce/hybrid-ai-workflow-engineer%2Fautomation-architect-in-san-jose-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:52:07.616Z",
-      "tags": [
-        "Full-time",
-        "San Jose, California, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/okEEqSqmfJWJyWq4WbsCE2/hybrid-ai-workflow-engineer%2Fautomation-architect-in-everett-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:52:05.042Z",
-      "tags": [
-        "Full-time",
-        "Everett, Washington, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/cpCbh28RDC8HRr39WvW6C2/hybrid-ai-workflow-engineer%2Fautomation-architect-in-denver-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:52:01.189Z",
-      "tags": [
-        "Full-time",
-        "Denver, Colorado, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/aTwWaTNCib5GC1umcnPc1s/hybrid-ai-workflow-engineer%2Fautomation-architect-in-austin-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:51:56.405Z",
-      "tags": [
-        "Full-time",
-        "Austin, Texas, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/3Zre2uvmos3iN1fw1xkXNP/hybrid-ai-workflow-engineer%2Fautomation-architect-in-savannah-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:30:45.436Z",
-      "tags": [
-        "Full-time",
-        "Savannah, Georgia, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/c44YHZ8TveuZtyaH1XXJhv/hybrid-ai-workflow-engineer%2Fautomation-architect-in-atlanta-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:30:44.132Z",
-      "tags": [
-        "Full-time",
-        "Atlanta, Georgia, United States"
-      ]
-    },
-    {
-      "title": "AI Workflow Engineer/Automation Architect",
-      "company": "Modern Family Law",
-      "url": "https://jobs.workable.com/view/hcQiMvL7snteoYRcbjLMer/hybrid-ai-workflow-engineer%2Fautomation-architect-in-alpharetta-at-modern-family-law",
-      "source": "Workable",
-      "date": "2026-11-12T20:30:44.912Z",
-      "tags": [
-        "Full-time",
-        "Alpharetta, Georgia, United States"
+        "Remote"
       ]
     }
   ]
