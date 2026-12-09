@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-09T03:22:02.982Z",
+  "generatedAt": "2026-12-09T20:07:14.395Z",
   "count": 104,
   "jobs": [
+    {
+      "title": "Engineering Manager â Backend",
+      "company": "Jitterbit",
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
+      "source": "RemoteOK",
+      "date": "2026-12-08T05:00:16+00:00",
+      "tags": [
+        "programming"
+      ]
+    },
     {
       "title": "Product Designer - Integrations & Flow Studios",
       "company": "Intermedia",
@@ -53,14 +63,40 @@
       ]
     },
     {
-      "title": "LATAM - Jr Solutions Developer",
-      "company": "Ruvixx",
-      "url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
-      "source": "RemoteOK",
-      "date": "2026-12-05T13:00:04+00:00",
+      "title": "IT Systems Engineer",
+      "company": "Teleport",
+      "url": "https://jobicy.com/jobs/168167-it-systems-engineer-2",
+      "source": "Jobicy",
+      "date": "2026-12-09T10:27:18+00:00",
       "tags": [
-        "programming"
+        "DevOps & Infrastructure"
       ]
+    },
+    {
+      "title": "Senior Product Designer",
+      "company": "Teleport",
+      "url": "https://jobicy.com/jobs/168159-senior-product-designer-23",
+      "source": "Jobicy",
+      "date": "2026-12-09T10:26:43+00:00",
+      "tags": [
+        "Web, UI & UX Design"
+      ]
+    },
+    {
+      "title": "Technical Support Engineer",
+      "company": "BeyondTrust",
+      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
+      "source": "We Work Remotely",
+      "date": "Wed, 09 Dec 2026 18:32:18 +0000",
+      "tags": []
+    },
+    {
+      "title": "Technical Support Engineer, Canada",
+      "company": "Customer.io",
+      "url": "https://weworkremotely.com/remote-jobs/customer-io-technical-support-engineer-canada?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
+      "source": "We Work Remotely",
+      "date": "Wed, 09 Dec 2026 06:01:06 +0000",
+      "tags": []
     },
     {
       "title": "GRC Analyst",
@@ -116,14 +152,6 @@
       "url": "https://weworkremotely.com/remote-jobs/dropbox-implementation-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Wed, 25 Nov 2026 18:31:11 +0000",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant",
-      "company": "LaunchDarkly",
-      "url": "https://weworkremotely.com/remote-jobs/launchdarkly-executive-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "date": "Wed, 25 Nov 2026 06:02:45 +0000",
       "tags": []
     },
     {
@@ -466,17 +494,6 @@
       ]
     },
     {
-      "title": "Virtual Assistant - Houzz Pro Experience",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/kCshLw1EXfiQVFLhsBtaFT/remote-virtual-assistant---houzz-pro-experience-in-united-states-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-07-31T04:17:08.151Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
       "title": "Executive Virtual Assistant",
       "company": "Global Medical Virtual Assistants",
       "url": "https://jobs.workable.com/view/s99Wi84FU7KnSnxQwTFfr7/remote-executive-virtual-assistant-in-quezon-city-at-global-medical-virtual-assistants",
@@ -484,6 +501,17 @@
       "date": "2026-11-10T15:27:34.840Z",
       "tags": [
         "Full-time",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Houzz Pro Experience",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/kCshLw1EXfiQVFLhsBtaFT/remote-virtual-assistant---houzz-pro-experience-in-united-states-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-07-31T04:17:08.151Z",
+      "tags": [
+        "Contract",
         "Remote"
       ]
     },
@@ -534,9 +562,9 @@
     {
       "title": "Property Management Maintenance Coordinator (Remote - Real Estate)",
       "company": "Propertyse",
-      "url": "https://jobs.workable.com/view/dHmFjcxrzBggZUbZUG1hyi/property-management-maintenance-coordinator-(remote---real-estate)-in-mexico-at-propertyse",
+      "url": "https://jobs.workable.com/view/fJyxVF9Q32EpYfDErHYQCj/property-management-maintenance-coordinator-(remote---real-estate)-in-colombia-at-propertyse",
       "source": "Workable",
-      "date": "2026-11-30T19:43:41.316Z",
+      "date": "2026-11-30T19:43:40.928Z",
       "tags": [
         "Contract",
         "Remote"
@@ -545,9 +573,9 @@
     {
       "title": "Property Management Maintenance Coordinator (Remote - Real Estate)",
       "company": "Propertyse",
-      "url": "https://jobs.workable.com/view/fJyxVF9Q32EpYfDErHYQCj/property-management-maintenance-coordinator-(remote---real-estate)-in-colombia-at-propertyse",
+      "url": "https://jobs.workable.com/view/dHmFjcxrzBggZUbZUG1hyi/property-management-maintenance-coordinator-(remote---real-estate)-in-mexico-at-propertyse",
       "source": "Workable",
-      "date": "2026-11-30T19:43:40.928Z",
+      "date": "2026-11-30T19:43:41.316Z",
       "tags": [
         "Contract",
         "Remote"
@@ -564,6 +592,17 @@
       ]
     },
     {
+      "title": "Property Administrator (London, UK)",
+      "company": "ORYX",
+      "url": "https://jobs.workable.com/view/2NJC6hh9WjSdEBCZAacxoR/property-administrator-(london%2C-uk)-in-london-at-oryx",
+      "source": "Workable",
+      "date": "2026-09-10T00:00:04.040Z",
+      "tags": [
+        "Full-time",
+        "London, London, United Kingdom"
+      ]
+    },
+    {
       "title": "General Manager | HOA | Luxury Condominiums",
       "company": "WRMC, Inc.",
       "url": "https://jobs.workable.com/view/4tZ6ic3rpL976J1fkNfafx/general-manager-%7C-hoa-%7C-luxury-condominiums-in-irving-at-wrmc%2C-inc.",
@@ -575,9 +614,9 @@
       ]
     },
     {
-      "title": "Senior Facilities Management Engineer",
+      "title": "Senior FM Engineer",
       "company": "Kaizen Asset Management Services",
-      "url": "https://jobs.workable.com/view/bBpNW5eG4vzXphjaA7Q4Fm/senior-facilities-management-engineer-in-dubai-at-kaizen-asset-management-services",
+      "url": "https://jobs.workable.com/view/bBpNW5eG4vzXphjaA7Q4Fm/senior-fm-engineer-in-dubai-at-kaizen-asset-management-services",
       "source": "Workable",
       "date": "2026-12-08T08:32:58.131Z",
       "tags": [
@@ -663,28 +702,6 @@
       ]
     },
     {
-      "title": "Customer Success Consultant (RAMS)",
-      "company": "WeconnectU",
-      "url": "https://jobs.workable.com/view/3r61G1gLdW57DCXh2ZRvrG/customer-success-consultant-(rams)-in-somerset-west-at-weconnectu",
-      "source": "Workable",
-      "date": "2026-09-08T05:34:03.386Z",
-      "tags": [
-        "Full-time",
-        "Somerset West, Western Cape, South Africa"
-      ]
-    },
-    {
-      "title": "Senior Property Accountant",
-      "company": "iSupport Worldwide",
-      "url": "https://jobs.workable.com/view/kJHRvhNe18D7zD9iQ54YkJ/senior-property-accountant-in-pasig-at-isupport-worldwide",
-      "source": "Workable",
-      "date": "2026-12-05T00:19:07.368Z",
-      "tags": [
-        "Full-time",
-        "Pasig, Metro Manila, Philippines"
-      ]
-    },
-    {
       "title": "Health Operations Executive- Insurance Platform",
       "company": "Aura Technologies",
       "url": "https://jobs.workable.com/view/mRGqAkD9uXdgQmcrctWyyu/health-operations-executive--insurance-platform-in-dubai-at-aura-technologies",
@@ -714,17 +731,6 @@
       "tags": [
         "Full-time",
         "Toronto, Ontario, Canada"
-      ]
-    },
-    {
-      "title": "Senior QA Automation Engineer",
-      "company": "Blue Machines AI",
-      "url": "https://jobs.workable.com/view/fGbJJvdkYYR6G2YQP5JVzw/senior-qa-automation-engineer-in-bengaluru-at-blue-machines-ai",
-      "source": "Workable",
-      "date": "2026-09-07T11:53:27.978Z",
-      "tags": [
-        "Full-time",
-        "Bengaluru, Karnataka, India"
       ]
     },
     {
@@ -802,6 +808,17 @@
       "tags": [
         "Full-time",
         "Remote"
+      ]
+    },
+    {
+      "title": "AI Agent Engineer Intern (Internship)",
+      "company": "GetVocal AI",
+      "url": "https://jobs.workable.com/view/hreJS89B4PnfveJLqLFyE2/hybrid-ai-agent-engineer-intern-(internship)-in-paris-at-getvocal-ai",
+      "source": "Workable",
+      "date": "2026-08-04T10:50:47.865Z",
+      "tags": [
+        "Other",
+        "Paris, Île-de-France, France"
       ]
     },
     {
@@ -943,17 +960,6 @@
       ]
     },
     {
-      "title": "Senior CRM & Marketing Automation Specialist",
-      "company": "INTERAMERICAN HELLENIC LIFE INSURANCE COMPANY S.A.",
-      "url": "https://jobs.workable.com/view/bLxeAxKu8nP31uUQdFekcn/senior-crm-%26-marketing-automation-specialist-in-athens-at-interamerican-hellenic-life-insurance-company-s.a.",
-      "source": "Workable",
-      "date": "2026-12-03T16:40:43.776Z",
-      "tags": [
-        "Full-time",
-        "Athens, Central Athens, Greece"
-      ]
-    },
-    {
       "title": "Monday.com & Domo Developer/Workflow Automation Specialist - Remote, USA Support",
       "company": "Bit by Bit Inc",
       "url": "https://jobs.workable.com/view/mNhDr7nWhv3CbBjXR637Pe/monday.com-%26-domo-developer%2Fworkflow-automation-specialist---remote%2C-usa-support-in-indonesia-at-bit-by-bit-inc",
@@ -972,6 +978,17 @@
       "date": "2026-12-01T13:25:11.432Z",
       "tags": [
         "Full-time",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Freelance - AI Specialist with Lead Sourcing Automation Experience - Remote",
+      "company": "The People Group",
+      "url": "https://jobs.workable.com/view/4ywuVcBA7cS9Nor4NbN1bg/freelance---ai-specialist-with-lead-sourcing-automation-experience---remote-in-philippines-at-the-people-group",
+      "source": "Workable",
+      "date": "2026-12-07T08:59:16.923Z",
+      "tags": [
+        "Contract",
         "Remote"
       ]
     },
@@ -1007,6 +1024,16 @@
       ]
     },
     {
+      "title": "Infrastructure Lead",
+      "company": "Lane Clark & Peacock",
+      "url": "https://jobs.workable.com/view/8zdAPqTCiMu4STUwtfZ1a9/hybrid-infrastructure-lead-in-london-at-lane-clark-%26-peacock",
+      "source": "Workable",
+      "date": "2026-12-09T17:20:34.715Z",
+      "tags": [
+        "London, England, United Kingdom"
+      ]
+    },
+    {
       "title": "Senior Data & AI Engineer (Munich, Germany)",
       "company": "D ONE",
       "url": "https://jobs.workable.com/view/d59pn1gLm68j7dS87ni7vh/hybrid-senior-data-%26-ai-engineer-(munich%2C-germany)-in-munich-at-d-one",
@@ -1015,37 +1042,6 @@
       "tags": [
         "Full-time",
         "Munich, Bavaria, Germany"
-      ]
-    },
-    {
-      "title": "Senior AI Engineer",
-      "company": "Intrepid Asia",
-      "url": "https://jobs.workable.com/view/nS5V6fHv9149D25EpX2U2h/hybrid-senior-ai-engineer-in-ho-chi-minh-city-at-intrepid-asia",
-      "source": "Workable",
-      "date": "2026-12-04T09:15:23.074Z",
-      "tags": [
-        "Ho Chi Minh City, Ho Chi Minh, Vietnam"
-      ]
-    },
-    {
-      "title": "Senior AI Engineer",
-      "company": "Intrepid Asia",
-      "url": "https://jobs.workable.com/view/4qQAu3DJiHfzDqPdzTHAdo/hybrid-senior-ai-engineer-in-kuala-lumpur-at-intrepid-asia",
-      "source": "Workable",
-      "date": "2026-12-04T09:15:23.264Z",
-      "tags": [
-        "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia"
-      ]
-    },
-    {
-      "title": "Senior Security and Automation Engineer",
-      "company": "Modern IT",
-      "url": "https://jobs.workable.com/view/uffRCahWxY6ZM56Wud69vC/remote-senior-security-and-automation-engineer-in-philippines-at-modern-it",
-      "source": "Workable",
-      "date": "2026-12-03T17:48:21.731Z",
-      "tags": [
-        "Full-time",
-        "Remote"
       ]
     }
   ]
