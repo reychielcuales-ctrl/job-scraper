@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-09T20:07:14.395Z",
-  "count": 104,
+  "generatedAt": "2026-12-10T13:25:53.146Z",
+  "count": 97,
   "jobs": [
+    {
+      "title": "Core Systems Automation Engineer",
+      "company": "Intermedia",
+      "url": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
+      "source": "RemoteOK",
+      "date": "2026-12-09T05:00:18+00:00",
+      "tags": [
+        "devops"
+      ]
+    },
     {
       "title": "Engineering Manager â Backend",
       "company": "Jitterbit",
@@ -43,43 +53,13 @@
       ]
     },
     {
-      "title": "QA Lead, AI Quality Engineering",
-      "company": "Urrly",
-      "url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
-      "source": "RemoteOK",
-      "date": "2026-12-05T15:40:04+00:00",
-      "tags": [
-        "devops"
-      ]
-    },
-    {
-      "title": "Director, Strategy & Operations",
-      "company": "Urrly",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
-      "source": "RemoteOK",
-      "date": "2026-12-05T15:20:04+00:00",
-      "tags": [
-        "exec"
-      ]
-    },
-    {
-      "title": "IT Systems Engineer",
+      "title": "Senior Site Reliability Engineer - AUS",
       "company": "Teleport",
-      "url": "https://jobicy.com/jobs/168167-it-systems-engineer-2",
+      "url": "https://jobicy.com/jobs/168280-senior-site-reliability-engineer-aus",
       "source": "Jobicy",
-      "date": "2026-12-09T10:27:18+00:00",
+      "date": "2026-12-10T05:43:54+00:00",
       "tags": [
         "DevOps & Infrastructure"
-      ]
-    },
-    {
-      "title": "Senior Product Designer",
-      "company": "Teleport",
-      "url": "https://jobicy.com/jobs/168159-senior-product-designer-23",
-      "source": "Jobicy",
-      "date": "2026-12-09T10:26:43+00:00",
-      "tags": [
-        "Web, UI & UX Design"
       ]
     },
     {
@@ -99,35 +79,11 @@
       "tags": []
     },
     {
-      "title": "GRC Analyst",
-      "company": "Tines",
-      "url": "https://weworkremotely.com/remote-jobs/tines-grc-analyst?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "date": "Mon, 07 Dec 2026 18:33:29 +0000",
-      "tags": []
-    },
-    {
       "title": "IT Support Specialist",
       "company": "Carrot",
       "url": "https://weworkremotely.com/remote-jobs/carrot-it-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Sat, 05 Dec 2026 06:03:49 +0000",
-      "tags": []
-    },
-    {
-      "title": "Senior Manager, Support Operations - Eastern Time Zone (USA Remote)",
-      "company": "Turnitin, LLC",
-      "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-senior-manager-support-operations-eastern-time-zone-usa-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "date": "Tue, 01 Dec 2026 23:00:46 +0000",
-      "tags": []
-    },
-    {
-      "title": "Senior Manager, Support Operations (UK Remote)",
-      "company": "Turnitin, LLC",
-      "url": "https://weworkremotely.com/remote-jobs/turnitin-llc-senior-manager-support-operations-uk-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "date": "Tue, 01 Dec 2026 21:20:33 +0000",
       "tags": []
     },
     {
@@ -224,6 +180,14 @@
       "url": "https://weworkremotely.com/remote-jobs/partner-one-capital-crm-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Tue, 10 Nov 2026 16:39:41 +0000",
+      "tags": []
+    },
+    {
+      "title": "Sarbanes-Oxley (SOX) Testing Specialist",
+      "company": "AEGIS.net, Inc.",
+      "url": "https://weworkremotely.com/remote-jobs/aegis-net-inc-sarbanes-oxley-sox-testing-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
+      "source": "We Work Remotely",
+      "date": "Wed, 09 Dec 2026 22:01:34 +0000",
       "tags": []
     },
     {
@@ -527,6 +491,61 @@
       ]
     },
     {
+      "title": "Property Management Coordinator (Real Estate)",
+      "company": "Propertyse",
+      "url": "https://jobs.workable.com/view/ovtRYNY47d2BLFcHCvYAZM/remote-property-management-coordinator-(real-estate)-in-uruguay-at-propertyse",
+      "source": "Workable",
+      "date": "2026-12-10T00:29:26.167Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Property Management Coordinator (Real Estate)",
+      "company": "Propertyse",
+      "url": "https://jobs.workable.com/view/qj1bzZzo1Y4iyvvxJnrwEa/remote-property-management-coordinator-(real-estate)-in-bogota-at-propertyse",
+      "source": "Workable",
+      "date": "2026-12-10T00:29:25.253Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Property Management Coordinator (Real Estate)",
+      "company": "Propertyse",
+      "url": "https://jobs.workable.com/view/ho85iy8pJoHe8h9NUdsvhD/remote-property-management-coordinator-(real-estate)-in-peru-at-propertyse",
+      "source": "Workable",
+      "date": "2026-12-10T00:29:25.998Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Property Management Coordinator (Real Estate)",
+      "company": "Propertyse",
+      "url": "https://jobs.workable.com/view/i3xLCtvUkzBehDFTFA8Nv7/remote-property-management-coordinator-(real-estate)-in-mexico-city-at-propertyse",
+      "source": "Workable",
+      "date": "2026-12-10T00:29:25.553Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Property Management Coordinator (Real Estate)",
+      "company": "Propertyse",
+      "url": "https://jobs.workable.com/view/r5989UJwtszn9VxovtctbP/remote-property-management-coordinator-(real-estate)-in-panama-city-at-propertyse",
+      "source": "Workable",
+      "date": "2026-12-10T00:29:25.772Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
       "title": "Snr Manager/ Associate Director, Property Management, East China",
       "company": "ESR Group",
       "url": "https://jobs.workable.com/view/pjRrK8xCczgdT8TpwwDRma/snr-manager%2F-associate-director%2C-property-management%2C-east-china-in-shanghai-at-esr-group",
@@ -592,6 +611,27 @@
       ]
     },
     {
+      "title": "City Host - Guest Experience",
+      "company": "Ukio",
+      "url": "https://jobs.workable.com/view/rNP1UwL3nAvPUkaKHdWRhj/hybrid-city-host---guest-experience-in-barcelona-at-ukio",
+      "source": "Workable",
+      "date": "2026-12-10T12:07:12.698Z",
+      "tags": [
+        "Full-time",
+        "Barcelona, Catalonia, Spain"
+      ]
+    },
+    {
+      "title": "Real Estate Senior Associate",
+      "company": "Moving Doors",
+      "url": "https://jobs.workable.com/view/fT8j43CXqxuFKvUNfM4ufb/real-estate-senior-associate-in-paphos-at-moving-doors",
+      "source": "Workable",
+      "date": "2026-12-10T13:23:26.384Z",
+      "tags": [
+        "Paphos, Paphos, Cyprus"
+      ]
+    },
+    {
       "title": "Property Administrator (London, UK)",
       "company": "ORYX",
       "url": "https://jobs.workable.com/view/2NJC6hh9WjSdEBCZAacxoR/property-administrator-(london%2C-uk)-in-london-at-oryx",
@@ -633,72 +673,6 @@
       "tags": [
         "Full-time",
         "Austin, Texas, United States"
-      ]
-    },
-    {
-      "title": "Assistant Property Manager - Commercial Real Estate",
-      "company": "Farbman Group",
-      "url": "https://jobs.workable.com/view/jiZrRQTZ6aPq6sxaxPDTAR/assistant-property-manager---commercial-real-estate-in-farmington-hills-at-farbman-group",
-      "source": "Workable",
-      "date": "2026-12-08T02:13:18.339Z",
-      "tags": [
-        "Full-time",
-        "Farmington Hills, Michigan, United States"
-      ]
-    },
-    {
-      "title": "Community Manager | Rambler College Park North - College Park, MD",
-      "company": "LV Collective",
-      "url": "https://jobs.workable.com/view/1ActiVnXm4zPQvDx6wu8qt/community-manager-%7C-rambler-college-park-north---college-park%2C-md-in-college-park-at-lv-collective",
-      "source": "Workable",
-      "date": "2026-12-07T18:46:20.233Z",
-      "tags": [
-        "Full-time",
-        "College Park, Maryland, United States"
-      ]
-    },
-    {
-      "title": "Community Manager | Rambler Riverfront - West Lafayette, IN",
-      "company": "LV Collective",
-      "url": "https://jobs.workable.com/view/wRbZbScs9NRWdnmE62EJ9K/community-manager-%7C-rambler-riverfront---west-lafayette%2C-in-in-west-lafayette-at-lv-collective",
-      "source": "Workable",
-      "date": "2026-12-07T18:37:03.985Z",
-      "tags": [
-        "Full-time",
-        "West Lafayette, Indiana, United States"
-      ]
-    },
-    {
-      "title": "Community Manager | The Jay - College Station, TX",
-      "company": "LV Collective",
-      "url": "https://jobs.workable.com/view/dhVQvJwdLeD9etRjxPMagx/community-manager-%7C-the-jay---college-station%2C-tx-in-college-station-at-lv-collective",
-      "source": "Workable",
-      "date": "2026-12-07T18:35:42.959Z",
-      "tags": [
-        "Full-time",
-        "College Station, Texas, United States"
-      ]
-    },
-    {
-      "title": "Community Manager | Rambler Ann Arbor - Ann Arbor, MI",
-      "company": "LV Collective",
-      "url": "https://jobs.workable.com/view/r4KUVnzXKQrX9gEmcXriq7/community-manager-%7C-rambler-ann-arbor---ann-arbor%2C-mi-in-ann-arbor-at-lv-collective",
-      "source": "Workable",
-      "date": "2026-12-07T18:34:38.303Z",
-      "tags": [
-        "Full-time",
-        "Ann Arbor, Michigan, United States"
-      ]
-    },
-    {
-      "title": "Property Manager",
-      "company": "Kaizen Asset Management Services",
-      "url": "https://jobs.workable.com/view/cQoWv2Zxi9Su6LC3FpfdRU/property-manager-in-dubai-at-kaizen-asset-management-services",
-      "source": "Workable",
-      "date": "2026-12-07T11:17:33.836Z",
-      "tags": [
-        "Full-time",
-        "Dubai, Dubai, United Arab Emirates"
       ]
     },
     {
@@ -786,39 +760,6 @@
       "tags": [
         "Other",
         "Remote"
-      ]
-    },
-    {
-      "title": "Client Tech VA",
-      "company": "AI Acquisition",
-      "url": "https://jobs.workable.com/view/6LNJUvCEZD8N35SH3uwpMf/remote-client-tech-va-in-pakistan-at-ai-acquisition",
-      "source": "Workable",
-      "date": "2026-11-06T12:07:46.866Z",
-      "tags": [
-        "Other",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Forward Deployed Engineer",
-      "company": "Leena AI",
-      "url": "https://jobs.workable.com/view/nMVrzeQ2CTxHLiW4ihwxXw/remote-forward-deployed-engineer-in-united-kingdom-at-leena-ai",
-      "source": "Workable",
-      "date": "2026-11-03T21:07:58.981Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "AI Agent Engineer Intern (Internship)",
-      "company": "GetVocal AI",
-      "url": "https://jobs.workable.com/view/hreJS89B4PnfveJLqLFyE2/hybrid-ai-agent-engineer-intern-(internship)-in-paris-at-getvocal-ai",
-      "source": "Workable",
-      "date": "2026-08-04T10:50:47.865Z",
-      "tags": [
-        "Other",
-        "Paris, Île-de-France, France"
       ]
     },
     {
@@ -1021,16 +962,6 @@
       "date": "2026-09-08T17:21:42.904Z",
       "tags": [
         "Ashburn, Virginia, United States"
-      ]
-    },
-    {
-      "title": "Infrastructure Lead",
-      "company": "Lane Clark & Peacock",
-      "url": "https://jobs.workable.com/view/8zdAPqTCiMu4STUwtfZ1a9/hybrid-infrastructure-lead-in-london-at-lane-clark-%26-peacock",
-      "source": "Workable",
-      "date": "2026-12-09T17:20:34.715Z",
-      "tags": [
-        "London, England, United Kingdom"
       ]
     },
     {
