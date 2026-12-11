@@ -1,7 +1,57 @@
 {
-  "generatedAt": "2026-12-10T13:25:53.146Z",
-  "count": 97,
+  "generatedAt": "2026-12-11T08:58:18.695Z",
+  "count": 95,
   "jobs": [
+    {
+      "title": "Technical Support Engineer Contract",
+      "company": "CertifyOS",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
+      "source": "RemoteOK",
+      "date": "2026-12-10T00:00:25+00:00",
+      "tags": [
+        "customer support",
+        "jira",
+        "saas",
+        "sys admin",
+        "python",
+        "technical",
+        "dev",
+        "testing",
+        "api",
+        "exec",
+        "ops",
+        "medical",
+        "recruiter",
+        "engineer",
+        "digital nomad"
+      ]
+    },
+    {
+      "title": "Amazon Marketplace Manager",
+      "company": "Hadley Designs",
+      "url": "https://remoteOK.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828",
+      "source": "RemoteOK",
+      "date": "2026-12-10T00:00:19+00:00",
+      "tags": [
+        "amazon",
+        "exec",
+        "marketing",
+        "virtual assistant",
+        "sales",
+        "ecommerce",
+        "full time"
+      ]
+    },
+    {
+      "title": "Senior Product Engineer",
+      "company": "Shortcut",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819",
+      "source": "RemoteOK",
+      "date": "2026-12-09T17:40:18+00:00",
+      "tags": [
+        "programming"
+      ]
+    },
     {
       "title": "Core Systems Automation Engineer",
       "company": "Intermedia",
@@ -33,33 +83,13 @@
       ]
     },
     {
-      "title": "Staff Integration Engineer",
-      "company": "ÅURA",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-integration-engineer-oura-1138685",
-      "source": "RemoteOK",
-      "date": "2026-12-07T01:00:12+00:00",
-      "tags": [
-        "devops"
-      ]
-    },
-    {
-      "title": "Senior Integration Engineer",
-      "company": "ÅURA",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-integration-engineer-oura-1138684",
-      "source": "RemoteOK",
-      "date": "2026-12-07T00:40:04+00:00",
-      "tags": [
-        "devops"
-      ]
-    },
-    {
-      "title": "Senior Site Reliability Engineer - AUS",
-      "company": "Teleport",
-      "url": "https://jobicy.com/jobs/168280-senior-site-reliability-engineer-aus",
+      "title": "QA Engineer",
+      "company": "Neuroscale AI",
+      "url": "https://jobicy.com/jobs/161171-qa-engineer-6",
       "source": "Jobicy",
-      "date": "2026-12-10T05:43:54+00:00",
+      "date": "2026-12-11T03:24:56+00:00",
       "tags": [
-        "DevOps & Infrastructure"
+        "QA & Testing"
       ]
     },
     {
@@ -172,14 +202,6 @@
       "url": "https://weworkremotely.com/remote-jobs/datavant-cpc-processor-customer-support?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Thu, 19 Nov 2026 17:00:24 +0000",
-      "tags": []
-    },
-    {
-      "title": "CRM Software Engineer",
-      "company": "Partner One Capital",
-      "url": "https://weworkremotely.com/remote-jobs/partner-one-capital-crm-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "date": "Tue, 10 Nov 2026 16:39:41 +0000",
       "tags": []
     },
     {
@@ -491,6 +513,39 @@
       ]
     },
     {
+      "title": "Senior Property Management Surveyor",
+      "company": "Workman LLP",
+      "url": "https://jobs.workable.com/view/7v9CnSCPjMuLtbWht6mEAf/hybrid-senior-property-management-surveyor-in-london-at-workman-llp",
+      "source": "Workable",
+      "date": "2026-12-10T19:12:09.820Z",
+      "tags": [
+        "Full-time",
+        "London, England, United Kingdom"
+      ]
+    },
+    {
+      "title": "Associate Property Management Surveyor",
+      "company": "Workman LLP",
+      "url": "https://jobs.workable.com/view/qxyCorKrpcTnk4QNC1rEzj/hybrid-associate-property-management-surveyor-in-london-at-workman-llp",
+      "source": "Workable",
+      "date": "2026-12-10T18:52:48.675Z",
+      "tags": [
+        "Full-time",
+        "London, England, United Kingdom"
+      ]
+    },
+    {
+      "title": "Property Management Coordinator (Real Estate)",
+      "company": "Propertyse",
+      "url": "https://jobs.workable.com/view/i3xLCtvUkzBehDFTFA8Nv7/remote-property-management-coordinator-(real-estate)-in-mexico-city-at-propertyse",
+      "source": "Workable",
+      "date": "2026-12-10T00:29:25.553Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
       "title": "Property Management Coordinator (Real Estate)",
       "company": "Propertyse",
       "url": "https://jobs.workable.com/view/ovtRYNY47d2BLFcHCvYAZM/remote-property-management-coordinator-(real-estate)-in-uruguay-at-propertyse",
@@ -518,17 +573,6 @@
       "url": "https://jobs.workable.com/view/ho85iy8pJoHe8h9NUdsvhD/remote-property-management-coordinator-(real-estate)-in-peru-at-propertyse",
       "source": "Workable",
       "date": "2026-12-10T00:29:25.998Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Property Management Coordinator (Real Estate)",
-      "company": "Propertyse",
-      "url": "https://jobs.workable.com/view/i3xLCtvUkzBehDFTFA8Nv7/remote-property-management-coordinator-(real-estate)-in-mexico-city-at-propertyse",
-      "source": "Workable",
-      "date": "2026-12-10T00:29:25.553Z",
       "tags": [
         "Contract",
         "Remote"
@@ -581,9 +625,9 @@
     {
       "title": "Property Management Maintenance Coordinator (Remote - Real Estate)",
       "company": "Propertyse",
-      "url": "https://jobs.workable.com/view/fJyxVF9Q32EpYfDErHYQCj/property-management-maintenance-coordinator-(remote---real-estate)-in-colombia-at-propertyse",
+      "url": "https://jobs.workable.com/view/dHmFjcxrzBggZUbZUG1hyi/property-management-maintenance-coordinator-(remote---real-estate)-in-mexico-at-propertyse",
       "source": "Workable",
-      "date": "2026-11-30T19:43:40.928Z",
+      "date": "2026-11-30T19:43:41.316Z",
       "tags": [
         "Contract",
         "Remote"
@@ -592,9 +636,9 @@
     {
       "title": "Property Management Maintenance Coordinator (Remote - Real Estate)",
       "company": "Propertyse",
-      "url": "https://jobs.workable.com/view/dHmFjcxrzBggZUbZUG1hyi/property-management-maintenance-coordinator-(remote---real-estate)-in-mexico-at-propertyse",
+      "url": "https://jobs.workable.com/view/fJyxVF9Q32EpYfDErHYQCj/property-management-maintenance-coordinator-(remote---real-estate)-in-colombia-at-propertyse",
       "source": "Workable",
-      "date": "2026-11-30T19:43:41.316Z",
+      "date": "2026-11-30T19:43:40.928Z",
       "tags": [
         "Contract",
         "Remote"
@@ -611,68 +655,36 @@
       ]
     },
     {
-      "title": "City Host - Guest Experience",
-      "company": "Ukio",
-      "url": "https://jobs.workable.com/view/rNP1UwL3nAvPUkaKHdWRhj/hybrid-city-host---guest-experience-in-barcelona-at-ukio",
+      "title": "Sales Analytics & Homeowner Advisory Team Lead",
+      "company": "Belong",
+      "url": "https://jobs.workable.com/view/8QwMryzNRpV4aKAeTrSmYH/sales-analytics-%26-homeowner-advisory-team-lead-in-miami-at-belong",
       "source": "Workable",
-      "date": "2026-12-10T12:07:12.698Z",
+      "date": "2026-12-11T02:26:13.111Z",
       "tags": [
         "Full-time",
-        "Barcelona, Catalonia, Spain"
+        "Miami, Florida, United States"
       ]
     },
     {
-      "title": "Real Estate Senior Associate",
-      "company": "Moving Doors",
-      "url": "https://jobs.workable.com/view/fT8j43CXqxuFKvUNfM4ufb/real-estate-senior-associate-in-paphos-at-moving-doors",
+      "title": "Property Manager on 30A",
+      "company": "Oversee",
+      "url": "https://jobs.workable.com/view/vhF5g8gw66ZhHjMzd6YRxW/property-manager-on-30a-in-panama-city-beach-at-oversee",
       "source": "Workable",
-      "date": "2026-12-10T13:23:26.384Z",
+      "date": "2026-12-10T18:03:01.734Z",
       "tags": [
-        "Paphos, Paphos, Cyprus"
+        "Full-time",
+        "Panama City Beach, Florida, United States"
       ]
     },
     {
-      "title": "Property Administrator (London, UK)",
-      "company": "ORYX",
-      "url": "https://jobs.workable.com/view/2NJC6hh9WjSdEBCZAacxoR/property-administrator-(london%2C-uk)-in-london-at-oryx",
+      "title": "Director of Sales",
+      "company": "Verifast",
+      "url": "https://jobs.workable.com/view/64nXJpscChSkuK7kUQGiAW/remote-director-of-sales-in-united-states-at-verifast",
       "source": "Workable",
-      "date": "2026-09-10T00:00:04.040Z",
+      "date": "2026-12-10T21:53:15.632Z",
       "tags": [
         "Full-time",
-        "London, London, United Kingdom"
-      ]
-    },
-    {
-      "title": "General Manager | HOA | Luxury Condominiums",
-      "company": "WRMC, Inc.",
-      "url": "https://jobs.workable.com/view/4tZ6ic3rpL976J1fkNfafx/general-manager-%7C-hoa-%7C-luxury-condominiums-in-irving-at-wrmc%2C-inc.",
-      "source": "Workable",
-      "date": "2026-12-08T21:24:34.017Z",
-      "tags": [
-        "Full-time",
-        "Irving, Texas, United States"
-      ]
-    },
-    {
-      "title": "Senior FM Engineer",
-      "company": "Kaizen Asset Management Services",
-      "url": "https://jobs.workable.com/view/bBpNW5eG4vzXphjaA7Q4Fm/senior-fm-engineer-in-dubai-at-kaizen-asset-management-services",
-      "source": "Workable",
-      "date": "2026-12-08T08:32:58.131Z",
-      "tags": [
-        "Full-time",
-        "Dubai, Dubai, United Arab Emirates"
-      ]
-    },
-    {
-      "title": "Regional Director | Austin",
-      "company": "WRMC, Inc.",
-      "url": "https://jobs.workable.com/view/5pFB9UCzWGYGCRKPPrmcTN/regional-director-%7C-austin-in-austin-at-wrmc%2C-inc.",
-      "source": "Workable",
-      "date": "2026-09-08T17:57:54.823Z",
-      "tags": [
-        "Full-time",
-        "Austin, Texas, United States"
+        "Remote"
       ]
     },
     {
@@ -686,17 +698,6 @@
       ]
     },
     {
-      "title": "Insurance Operations Manager",
-      "company": "Impact Performance Team",
-      "url": "https://jobs.workable.com/view/dg6nZF2kcdAQdFJhahsbJC/insurance-operations-manager-in-indian-trail-at-impact-performance-team",
-      "source": "Workable",
-      "date": "2026-10-06T20:04:34.547Z",
-      "tags": [
-        "Full-time",
-        "Indian Trail, North Carolina, United States"
-      ]
-    },
-    {
       "title": "BIlingual Underwriting Assistant, Surety",
       "company": "Liberty Mutual Canada",
       "url": "https://jobs.workable.com/view/eCkFTVgeu9tM32Wps1dj9r/hybrid-bilingual-underwriting-assistant%2C-surety-in-toronto-at-liberty-mutual-canada",
@@ -705,6 +706,17 @@
       "tags": [
         "Full-time",
         "Toronto, Ontario, Canada"
+      ]
+    },
+    {
+      "title": "Insurance Operations Manager",
+      "company": "Impact Performance Team",
+      "url": "https://jobs.workable.com/view/dg6nZF2kcdAQdFJhahsbJC/insurance-operations-manager-in-indian-trail-at-impact-performance-team",
+      "source": "Workable",
+      "date": "2026-10-06T20:04:34.547Z",
+      "tags": [
+        "Full-time",
+        "Indian Trail, North Carolina, United States"
       ]
     },
     {
@@ -741,24 +753,13 @@
       ]
     },
     {
-      "title": "Client Tech VA",
-      "company": "AI Acquisition",
-      "url": "https://jobs.workable.com/view/v3ZeHmDzmhFDF2kCZz7qS5/remote-client-tech-va-in-united-arab-emirates-at-ai-acquisition",
+      "title": "Freelance - AI Engineer & Automation Specialist - Remote - UK-Based Only",
+      "company": "The People Group",
+      "url": "https://jobs.workable.com/view/d7ziNqBpo5Argp2LRAahYN/freelance---ai-engineer-%26-automation-specialist---remote---uk-based-only-in-united-kingdom-at-the-people-group",
       "source": "Workable",
-      "date": "2026-11-06T12:07:47.244Z",
+      "date": "2026-12-10T15:44:32.528Z",
       "tags": [
-        "Other",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Client Tech VA",
-      "company": "AI Acquisition",
-      "url": "https://jobs.workable.com/view/4EgEpLSVkghJTvcRkGdcQa/remote-client-tech-va-in-united-kingdom-at-ai-acquisition",
-      "source": "Workable",
-      "date": "2026-11-06T12:07:46.999Z",
-      "tags": [
-        "Other",
+        "Contract",
         "Remote"
       ]
     },
@@ -923,13 +924,23 @@
       ]
     },
     {
-      "title": "Freelance - AI Specialist with Lead Sourcing Automation Experience - Remote",
-      "company": "The People Group",
-      "url": "https://jobs.workable.com/view/4ywuVcBA7cS9Nor4NbN1bg/freelance---ai-specialist-with-lead-sourcing-automation-experience---remote-in-philippines-at-the-people-group",
+      "title": "AI Prompt Engineer",
+      "company": "Ignite IT",
+      "url": "https://jobs.workable.com/view/g929hiqtB51YbHSoiYWE5Q/hybrid-ai-prompt-engineer-in-ashburn-at-ignite-it",
       "source": "Workable",
-      "date": "2026-12-07T08:59:16.923Z",
+      "date": "2026-12-11T04:04:59.664Z",
       "tags": [
-        "Contract",
+        "Ashburn, Virginia, United States"
+      ]
+    },
+    {
+      "title": "Integration and Automation Engineer",
+      "company": "EUROPEAN DYNAMICS",
+      "url": "https://jobs.workable.com/view/tF1uy1zqF8N7GyYW31SqYJ/remote-integration-and-automation-engineer-in-brussels-at-european-dynamics",
+      "source": "Workable",
+      "date": "2026-12-10T16:08:05.857Z",
+      "tags": [
+        "Full-time",
         "Remote"
       ]
     },
@@ -962,17 +973,6 @@
       "date": "2026-09-08T17:21:42.904Z",
       "tags": [
         "Ashburn, Virginia, United States"
-      ]
-    },
-    {
-      "title": "Senior Data & AI Engineer (Munich, Germany)",
-      "company": "D ONE",
-      "url": "https://jobs.workable.com/view/d59pn1gLm68j7dS87ni7vh/hybrid-senior-data-%26-ai-engineer-(munich%2C-germany)-in-munich-at-d-one",
-      "source": "Workable",
-      "date": "2025-12-10T16:50:18.994Z",
-      "tags": [
-        "Full-time",
-        "Munich, Bavaria, Germany"
       ]
     }
   ]
