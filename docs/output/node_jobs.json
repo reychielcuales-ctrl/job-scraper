@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T08:58:18.695Z",
-  "count": 95,
+  "generatedAt": "2026-12-12T05:19:53.203Z",
+  "count": 100,
   "jobs": [
     {
       "title": "Technical Support Engineer Contract",
@@ -73,24 +73,32 @@
       ]
     },
     {
-      "title": "Product Designer - Integrations & Flow Studios",
-      "company": "Intermedia",
-      "url": "https://remoteOK.com/remote-jobs/remote-product-designer-integrations-flow-studios-intermedia-1138705",
-      "source": "RemoteOK",
-      "date": "2026-12-07T07:40:04+00:00",
+      "title": "Senior Software Engineer, Internal Tools & AI Automation",
+      "company": "TRM Labs",
+      "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation",
+      "source": "Jobicy",
+      "date": "2026-12-11T13:37:01+00:00",
       "tags": [
-        "product"
+        "Software Engineering"
       ]
     },
     {
-      "title": "QA Engineer",
-      "company": "Neuroscale AI",
-      "url": "https://jobicy.com/jobs/161171-qa-engineer-6",
+      "title": "Account Executive- DACH (f/m/d)",
+      "company": "Apaleo",
+      "url": "https://jobicy.com/jobs/168520-account-executive-dach-f-m-d",
       "source": "Jobicy",
-      "date": "2026-12-11T03:24:56+00:00",
+      "date": "2026-12-11T13:36:29+00:00",
       "tags": [
-        "QA & Testing"
+        "Sales"
       ]
+    },
+    {
+      "title": "Customer Success Systems, Revenue Ops",
+      "company": "TRM Labs",
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-customer-success-systems-revenue-ops?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
+      "source": "We Work Remotely",
+      "date": "Fri, 11 Dec 2026 18:20:08 +0000",
+      "tags": []
     },
     {
       "title": "Technical Support Engineer",
@@ -513,6 +521,39 @@
       ]
     },
     {
+      "title": "Property Management Assistant",
+      "company": "Bridge33 Capital",
+      "url": "https://jobs.workable.com/view/v7PNQ9fzs9kQJgTyP25Nhn/remote-property-management-assistant-in-metro-manila-at-bridge33-capital",
+      "source": "Workable",
+      "date": "2026-12-11T16:42:43.730Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Property Management Assistant",
+      "company": "Bridge33 Capital",
+      "url": "https://jobs.workable.com/view/rTA28Wjb159TqaniUTrmjz/remote-property-management-assistant-in-central-visayas-at-bridge33-capital",
+      "source": "Workable",
+      "date": "2026-12-11T16:42:44.138Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Facilities Coordinator (Property Management)",
+      "company": "Asico",
+      "url": "https://jobs.workable.com/view/sHmqsJuffpwYbvK3j4Wxwa/facilities-coordinator-(property-management)-in-dubai-at-asico",
+      "source": "Workable",
+      "date": "2026-12-11T11:59:21.441Z",
+      "tags": [
+        "Full-time",
+        "Dubai, Dubai, United Arab Emirates"
+      ]
+    },
+    {
       "title": "Senior Property Management Surveyor",
       "company": "Workman LLP",
       "url": "https://jobs.workable.com/view/7v9CnSCPjMuLtbWht6mEAf/hybrid-senior-property-management-surveyor-in-london-at-workman-llp",
@@ -655,36 +696,35 @@
       ]
     },
     {
-      "title": "Sales Analytics & Homeowner Advisory Team Lead",
-      "company": "Belong",
-      "url": "https://jobs.workable.com/view/8QwMryzNRpV4aKAeTrSmYH/sales-analytics-%26-homeowner-advisory-team-lead-in-miami-at-belong",
+      "title": "Operations Performance Consultant (Account Executive)",
+      "company": "ProfitCoach",
+      "url": "https://jobs.workable.com/view/rih9QvRXU389yXQ2Vgxz72/remote-operations-performance-consultant-(account-executive)-in-united-states-at-profitcoach",
       "source": "Workable",
-      "date": "2026-12-11T02:26:13.111Z",
-      "tags": [
-        "Full-time",
-        "Miami, Florida, United States"
-      ]
-    },
-    {
-      "title": "Property Manager on 30A",
-      "company": "Oversee",
-      "url": "https://jobs.workable.com/view/vhF5g8gw66ZhHjMzd6YRxW/property-manager-on-30a-in-panama-city-beach-at-oversee",
-      "source": "Workable",
-      "date": "2026-12-10T18:03:01.734Z",
-      "tags": [
-        "Full-time",
-        "Panama City Beach, Florida, United States"
-      ]
-    },
-    {
-      "title": "Director of Sales",
-      "company": "Verifast",
-      "url": "https://jobs.workable.com/view/64nXJpscChSkuK7kUQGiAW/remote-director-of-sales-in-united-states-at-verifast",
-      "source": "Workable",
-      "date": "2026-12-10T21:53:15.632Z",
+      "date": "2026-12-12T00:40:05.329Z",
       "tags": [
         "Full-time",
         "Remote"
+      ]
+    },
+    {
+      "title": "Regional Director | HOA",
+      "company": "WRMC, Inc.",
+      "url": "https://jobs.workable.com/view/kr8QFzBCcC8TiutqYe4LuE/hybrid-regional-director-%7C-hoa-in-denver-at-wrmc%2C-inc.",
+      "source": "Workable",
+      "date": "2026-12-11T20:45:59.944Z",
+      "tags": [
+        "Full-time",
+        "Denver, Colorado, United States"
+      ]
+    },
+    {
+      "title": "Customer services and operations executive",
+      "company": "Cluttons",
+      "url": "https://jobs.workable.com/view/hhkaYP2jDLWdQnuULCCLtz/hybrid-customer-services-and-operations-executive-in-london-at-cluttons",
+      "source": "Workable",
+      "date": "2026-12-11T13:44:17.905Z",
+      "tags": [
+        "London, England, United Kingdom"
       ]
     },
     {
@@ -749,17 +789,6 @@
       "date": "2026-05-28T09:58:41.283Z",
       "tags": [
         "Other",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Freelance - AI Engineer & Automation Specialist - Remote - UK-Based Only",
-      "company": "The People Group",
-      "url": "https://jobs.workable.com/view/d7ziNqBpo5Argp2LRAahYN/freelance---ai-engineer-%26-automation-specialist---remote---uk-based-only-in-united-kingdom-at-the-people-group",
-      "source": "Workable",
-      "date": "2026-12-10T15:44:32.528Z",
-      "tags": [
-        "Contract",
         "Remote"
       ]
     },
@@ -863,7 +892,7 @@
     {
       "title": "Junior AI & Automation Specialist",
       "company": "The Job Portal",
-      "url": "https://jobs.workable.com/view/ePKge3xzuukxjBNb2TbZwz/remote-junior-ai-%26-automation-specialist-in-uzbekistan-at-the-job-portal",
+      "url": "https://jobs.workable.com/view/ePKge3xzuukxjBNb2TbZwz/remote-junior-ai-%26-automation-specialist-in-philippines-at-the-job-portal",
       "source": "Workable",
       "date": "2026-12-08T11:16:31.191Z",
       "tags": [
@@ -921,6 +950,27 @@
       "tags": [
         "Full-time",
         "Remote"
+      ]
+    },
+    {
+      "title": "QA Automation specialist",
+      "company": "Tecsys Inc.",
+      "url": "https://jobs.workable.com/view/my5dHtyWm94yi5DaVd85Kr/hybrid-qa-automation-specialist-in-montreal-at-tecsys-inc.",
+      "source": "Workable",
+      "date": "2026-12-03T12:18:45.042Z",
+      "tags": [
+        "Full-time",
+        "Montreal, Quebec, Canada"
+      ]
+    },
+    {
+      "title": "GTM Engineer",
+      "company": "Treewalk Consulting Inc.",
+      "url": "https://jobs.workable.com/view/ntfwoVJQ9e7RymrsQChy8B/hybrid-gtm-engineer-in-vancouver-at-treewalk-consulting-inc.",
+      "source": "Workable",
+      "date": "2026-12-12T01:41:45.324Z",
+      "tags": [
+        "Vancouver, British Columbia, Canada"
       ]
     },
     {
