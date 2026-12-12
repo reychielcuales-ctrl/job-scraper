@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-12T05:19:53.203Z",
-  "count": 100,
+  "generatedAt": "2026-12-12T21:42:59.132Z",
+  "count": 102,
   "jobs": [
+    {
+      "title": "Executive Business Partner (Executive Assistant)",
+      "company": "The Nielsen Company",
+      "url": "https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883",
+      "source": "RemoteOK",
+      "date": "2026-12-11T20:40:07+00:00",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "title": "Sales Manager (Account Executives) - 100% Remote - North America",
+      "company": "Hostaway",
+      "url": "https://remoteOK.com/remote-jobs/remote-sales-manager-account-executives-100-remote-north-america-hostaway-1138871",
+      "source": "RemoteOK",
+      "date": "2026-12-11T12:40:14+00:00",
+      "tags": [
+        "sales"
+      ]
+    },
     {
       "title": "Technical Support Engineer Contract",
       "company": "CertifyOS",
@@ -73,23 +93,23 @@
       ]
     },
     {
-      "title": "Senior Software Engineer, Internal Tools & AI Automation",
-      "company": "TRM Labs",
-      "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation",
+      "title": "Test Automation Engineer",
+      "company": "Lingaro",
+      "url": "https://jobicy.com/jobs/168619-test-automation-engineer",
       "source": "Jobicy",
-      "date": "2026-12-11T13:37:01+00:00",
+      "date": "2026-12-12T09:25:52+00:00",
       "tags": [
-        "Software Engineering"
+        "QA & Testing"
       ]
     },
     {
-      "title": "Account Executive- DACH (f/m/d)",
-      "company": "Apaleo",
-      "url": "https://jobicy.com/jobs/168520-account-executive-dach-f-m-d",
+      "title": "Senior QA Automation Engineer",
+      "company": "BTSE",
+      "url": "https://jobicy.com/jobs/168575-senior-qa-automation-engineer",
       "source": "Jobicy",
-      "date": "2026-12-11T13:36:29+00:00",
+      "date": "2026-12-12T05:36:08+00:00",
       "tags": [
-        "Sales"
+        "QA & Testing"
       ]
     },
     {
@@ -138,14 +158,6 @@
       "url": "https://weworkremotely.com/remote-jobs/glean-resident-solutions-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Sun, 29 Nov 2026 06:03:23 +0000",
-      "tags": []
-    },
-    {
-      "title": "Implementation Architect",
-      "company": "Dropbox",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-implementation-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "date": "Wed, 25 Nov 2026 18:31:11 +0000",
       "tags": []
     },
     {
@@ -334,22 +346,22 @@
       ]
     },
     {
-      "title": "Virtual Assistant - Cincinnati",
+      "title": "Virtual Assistant - Indianapolis",
       "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/b54uKYku7f3VrCgQsrYvvL/remote-virtual-assistant---cincinnati-in-cincinnati-at-the-boutique-coo",
+      "url": "https://jobs.workable.com/view/dmYXVZyHhPd3rR61mfrRbW/remote-virtual-assistant---indianapolis-in-indianapolis-at-the-boutique-coo",
       "source": "Workable",
-      "date": "2026-08-29T17:33:34.718Z",
+      "date": "2026-08-29T17:40:47.149Z",
       "tags": [
         "Contract",
         "Remote"
       ]
     },
     {
-      "title": "Virtual Assistant - Indianapolis",
+      "title": "Virtual Assistant - Cincinnati",
       "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/dmYXVZyHhPd3rR61mfrRbW/remote-virtual-assistant---indianapolis-in-indianapolis-at-the-boutique-coo",
+      "url": "https://jobs.workable.com/view/b54uKYku7f3VrCgQsrYvvL/remote-virtual-assistant---cincinnati-in-cincinnati-at-the-boutique-coo",
       "source": "Workable",
-      "date": "2026-08-29T17:40:47.149Z",
+      "date": "2026-08-29T17:33:34.718Z",
       "tags": [
         "Contract",
         "Remote"
@@ -400,22 +412,22 @@
       ]
     },
     {
-      "title": "Virtual Assistant - St. Louis",
+      "title": "Virtual Assistant - Oklahoma City",
       "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/9EJrEazp7TAr8Baat81e2d/remote-virtual-assistant---st.-louis-in-st.-louis-at-the-boutique-coo",
+      "url": "https://jobs.workable.com/view/42N8BTETAhuHRhXrZjtvjr/remote-virtual-assistant---oklahoma-city-in-oklahoma-city-at-the-boutique-coo",
       "source": "Workable",
-      "date": "2026-08-29T17:36:43.081Z",
+      "date": "2026-08-30T02:33:05.297Z",
       "tags": [
         "Contract",
         "Remote"
       ]
     },
     {
-      "title": "Virtual Assistant - Oklahoma City",
+      "title": "Virtual Assistant - St. Louis",
       "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/42N8BTETAhuHRhXrZjtvjr/remote-virtual-assistant---oklahoma-city-in-oklahoma-city-at-the-boutique-coo",
+      "url": "https://jobs.workable.com/view/9EJrEazp7TAr8Baat81e2d/remote-virtual-assistant---st.-louis-in-st.-louis-at-the-boutique-coo",
       "source": "Workable",
-      "date": "2026-08-30T02:33:05.297Z",
+      "date": "2026-08-29T17:36:43.081Z",
       "tags": [
         "Contract",
         "Remote"
@@ -696,6 +708,39 @@
       ]
     },
     {
+      "title": "Property Manager-Leasing and Operations",
+      "company": "MGVG Enterprises",
+      "url": "https://jobs.workable.com/view/mCq6hzmg2DpTGRCK9wT36z/hybrid-property-manager-leasing-and-operations-in-bainbridge-at-mgvg-enterprises",
+      "source": "Workable",
+      "date": "2026-12-12T13:39:17.422Z",
+      "tags": [
+        "Full-time",
+        "Bainbridge, Georgia, United States"
+      ]
+    },
+    {
+      "title": "Property Manager-Leasing and Operations",
+      "company": "MGVG Enterprises",
+      "url": "https://jobs.workable.com/view/x3Lr21fUPHNanGXwR22bxF/hybrid-property-manager-leasing-and-operations-in-thomasville-at-mgvg-enterprises",
+      "source": "Workable",
+      "date": "2026-12-12T13:39:16.568Z",
+      "tags": [
+        "Full-time",
+        "Thomasville, Georgia, United States"
+      ]
+    },
+    {
+      "title": "Property Manager-Leasing and Operations",
+      "company": "MGVG Enterprises",
+      "url": "https://jobs.workable.com/view/6sBHntzajxACEtQthBwu84/hybrid-property-manager-leasing-and-operations-in-cairo-at-mgvg-enterprises",
+      "source": "Workable",
+      "date": "2026-12-12T13:39:16.994Z",
+      "tags": [
+        "Full-time",
+        "Cairo, Georgia, United States"
+      ]
+    },
+    {
       "title": "Operations Performance Consultant (Account Executive)",
       "company": "ProfitCoach",
       "url": "https://jobs.workable.com/view/rih9QvRXU389yXQ2Vgxz72/remote-operations-performance-consultant-(account-executive)-in-united-states-at-profitcoach",
@@ -704,27 +749,6 @@
       "tags": [
         "Full-time",
         "Remote"
-      ]
-    },
-    {
-      "title": "Regional Director | HOA",
-      "company": "WRMC, Inc.",
-      "url": "https://jobs.workable.com/view/kr8QFzBCcC8TiutqYe4LuE/hybrid-regional-director-%7C-hoa-in-denver-at-wrmc%2C-inc.",
-      "source": "Workable",
-      "date": "2026-12-11T20:45:59.944Z",
-      "tags": [
-        "Full-time",
-        "Denver, Colorado, United States"
-      ]
-    },
-    {
-      "title": "Customer services and operations executive",
-      "company": "Cluttons",
-      "url": "https://jobs.workable.com/view/hhkaYP2jDLWdQnuULCCLtz/hybrid-customer-services-and-operations-executive-in-london-at-cluttons",
-      "source": "Workable",
-      "date": "2026-12-11T13:44:17.905Z",
-      "tags": [
-        "London, England, United Kingdom"
       ]
     },
     {
