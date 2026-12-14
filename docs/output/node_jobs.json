@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-13T12:02:19.017Z",
-  "count": 99,
+  "generatedAt": "2026-12-14T07:25:50.554Z",
+  "count": 95,
   "jobs": [
+    {
+      "title": "Senior IT Systems Engineer",
+      "company": "Pantheon Systems, Inc",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904",
+      "source": "RemoteOK",
+      "date": "2026-12-13T00:40:09+00:00",
+      "tags": [
+        "programming"
+      ]
+    },
     {
       "title": "Executive Business Partner (Executive Assistant)",
       "company": "The Nielsen Company",
@@ -80,36 +90,6 @@
       "date": "2026-12-09T05:00:18+00:00",
       "tags": [
         "devops"
-      ]
-    },
-    {
-      "title": "Technical Customer Success Manager",
-      "company": "Neuroscale AI",
-      "url": "https://jobicy.com/jobs/161557-technical-customer-success-manager-4",
-      "source": "Jobicy",
-      "date": "2026-12-13T03:30:21+00:00",
-      "tags": [
-        "Customer Support & Success"
-      ]
-    },
-    {
-      "title": "Director, Customer & Partner Marketing",
-      "company": "SOCi",
-      "url": "https://jobicy.com/jobs/161553-director-customer-partner-marketing",
-      "source": "Jobicy",
-      "date": "2026-12-13T03:29:57+00:00",
-      "tags": [
-        "Marketing & Sales"
-      ]
-    },
-    {
-      "title": "Staff Backend Engineer - Platform (f/m/d)",
-      "company": "Apaleo",
-      "url": "https://jobicy.com/jobs/161525-staff-backend-engineer-platform-f-m-d",
-      "source": "Jobicy",
-      "date": "2026-12-13T03:29:43+00:00",
-      "tags": [
-        "Software Engineering"
       ]
     },
     {
@@ -842,17 +822,6 @@
       ]
     },
     {
-      "title": "AI Automation Specialist",
-      "company": "Campéon Gaming",
-      "url": "https://jobs.workable.com/view/iDYGYaKtVXrEogzMHA9w8D/remote-ai-automation-specialist-in-athens-at-camp%C3%A9on-gaming",
-      "source": "Workable",
-      "date": "2026-11-24T09:34:18.393Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
       "title": "QA & Testing Automation Specialist",
       "company": "Advansys",
       "url": "https://jobs.workable.com/view/rAqB5qDF3NnmSh2kqSA1ko/hybrid-qa-%26-testing-automation-specialist-in-6th-of-october-city-at-advansys",
@@ -915,13 +884,13 @@
     },
     {
       "title": "AI Automation Specialist",
-      "company": "Campeόn Gaming",
-      "url": "https://jobs.workable.com/view/4TGT1MpTHbLwuFviGYvTAV/hybrid-ai-automation-specialist-in-athens-at-campe%CF%8Cn-gaming",
+      "company": "Campéon Gaming",
+      "url": "https://jobs.workable.com/view/iDYGYaKtVXrEogzMHA9w8D/remote-ai-automation-specialist-in-athens-at-camp%C3%A9on-gaming",
       "source": "Workable",
-      "date": "2026-11-23T16:02:41.123Z",
+      "date": "2026-11-24T09:34:18.393Z",
       "tags": [
         "Full-time",
-        "Athens, Attica, Greece"
+        "Remote"
       ]
     },
     {
@@ -933,6 +902,17 @@
       "tags": [
         "Full-time",
         "Nea Smyrni, Attica, Greece"
+      ]
+    },
+    {
+      "title": "AI Automation Specialist",
+      "company": "Campeόn Gaming",
+      "url": "https://jobs.workable.com/view/4TGT1MpTHbLwuFviGYvTAV/hybrid-ai-automation-specialist-in-athens-at-campe%CF%8Cn-gaming",
+      "source": "Workable",
+      "date": "2026-11-23T16:02:41.123Z",
+      "tags": [
+        "Full-time",
+        "Athens, Attica, Greece"
       ]
     },
     {
@@ -997,27 +977,6 @@
       "tags": [
         "Full-time",
         "Remote"
-      ]
-    },
-    {
-      "title": "Analyste d'affaires/ Business Analyst",
-      "company": "LIDD Consultants Inc.",
-      "url": "https://jobs.workable.com/view/dC6FaapUb1F4mhbvnN5Xzb/analyste-d'affaires%2F-business-analyst-in-montreal-at-lidd-consultants-inc.",
-      "source": "Workable",
-      "date": "2026-12-08T21:31:51.744Z",
-      "tags": [
-        "Montreal, Quebec, Canada"
-      ]
-    },
-    {
-      "title": "Web Analytics Associate – Digital Product, Data &amp; AI (Fixed Term)",
-      "company": "BlackRock",
-      "url": "https://jobs.workable.com/view/7mTSB3DsXW5GgeeRGbktri/web-analytics-associate-%E2%80%93-digital-product%2C-data-%26amp%3B-ai-(fixed-term)-in-budapest-at-blackrock",
-      "source": "Workable",
-      "date": "2026-12-08T09:37:55.845Z",
-      "tags": [
-        "Full-time",
-        "Budapest, Hungary"
       ]
     }
   ]

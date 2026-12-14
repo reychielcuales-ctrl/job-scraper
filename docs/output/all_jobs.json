@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-13T12:02:39.562Z",
-  "count": 152,
+  "generatedAt": "2026-12-14T07:26:22.032Z",
+  "count": 150,
   "sources": {
-    "node": 99,
-    "jobspy": 53
+    "node": 95,
+    "jobspy": 55
   },
   "jobs": [
+    {
+      "title": "Senior IT Systems Engineer",
+      "company": "Pantheon Systems, Inc",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904",
+      "source": "RemoteOK",
+      "date": "2026-12-13T00:40:09+00:00",
+      "tags": [
+        "programming"
+      ]
+    },
     {
       "title": "Executive Business Partner (Executive Assistant)",
       "company": "The Nielsen Company",
@@ -84,36 +94,6 @@
       "date": "2026-12-09T05:00:18+00:00",
       "tags": [
         "devops"
-      ]
-    },
-    {
-      "title": "Technical Customer Success Manager",
-      "company": "Neuroscale AI",
-      "url": "https://jobicy.com/jobs/161557-technical-customer-success-manager-4",
-      "source": "Jobicy",
-      "date": "2026-12-13T03:30:21+00:00",
-      "tags": [
-        "Customer Support & Success"
-      ]
-    },
-    {
-      "title": "Director, Customer & Partner Marketing",
-      "company": "SOCi",
-      "url": "https://jobicy.com/jobs/161553-director-customer-partner-marketing",
-      "source": "Jobicy",
-      "date": "2026-12-13T03:29:57+00:00",
-      "tags": [
-        "Marketing & Sales"
-      ]
-    },
-    {
-      "title": "Staff Backend Engineer - Platform (f/m/d)",
-      "company": "Apaleo",
-      "url": "https://jobicy.com/jobs/161525-staff-backend-engineer-platform-f-m-d",
-      "source": "Jobicy",
-      "date": "2026-12-13T03:29:43+00:00",
-      "tags": [
-        "Software Engineering"
       ]
     },
     {
@@ -846,17 +826,6 @@
       ]
     },
     {
-      "title": "AI Automation Specialist",
-      "company": "Campéon Gaming",
-      "url": "https://jobs.workable.com/view/iDYGYaKtVXrEogzMHA9w8D/remote-ai-automation-specialist-in-athens-at-camp%C3%A9on-gaming",
-      "source": "Workable",
-      "date": "2026-11-24T09:34:18.393Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
       "title": "QA & Testing Automation Specialist",
       "company": "Advansys",
       "url": "https://jobs.workable.com/view/rAqB5qDF3NnmSh2kqSA1ko/hybrid-qa-%26-testing-automation-specialist-in-6th-of-october-city-at-advansys",
@@ -919,13 +888,13 @@
     },
     {
       "title": "AI Automation Specialist",
-      "company": "Campeόn Gaming",
-      "url": "https://jobs.workable.com/view/4TGT1MpTHbLwuFviGYvTAV/hybrid-ai-automation-specialist-in-athens-at-campe%CF%8Cn-gaming",
+      "company": "Campéon Gaming",
+      "url": "https://jobs.workable.com/view/iDYGYaKtVXrEogzMHA9w8D/remote-ai-automation-specialist-in-athens-at-camp%C3%A9on-gaming",
       "source": "Workable",
-      "date": "2026-11-23T16:02:41.123Z",
+      "date": "2026-11-24T09:34:18.393Z",
       "tags": [
         "Full-time",
-        "Athens, Attica, Greece"
+        "Remote"
       ]
     },
     {
@@ -937,6 +906,17 @@
       "tags": [
         "Full-time",
         "Nea Smyrni, Attica, Greece"
+      ]
+    },
+    {
+      "title": "AI Automation Specialist",
+      "company": "Campeόn Gaming",
+      "url": "https://jobs.workable.com/view/4TGT1MpTHbLwuFviGYvTAV/hybrid-ai-automation-specialist-in-athens-at-campe%CF%8Cn-gaming",
+      "source": "Workable",
+      "date": "2026-11-23T16:02:41.123Z",
+      "tags": [
+        "Full-time",
+        "Athens, Attica, Greece"
       ]
     },
     {
@@ -1004,40 +984,11 @@
       ]
     },
     {
-      "title": "Analyste d'affaires/ Business Analyst",
-      "company": "LIDD Consultants Inc.",
-      "url": "https://jobs.workable.com/view/dC6FaapUb1F4mhbvnN5Xzb/analyste-d'affaires%2F-business-analyst-in-montreal-at-lidd-consultants-inc.",
-      "source": "Workable",
-      "date": "2026-12-08T21:31:51.744Z",
-      "tags": [
-        "Montreal, Quebec, Canada"
-      ]
-    },
-    {
-      "title": "Web Analytics Associate – Digital Product, Data &amp; AI (Fixed Term)",
-      "company": "BlackRock",
-      "url": "https://jobs.workable.com/view/7mTSB3DsXW5GgeeRGbktri/web-analytics-associate-%E2%80%93-digital-product%2C-data-%26amp%3B-ai-(fixed-term)-in-budapest-at-blackrock",
-      "source": "Workable",
-      "date": "2026-12-08T09:37:55.845Z",
-      "tags": [
-        "Full-time",
-        "Budapest, Hungary"
-      ]
-    },
-    {
       "title": "International Remote Executive & Administrative Assistant",
       "company": "Seaside Vacation Homes",
       "url": "https://www.indeed.com/viewjob?jk=a6bda19bea8a2776",
       "source": "JobSpy/indeed",
       "date": "2026-12-13",
-      "tags": []
-    },
-    {
-      "title": "Virtual assistant",
-      "company": "Pannel Industries, Inc",
-      "url": "https://www.indeed.com/viewjob?jk=a0deb8ed1480019e",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-12",
       "tags": []
     },
     {
@@ -1057,34 +1008,74 @@
       "tags": []
     },
     {
-      "title": "Administrative Assistant - Midwest - Remote",
-      "company": "Auxo Medical, LLC",
-      "url": "https://www.indeed.com/viewjob?jk=22fcdb8aebfc3196",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-11",
-      "tags": []
-    },
-    {
-      "title": "virtual executive assistant",
-      "company": "Riverside energy",
-      "url": "https://www.indeed.com/viewjob?jk=2de88cc65fd6f7b3",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-10",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "Dreams Alive",
-      "url": "https://www.indeed.com/viewjob?jk=2e2ced997b5f3341",
+      "title": "Virtual Administrative Assistant Mental Health– Psychology or Counseling Student",
+      "company": "The Quietory Counseling and Wellness",
+      "url": "https://www.indeed.com/viewjob?jk=ca42906ffde33e25",
       "source": "JobSpy/indeed",
       "date": "2026-12-08",
       "tags": []
     },
     {
-      "title": "Virtual Administrative Assistant Mental Health– Psychology or Counseling Student",
-      "company": "The Quietory Counseling and Wellness",
-      "url": "https://www.indeed.com/viewjob?jk=ca42906ffde33e25",
-      "source": "JobSpy/indeed",
+      "title": "Virtual Assistant | Full-Time",
+      "company": "Woodcrest Technologies",
+      "url": "https://www.linkedin.com/jobs/view/4501921244",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-14",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant | Full-Time",
+      "company": "Woodcrest Technologies",
+      "url": "https://www.linkedin.com/jobs/view/4501906725",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-14",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant Administrator / Data Entry Specialist",
+      "company": "Riverton Services",
+      "url": "https://www.linkedin.com/jobs/view/4501922258",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-14",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "Riverton Services",
+      "url": "https://www.linkedin.com/jobs/view/4501917481",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-14",
+      "tags": []
+    },
+    {
+      "title": "Virtual Executive Assistant",
+      "company": "Virtustant",
+      "url": "https://www.linkedin.com/jobs/view/4499913357",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-13",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant - Real Estate (POD 1)",
+      "company": "Somewhere",
+      "url": "https://www.linkedin.com/jobs/view/4500458821",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-09",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "TalentPop App",
+      "url": "https://www.linkedin.com/jobs/view/4497487823",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-08",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "TalentPop App",
+      "url": "https://www.linkedin.com/jobs/view/4497493793",
+      "source": "JobSpy/linkedin",
       "date": "2026-12-08",
       "tags": []
     },
@@ -1145,17 +1136,17 @@
       "tags": []
     },
     {
-      "title": "Specialist, Executive Assistant, Community Health",
-      "company": "National Association Of Community Health Centers Inc",
-      "url": "https://www.indeed.com/viewjob?jk=af6e1dab34524cb4",
+      "title": "Executive Assistant, Office of the CTO",
+      "company": "GitLab Inc",
+      "url": "https://www.indeed.com/viewjob?jk=e365d89e92db669f",
       "source": "JobSpy/indeed",
       "date": "2026-12-09",
       "tags": []
     },
     {
-      "title": "Executive Assistant, Office of the CTO",
-      "company": "GitLab Inc",
-      "url": "https://www.indeed.com/viewjob?jk=e365d89e92db669f",
+      "title": "Specialist, Executive Assistant, Community Health",
+      "company": "National Association Of Community Health Centers Inc",
+      "url": "https://www.indeed.com/viewjob?jk=af6e1dab34524cb4",
       "source": "JobSpy/indeed",
       "date": "2026-12-09",
       "tags": []
@@ -1169,9 +1160,9 @@
       "tags": []
     },
     {
-      "title": "Senior Executive Assistant, Office of the CRO (EST / CST)",
-      "company": "GitLab Inc",
-      "url": "https://www.indeed.com/viewjob?jk=878a55aa54477087",
+      "title": "Executive Assistant",
+      "company": "Firegang Dental Marketing",
+      "url": "https://www.indeed.com/viewjob?jk=f01cfc4ebdf2fb90",
       "source": "JobSpy/indeed",
       "date": "2026-12-09",
       "tags": []
@@ -1185,25 +1176,17 @@
       "tags": []
     },
     {
-      "title": "Executive assistant to director",
-      "company": "Neuraleap Group",
-      "url": "https://www.linkedin.com/jobs/view/4500558434",
+      "title": "Executive Assistant, Full-Time, Calgary, Alberta",
+      "company": "Baytex Energy Corp.",
+      "url": "https://www.linkedin.com/jobs/view/4500923964",
       "source": "JobSpy/linkedin",
-      "date": "2026-12-12",
+      "date": "2026-12-14",
       "tags": []
     },
     {
       "title": "Executive Assistant",
       "company": "Citadel Edge",
       "url": "https://www.linkedin.com/jobs/view/4500108267",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-11",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant",
-      "company": "Elsner Technologies Pvt. Ltd.",
-      "url": "https://www.linkedin.com/jobs/view/4500132457",
       "source": "JobSpy/linkedin",
       "date": "2026-12-11",
       "tags": []
@@ -1249,22 +1232,6 @@
       "tags": []
     },
     {
-      "title": "CEO Assistant/ Executive Assistant | Trợ Lý CEO",
-      "company": "Job Listing – Jobs & Careers | Recruitment",
-      "url": "https://www.linkedin.com/jobs/view/4499818618",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-08",
-      "tags": []
-    },
-    {
-      "title": "Executive Administrative Assistant",
-      "company": "Lenovo",
-      "url": "https://www.linkedin.com/jobs/view/4498675869",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-08",
-      "tags": []
-    },
-    {
       "title": "Executive Assistant  to the MD",
       "company": "ITP Media Group",
       "url": "https://www.linkedin.com/jobs/view/4498639779",
@@ -1273,11 +1240,11 @@
       "tags": []
     },
     {
-      "title": "Senior Executive Assistant",
-      "company": "Avery Dennison",
-      "url": "https://www.linkedin.com/jobs/view/4499202818",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-07",
+      "title": "Remote Property Manager (Part Time)",
+      "company": "Coast Property Management",
+      "url": "https://www.indeed.com/viewjob?jk=20de83cb9fd029bc",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-14",
       "tags": []
     },
     {
@@ -1390,6 +1357,14 @@
       "url": "https://www.indeed.com/viewjob?jk=9d3123c914d91ff1",
       "source": "JobSpy/indeed",
       "date": "2026-12-07",
+      "tags": []
+    },
+    {
+      "title": "Associate/Senior Associate-Insurance Operations",
+      "company": "Allianz Services",
+      "url": "https://www.linkedin.com/jobs/view/4495587474",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-08",
       "tags": []
     },
     {
