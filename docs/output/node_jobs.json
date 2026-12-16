@@ -1,17 +1,7 @@
 {
-  "generatedAt": "2026-12-16T16:47:48.312Z",
-  "count": 87,
+  "generatedAt": "2026-12-16T23:49:25.713Z",
+  "count": 85,
   "jobs": [
-    {
-      "title": "Engineering - Internal AI Transformation",
-      "company": "ElevenLabs",
-      "url": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
-      "source": "RemoteOK",
-      "date": "2026-12-15T03:00:20+00:00",
-      "tags": [
-        "programming"
-      ]
-    },
     {
       "title": "Product Owner, Integrations",
       "company": "agiloft",
@@ -495,6 +485,17 @@
     {
       "title": "Property Management Coordinator (Real Estate)",
       "company": "Propertyse",
+      "url": "https://jobs.workable.com/view/i3xLCtvUkzBehDFTFA8Nv7/remote-property-management-coordinator-(real-estate)-in-mexico-city-at-propertyse",
+      "source": "Workable",
+      "date": "2026-12-10T00:29:25.553Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Property Management Coordinator (Real Estate)",
+      "company": "Propertyse",
       "url": "https://jobs.workable.com/view/ovtRYNY47d2BLFcHCvYAZM/remote-property-management-coordinator-(real-estate)-in-uruguay-at-propertyse",
       "source": "Workable",
       "date": "2026-12-10T00:29:26.167Z",
@@ -520,17 +521,6 @@
       "url": "https://jobs.workable.com/view/ho85iy8pJoHe8h9NUdsvhD/remote-property-management-coordinator-(real-estate)-in-peru-at-propertyse",
       "source": "Workable",
       "date": "2026-12-10T00:29:25.998Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Property Management Coordinator (Real Estate)",
-      "company": "Propertyse",
-      "url": "https://jobs.workable.com/view/i3xLCtvUkzBehDFTFA8Nv7/remote-property-management-coordinator-(real-estate)-in-mexico-city-at-propertyse",
-      "source": "Workable",
-      "date": "2026-12-10T00:29:25.553Z",
       "tags": [
         "Contract",
         "Remote"
@@ -583,9 +573,9 @@
     {
       "title": "Property Management Maintenance Coordinator (Remote - Real Estate)",
       "company": "Propertyse",
-      "url": "https://jobs.workable.com/view/fJyxVF9Q32EpYfDErHYQCj/property-management-maintenance-coordinator-(remote---real-estate)-in-colombia-at-propertyse",
+      "url": "https://jobs.workable.com/view/dHmFjcxrzBggZUbZUG1hyi/property-management-maintenance-coordinator-(remote---real-estate)-in-mexico-at-propertyse",
       "source": "Workable",
-      "date": "2026-11-30T19:43:40.928Z",
+      "date": "2026-11-30T19:43:41.316Z",
       "tags": [
         "Contract",
         "Remote"
@@ -594,9 +584,9 @@
     {
       "title": "Property Management Maintenance Coordinator (Remote - Real Estate)",
       "company": "Propertyse",
-      "url": "https://jobs.workable.com/view/dHmFjcxrzBggZUbZUG1hyi/property-management-maintenance-coordinator-(remote---real-estate)-in-mexico-at-propertyse",
+      "url": "https://jobs.workable.com/view/fJyxVF9Q32EpYfDErHYQCj/property-management-maintenance-coordinator-(remote---real-estate)-in-colombia-at-propertyse",
       "source": "Workable",
-      "date": "2026-11-30T19:43:41.316Z",
+      "date": "2026-11-30T19:43:40.928Z",
       "tags": [
         "Contract",
         "Remote"
@@ -613,6 +603,17 @@
       ]
     },
     {
+      "title": "Property Manager",
+      "company": "APG",
+      "url": "https://jobs.workable.com/view/afed9Bh2kuFhVtpACh4n4Q/property-manager-in-atlanta-at-apg",
+      "source": "Workable",
+      "date": "2026-12-16T17:39:53.301Z",
+      "tags": [
+        "Full-time",
+        "Atlanta, Georgia, United States"
+      ]
+    },
+    {
       "title": "Regional Property Manager",
       "company": "Encore Property Management",
       "url": "https://jobs.workable.com/view/prwFcJav9cDsjXsLdR6bC1/regional-property-manager-in-birmingham-at-encore-property-management",
@@ -623,46 +624,23 @@
       ]
     },
     {
-      "title": "Experience Manager",
-      "company": "Kaizen Asset Management Services",
-      "url": "https://jobs.workable.com/view/ut14q3VkCEobSCa1PeqiqY/experience-manager-in-dubai-at-kaizen-asset-management-services",
+      "title": "Software Specialist (Yardi Voyager)",
+      "company": "Collective Residential",
+      "url": "https://jobs.workable.com/view/wChpryRbNf6S5JpRFBSpkH/remote-software-specialist-(yardi-voyager)-in-india-at-collective-residential",
       "source": "Workable",
-      "date": "2026-12-16T12:41:33.650Z",
+      "date": "2026-12-16T18:00:27.821Z",
       "tags": [
-        "Full-time",
-        "Dubai, Dubai, United Arab Emirates"
+        "Remote"
       ]
     },
     {
-      "title": "Assistant Mobilization Manager",
-      "company": "Kaizen Asset Management Services",
-      "url": "https://jobs.workable.com/view/nj9U9ucEXXSv9K1chkTC6d/assistant-mobilization-manager-in-dubai-at-kaizen-asset-management-services",
+      "title": "Software Specialist (Yardi Voyager)",
+      "company": "Collective Residential",
+      "url": "https://jobs.workable.com/view/dnzRUHoSNy1iwt2Ny3mVjY/remote-software-specialist-(yardi-voyager)-in-philippines-at-collective-residential",
       "source": "Workable",
-      "date": "2026-12-16T06:18:12.390Z",
+      "date": "2026-12-16T18:00:27.585Z",
       "tags": [
-        "Dubai, Dubai, United Arab Emirates"
-      ]
-    },
-    {
-      "title": "Account Representative / Account Manager / Project Manager",
-      "company": "City Wide Facility Solutions",
-      "url": "https://jobs.workable.com/view/7XRwqMksAFvQSPNwXhYKJW/account-representative-%2F-account-manager-%2F-project-manager-in-burnaby-at-city-wide-facility-solutions",
-      "source": "Workable",
-      "date": "2026-12-16T05:52:19.803Z",
-      "tags": [
-        "Full-time",
-        "Burnaby, British Columbia, Canada"
-      ]
-    },
-    {
-      "title": "Assistant General Manager",
-      "company": "Pegasus Homes",
-      "url": "https://jobs.workable.com/view/2UbnAHsxziE4vVagHUg44f/assistant-general-manager-in-newbury-at-pegasus-homes",
-      "source": "Workable",
-      "date": "2026-12-15T11:36:59.258Z",
-      "tags": [
-        "Part-time",
-        "Newbury, England, United Kingdom"
+        "Remote"
       ]
     },
     {
@@ -830,16 +808,6 @@
       ]
     },
     {
-      "title": "BPMN Consultant",
-      "company": "Qualco Group",
-      "url": "https://jobs.workable.com/view/xAjik1tAjTJXve7odg679q/hybrid-bpmn-consultant-in-athens-at-qualco-group",
-      "source": "Workable",
-      "date": "2026-12-16T11:42:44.112Z",
-      "tags": [
-        "Athens, Attica, Greece"
-      ]
-    },
-    {
       "title": "HR Change Manager (12 month FTC)",
       "company": "Oxford Quantum Circuits",
       "url": "https://jobs.workable.com/view/kDdcGFJNsofdWSzXCbhHAk/hybrid-hr-change-manager-(12-month-ftc)-in-reading-at-oxford-quantum-circuits",
@@ -848,6 +816,16 @@
       "tags": [
         "Contract",
         "Reading, England, United Kingdom"
+      ]
+    },
+    {
+      "title": "BPMN Consultant",
+      "company": "Qualco Group",
+      "url": "https://jobs.workable.com/view/xAjik1tAjTJXve7odg679q/hybrid-bpmn-consultant-in-athens-at-qualco-group",
+      "source": "Workable",
+      "date": "2026-12-16T11:42:44.112Z",
+      "tags": [
+        "Athens, Attica, Greece"
       ]
     },
     {
