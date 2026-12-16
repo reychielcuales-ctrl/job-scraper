@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T05:39:03.610Z",
-  "count": 84,
+  "generatedAt": "2026-12-16T16:47:48.312Z",
+  "count": 87,
   "jobs": [
     {
       "title": "Engineering - Internal AI Transformation",
@@ -53,56 +53,6 @@
       ]
     },
     {
-      "title": "Technical Support Engineer Contract",
-      "company": "CertifyOS",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
-      "source": "RemoteOK",
-      "date": "2026-12-10T00:00:25+00:00",
-      "tags": [
-        "customer support",
-        "jira",
-        "saas",
-        "sys admin",
-        "python",
-        "technical",
-        "dev",
-        "testing",
-        "api",
-        "exec",
-        "ops",
-        "medical",
-        "recruiter",
-        "engineer",
-        "digital nomad"
-      ]
-    },
-    {
-      "title": "Amazon Marketplace Manager",
-      "company": "Hadley Designs",
-      "url": "https://remoteOK.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828",
-      "source": "RemoteOK",
-      "date": "2026-12-10T00:00:19+00:00",
-      "tags": [
-        "amazon",
-        "exec",
-        "marketing",
-        "virtual assistant",
-        "sales",
-        "ecommerce",
-        "full time"
-      ]
-    },
-    {
-      "title": "Senior Product Engineer",
-      "company": "Shortcut",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819",
-      "source": "RemoteOK",
-      "date": "2026-12-09T17:40:18+00:00",
-      "tags": [
-        "programming"
-      ]
-    },
-    {
       "title": "Technical Support Engineer (Laravel/PHP)",
       "company": "FansAPI",
       "url": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
@@ -124,14 +74,6 @@
       "url": "https://weworkremotely.com/remote-jobs/trm-labs-customer-success-systems-revenue-ops?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Fri, 11 Dec 2026 18:20:08 +0000",
-      "tags": []
-    },
-    {
-      "title": "Technical Support Engineer",
-      "company": "BeyondTrust",
-      "url": "https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "date": "Wed, 09 Dec 2026 18:32:18 +0000",
       "tags": []
     },
     {
@@ -553,17 +495,6 @@
     {
       "title": "Property Management Coordinator (Real Estate)",
       "company": "Propertyse",
-      "url": "https://jobs.workable.com/view/i3xLCtvUkzBehDFTFA8Nv7/remote-property-management-coordinator-(real-estate)-in-mexico-city-at-propertyse",
-      "source": "Workable",
-      "date": "2026-12-10T00:29:25.553Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Property Management Coordinator (Real Estate)",
-      "company": "Propertyse",
       "url": "https://jobs.workable.com/view/ovtRYNY47d2BLFcHCvYAZM/remote-property-management-coordinator-(real-estate)-in-uruguay-at-propertyse",
       "source": "Workable",
       "date": "2026-12-10T00:29:26.167Z",
@@ -589,6 +520,17 @@
       "url": "https://jobs.workable.com/view/ho85iy8pJoHe8h9NUdsvhD/remote-property-management-coordinator-(real-estate)-in-peru-at-propertyse",
       "source": "Workable",
       "date": "2026-12-10T00:29:25.998Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Property Management Coordinator (Real Estate)",
+      "company": "Propertyse",
+      "url": "https://jobs.workable.com/view/i3xLCtvUkzBehDFTFA8Nv7/remote-property-management-coordinator-(real-estate)-in-mexico-city-at-propertyse",
+      "source": "Workable",
+      "date": "2026-12-10T00:29:25.553Z",
       "tags": [
         "Contract",
         "Remote"
@@ -641,9 +583,9 @@
     {
       "title": "Property Management Maintenance Coordinator (Remote - Real Estate)",
       "company": "Propertyse",
-      "url": "https://jobs.workable.com/view/dHmFjcxrzBggZUbZUG1hyi/property-management-maintenance-coordinator-(remote---real-estate)-in-mexico-at-propertyse",
+      "url": "https://jobs.workable.com/view/fJyxVF9Q32EpYfDErHYQCj/property-management-maintenance-coordinator-(remote---real-estate)-in-colombia-at-propertyse",
       "source": "Workable",
-      "date": "2026-11-30T19:43:41.316Z",
+      "date": "2026-11-30T19:43:40.928Z",
       "tags": [
         "Contract",
         "Remote"
@@ -652,9 +594,9 @@
     {
       "title": "Property Management Maintenance Coordinator (Remote - Real Estate)",
       "company": "Propertyse",
-      "url": "https://jobs.workable.com/view/fJyxVF9Q32EpYfDErHYQCj/property-management-maintenance-coordinator-(remote---real-estate)-in-colombia-at-propertyse",
+      "url": "https://jobs.workable.com/view/dHmFjcxrzBggZUbZUG1hyi/property-management-maintenance-coordinator-(remote---real-estate)-in-mexico-at-propertyse",
       "source": "Workable",
-      "date": "2026-11-30T19:43:40.928Z",
+      "date": "2026-11-30T19:43:41.316Z",
       "tags": [
         "Contract",
         "Remote"
@@ -671,6 +613,48 @@
       ]
     },
     {
+      "title": "Regional Property Manager",
+      "company": "Encore Property Management",
+      "url": "https://jobs.workable.com/view/prwFcJav9cDsjXsLdR6bC1/regional-property-manager-in-birmingham-at-encore-property-management",
+      "source": "Workable",
+      "date": "2026-09-16T08:17:54.849Z",
+      "tags": [
+        "Birmingham, Alabama, United States"
+      ]
+    },
+    {
+      "title": "Experience Manager",
+      "company": "Kaizen Asset Management Services",
+      "url": "https://jobs.workable.com/view/ut14q3VkCEobSCa1PeqiqY/experience-manager-in-dubai-at-kaizen-asset-management-services",
+      "source": "Workable",
+      "date": "2026-12-16T12:41:33.650Z",
+      "tags": [
+        "Full-time",
+        "Dubai, Dubai, United Arab Emirates"
+      ]
+    },
+    {
+      "title": "Assistant Mobilization Manager",
+      "company": "Kaizen Asset Management Services",
+      "url": "https://jobs.workable.com/view/nj9U9ucEXXSv9K1chkTC6d/assistant-mobilization-manager-in-dubai-at-kaizen-asset-management-services",
+      "source": "Workable",
+      "date": "2026-12-16T06:18:12.390Z",
+      "tags": [
+        "Dubai, Dubai, United Arab Emirates"
+      ]
+    },
+    {
+      "title": "Account Representative / Account Manager / Project Manager",
+      "company": "City Wide Facility Solutions",
+      "url": "https://jobs.workable.com/view/7XRwqMksAFvQSPNwXhYKJW/account-representative-%2F-account-manager-%2F-project-manager-in-burnaby-at-city-wide-facility-solutions",
+      "source": "Workable",
+      "date": "2026-12-16T05:52:19.803Z",
+      "tags": [
+        "Full-time",
+        "Burnaby, British Columbia, Canada"
+      ]
+    },
+    {
       "title": "Assistant General Manager",
       "company": "Pegasus Homes",
       "url": "https://jobs.workable.com/view/2UbnAHsxziE4vVagHUg44f/assistant-general-manager-in-newbury-at-pegasus-homes",
@@ -679,28 +663,6 @@
       "tags": [
         "Part-time",
         "Newbury, England, United Kingdom"
-      ]
-    },
-    {
-      "title": "Account Manager",
-      "company": "City Wide Facility Solutions",
-      "url": "https://jobs.workable.com/view/tDNz6J6z1FaiF6U7abWZSt/account-manager-in-findlay-at-city-wide-facility-solutions",
-      "source": "Workable",
-      "date": "2026-12-14T22:23:23.281Z",
-      "tags": [
-        "Full-time",
-        "Findlay, Ohio, United States"
-      ]
-    },
-    {
-      "title": "Property Maintenance Technician",
-      "company": "Ripple Property Management",
-      "url": "https://jobs.workable.com/view/meSCijMAgz3g2zW4KX6qDv/property-maintenance-technician-in-calgary-at-ripple-property-management",
-      "source": "Workable",
-      "date": "2026-12-14T18:29:52.981Z",
-      "tags": [
-        "Full-time",
-        "Calgary, Alberta, Canada"
       ]
     },
     {
@@ -857,13 +819,68 @@
       ]
     },
     {
-      "title": "GTM Engineer",
-      "company": "Treewalk Consulting Inc.",
-      "url": "https://jobs.workable.com/view/ntfwoVJQ9e7RymrsQChy8B/hybrid-gtm-engineer-in-vancouver-at-treewalk-consulting-inc.",
+      "title": "Marketing Ops & Automation Specialist",
+      "company": "MM Coaching Limited",
+      "url": "https://jobs.workable.com/view/64Z78o6yMLuBEYBXGz9KRV/remote-marketing-ops-%26-automation-specialist-in-cyprus-at-mm-coaching-limited",
       "source": "Workable",
-      "date": "2026-12-12T01:41:45.324Z",
+      "date": "2026-11-05T17:07:37.979Z",
       "tags": [
-        "Vancouver, British Columbia, Canada"
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "BPMN Consultant",
+      "company": "Qualco Group",
+      "url": "https://jobs.workable.com/view/xAjik1tAjTJXve7odg679q/hybrid-bpmn-consultant-in-athens-at-qualco-group",
+      "source": "Workable",
+      "date": "2026-12-16T11:42:44.112Z",
+      "tags": [
+        "Athens, Attica, Greece"
+      ]
+    },
+    {
+      "title": "HR Change Manager (12 month FTC)",
+      "company": "Oxford Quantum Circuits",
+      "url": "https://jobs.workable.com/view/kDdcGFJNsofdWSzXCbhHAk/hybrid-hr-change-manager-(12-month-ftc)-in-reading-at-oxford-quantum-circuits",
+      "source": "Workable",
+      "date": "2026-12-16T12:59:30.531Z",
+      "tags": [
+        "Contract",
+        "Reading, England, United Kingdom"
+      ]
+    },
+    {
+      "title": "Technical Business Analyst I - Alternative Investments Operations",
+      "company": "Neuberger Berman",
+      "url": "https://jobs.workable.com/view/d4kJu5AAQM7hzm9cYVwrQH/technical-business-analyst-i---alternative-investments-operations-in-new-york-at-neuberger-berman",
+      "source": "Workable",
+      "date": "2026-12-16T11:40:38.936Z",
+      "tags": [
+        "Full-time",
+        "New York, United States"
+      ]
+    },
+    {
+      "title": "Specialty Finance Senior Engineer",
+      "company": "Neuberger Berman",
+      "url": "https://jobs.workable.com/view/1r1pd6r3EaLdWSWQU7sJvT/specialty-finance-senior-engineer-in-minnesota-at-neuberger-berman",
+      "source": "Workable",
+      "date": "2026-12-16T11:40:37.643Z",
+      "tags": [
+        "Full-time",
+        "Minnesota, United States"
+      ]
+    },
+    {
+      "title": "Business Systems Manager",
+      "company": "OpenWorks Engineering",
+      "url": "https://jobs.workable.com/view/aNkrbTLdt1F3fophKPxYSG/business-systems-manager-in-prudhoe-at-openworks-engineering",
+      "source": "Workable",
+      "date": "2026-09-16T21:07:40.341Z",
+      "tags": [
+        "Full-time",
+        "Prudhoe, England, United Kingdom"
       ]
     }
   ]
