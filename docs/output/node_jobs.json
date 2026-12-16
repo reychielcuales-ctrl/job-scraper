@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-15T09:38:13.255Z",
-  "count": 92,
+  "generatedAt": "2026-12-16T05:39:03.610Z",
+  "count": 84,
   "jobs": [
+    {
+      "title": "Engineering - Internal AI Transformation",
+      "company": "ElevenLabs",
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
+      "source": "RemoteOK",
+      "date": "2026-12-15T03:00:20+00:00",
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "title": "Product Owner, Integrations",
+      "company": "agiloft",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963",
+      "source": "RemoteOK",
+      "date": "2026-12-15T00:00:21+00:00",
+      "tags": [
+        "product"
+      ]
+    },
     {
       "title": "AI Software Engineer",
       "company": "Ensono",
@@ -20,16 +40,6 @@
       "date": "2026-12-13T00:40:09+00:00",
       "tags": [
         "programming"
-      ]
-    },
-    {
-      "title": "Executive Business Partner (Executive Assistant)",
-      "company": "The Nielsen Company",
-      "url": "https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883",
-      "source": "RemoteOK",
-      "date": "2026-12-11T20:40:07+00:00",
-      "tags": [
-        "other"
       ]
     },
     {
@@ -93,14 +103,12 @@
       ]
     },
     {
-      "title": "Core Systems Automation Engineer",
-      "company": "Intermedia",
-      "url": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
-      "source": "RemoteOK",
-      "date": "2026-12-09T05:00:18+00:00",
-      "tags": [
-        "devops"
-      ]
+      "title": "Technical Support Engineer (Laravel/PHP)",
+      "company": "FansAPI",
+      "url": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
+      "source": "We Work Remotely",
+      "date": "Tue, 15 Dec 2026 12:16:51 +0000",
+      "tags": []
     },
     {
       "title": "Senior Accountant",
@@ -215,11 +223,11 @@
       "tags": []
     },
     {
-      "title": "Sarbanes-Oxley (SOX) Testing Specialist",
-      "company": "AEGIS.net, Inc.",
-      "url": "https://weworkremotely.com/remote-jobs/aegis-net-inc-sarbanes-oxley-sox-testing-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
+      "title": "Senior Analyst, Payment Integrity",
+      "company": "Oscar Health",
+      "url": "https://weworkremotely.com/remote-jobs/oscar-health-senior-analyst-payment-integrity-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
-      "date": "Wed, 09 Dec 2026 22:01:34 +0000",
+      "date": "Tue, 15 Dec 2026 17:00:40 +0000",
       "tags": []
     },
     {
@@ -663,6 +671,17 @@
       ]
     },
     {
+      "title": "Assistant General Manager",
+      "company": "Pegasus Homes",
+      "url": "https://jobs.workable.com/view/2UbnAHsxziE4vVagHUg44f/assistant-general-manager-in-newbury-at-pegasus-homes",
+      "source": "Workable",
+      "date": "2026-12-15T11:36:59.258Z",
+      "tags": [
+        "Part-time",
+        "Newbury, England, United Kingdom"
+      ]
+    },
+    {
       "title": "Account Manager",
       "company": "City Wide Facility Solutions",
       "url": "https://jobs.workable.com/view/tDNz6J6z1FaiF6U7abWZSt/account-manager-in-findlay-at-city-wide-facility-solutions",
@@ -703,72 +722,6 @@
       "tags": [
         "Full-time",
         "Toronto, Ontario, Canada"
-      ]
-    },
-    {
-      "title": "Head of Marketing Technology & Automation (Independent Contractor)",
-      "company": "AI Acquisition",
-      "url": "https://jobs.workable.com/view/eXRgUgyDyKSjyVnhBCHmAR/remote-head-of-marketing-technology-%26-automation-(independent-contractor)-in-belarus-at-ai-acquisition",
-      "source": "Workable",
-      "date": "2026-06-15T19:30:24.041Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Head of Marketing Technology & Automation (Independent Contractor)",
-      "company": "AI Acquisition",
-      "url": "https://jobs.workable.com/view/me4URBWZJn3yMMrXk3N5Yu/remote-head-of-marketing-technology-%26-automation-(independent-contractor)-in-romania-at-ai-acquisition",
-      "source": "Workable",
-      "date": "2026-06-15T19:30:24.977Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Head of Marketing Technology & Automation (Independent Contractor)",
-      "company": "AI Acquisition",
-      "url": "https://jobs.workable.com/view/tQK18CFPHjDUDuUXFceoMf/remote-head-of-marketing-technology-%26-automation-(independent-contractor)-in-moldova-at-ai-acquisition",
-      "source": "Workable",
-      "date": "2026-06-15T19:30:24.945Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Head of Marketing Technology & Automation (Independent Contractor)",
-      "company": "AI Acquisition",
-      "url": "https://jobs.workable.com/view/wvnLszhhBgJA2o8Hahso4G/remote-head-of-marketing-technology-%26-automation-(independent-contractor)-in-ukraine-at-ai-acquisition",
-      "source": "Workable",
-      "date": "2026-06-15T19:30:24.785Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Head of Marketing Technology & Automation (Independent Contractor)",
-      "company": "AI Acquisition",
-      "url": "https://jobs.workable.com/view/fCbbckBdmh5u7EaKiGZHVi/remote-head-of-marketing-technology-%26-automation-(independent-contractor)-in-bulgaria-at-ai-acquisition",
-      "source": "Workable",
-      "date": "2026-06-15T19:30:24.292Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Head of Marketing Technology & Automation (Independent Contractor)",
-      "company": "AI Acquisition",
-      "url": "https://jobs.workable.com/view/to6z5wVhfw9jMU9aVsw7xa/remote-head-of-marketing-technology-%26-automation-(independent-contractor)-in-poland-at-ai-acquisition",
-      "source": "Workable",
-      "date": "2026-06-15T19:30:23.864Z",
-      "tags": [
-        "Full-time",
-        "Remote"
       ]
     },
     {
@@ -904,27 +857,6 @@
       ]
     },
     {
-      "title": "DevOps Automation Specialist",
-      "company": "Partner One Software Inc",
-      "url": "https://jobs.workable.com/view/rWxUe3gdZ21NMx4wxM3DFv/remote-devops-automation-specialist-in-india-at-partner-one-software-inc",
-      "source": "Workable",
-      "date": "2026-11-11T17:58:58.398Z",
-      "tags": [
-        "Temporary",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Application Support Engineer",
-      "company": "Man Group",
-      "url": "https://jobs.workable.com/view/9q8gLLGUP5ETgUTxJhcVCm/hybrid-application-support-engineer-in-sofia-at-man-group",
-      "source": "Workable",
-      "date": "2026-12-15T09:28:13.428Z",
-      "tags": [
-        "Sofia, Sofia City Province, Bulgaria"
-      ]
-    },
-    {
       "title": "GTM Engineer",
       "company": "Treewalk Consulting Inc.",
       "url": "https://jobs.workable.com/view/ntfwoVJQ9e7RymrsQChy8B/hybrid-gtm-engineer-in-vancouver-at-treewalk-consulting-inc.",
@@ -932,27 +864,6 @@
       "date": "2026-12-12T01:41:45.324Z",
       "tags": [
         "Vancouver, British Columbia, Canada"
-      ]
-    },
-    {
-      "title": "AI Prompt Engineer",
-      "company": "Ignite IT",
-      "url": "https://jobs.workable.com/view/g929hiqtB51YbHSoiYWE5Q/hybrid-ai-prompt-engineer-in-ashburn-at-ignite-it",
-      "source": "Workable",
-      "date": "2026-12-11T04:04:59.664Z",
-      "tags": [
-        "Ashburn, Virginia, United States"
-      ]
-    },
-    {
-      "title": "Integration and Automation Engineer",
-      "company": "EUROPEAN DYNAMICS",
-      "url": "https://jobs.workable.com/view/tF1uy1zqF8N7GyYW31SqYJ/remote-integration-and-automation-engineer-in-brussels-at-european-dynamics",
-      "source": "Workable",
-      "date": "2026-12-10T16:08:05.857Z",
-      "tags": [
-        "Full-time",
-        "Remote"
       ]
     }
   ]
