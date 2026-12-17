@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T04:56:34.571Z",
-  "count": 85,
+  "generatedAt": "2026-12-17T12:32:16.277Z",
+  "count": 90,
   "jobs": [
     {
       "title": "Product Owner, Integrations",
@@ -30,6 +30,26 @@
       "date": "2026-12-13T00:40:09+00:00",
       "tags": [
         "programming"
+      ]
+    },
+    {
+      "title": "Automation Engineer",
+      "company": "RFA",
+      "url": "https://jobicy.com/jobs/169517-automation-engineer",
+      "source": "Jobicy",
+      "date": "2026-12-17T04:12:19+00:00",
+      "tags": [
+        "DevOps & Infrastructure"
+      ]
+    },
+    {
+      "title": "Sales Solutions Manager (f/m/d)",
+      "company": "Apaleo",
+      "url": "https://jobicy.com/jobs/155445-sales-solutions-manager-f-m-d",
+      "source": "Jobicy",
+      "date": "2026-12-17T02:42:07+00:00",
+      "tags": [
+        "Sales"
       ]
     },
     {
@@ -475,17 +495,6 @@
     {
       "title": "Property Management Coordinator (Real Estate)",
       "company": "Propertyse",
-      "url": "https://jobs.workable.com/view/i3xLCtvUkzBehDFTFA8Nv7/remote-property-management-coordinator-(real-estate)-in-mexico-city-at-propertyse",
-      "source": "Workable",
-      "date": "2026-12-10T00:29:25.553Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Property Management Coordinator (Real Estate)",
-      "company": "Propertyse",
       "url": "https://jobs.workable.com/view/ovtRYNY47d2BLFcHCvYAZM/remote-property-management-coordinator-(real-estate)-in-uruguay-at-propertyse",
       "source": "Workable",
       "date": "2026-12-10T00:29:26.167Z",
@@ -511,6 +520,17 @@
       "url": "https://jobs.workable.com/view/ho85iy8pJoHe8h9NUdsvhD/remote-property-management-coordinator-(real-estate)-in-peru-at-propertyse",
       "source": "Workable",
       "date": "2026-12-10T00:29:25.998Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Property Management Coordinator (Real Estate)",
+      "company": "Propertyse",
+      "url": "https://jobs.workable.com/view/i3xLCtvUkzBehDFTFA8Nv7/remote-property-management-coordinator-(real-estate)-in-mexico-city-at-propertyse",
+      "source": "Workable",
+      "date": "2026-12-10T00:29:25.553Z",
       "tags": [
         "Contract",
         "Remote"
@@ -563,9 +583,9 @@
     {
       "title": "Property Management Maintenance Coordinator (Remote - Real Estate)",
       "company": "Propertyse",
-      "url": "https://jobs.workable.com/view/dHmFjcxrzBggZUbZUG1hyi/property-management-maintenance-coordinator-(remote---real-estate)-in-mexico-at-propertyse",
+      "url": "https://jobs.workable.com/view/fJyxVF9Q32EpYfDErHYQCj/property-management-maintenance-coordinator-(remote---real-estate)-in-colombia-at-propertyse",
       "source": "Workable",
-      "date": "2026-11-30T19:43:41.316Z",
+      "date": "2026-11-30T19:43:40.928Z",
       "tags": [
         "Contract",
         "Remote"
@@ -574,9 +594,9 @@
     {
       "title": "Property Management Maintenance Coordinator (Remote - Real Estate)",
       "company": "Propertyse",
-      "url": "https://jobs.workable.com/view/fJyxVF9Q32EpYfDErHYQCj/property-management-maintenance-coordinator-(remote---real-estate)-in-colombia-at-propertyse",
+      "url": "https://jobs.workable.com/view/dHmFjcxrzBggZUbZUG1hyi/property-management-maintenance-coordinator-(remote---real-estate)-in-mexico-at-propertyse",
       "source": "Workable",
-      "date": "2026-11-30T19:43:40.928Z",
+      "date": "2026-11-30T19:43:41.316Z",
       "tags": [
         "Contract",
         "Remote"
@@ -594,53 +614,65 @@
     },
     {
       "title": "Property Manager",
-      "company": "APG",
-      "url": "https://jobs.workable.com/view/afed9Bh2kuFhVtpACh4n4Q/property-manager-in-atlanta-at-apg",
+      "company": "Lynco Properties",
+      "url": "https://jobs.workable.com/view/oparBYgdpSm4PC3rb5o2oV/property-manager-in-tulsa-at-lynco-properties",
       "source": "Workable",
-      "date": "2026-12-16T17:39:53.301Z",
+      "date": "2026-06-19T14:05:28.643Z",
       "tags": [
         "Full-time",
-        "Atlanta, Georgia, United States"
+        "Tulsa, Oklahoma, United States"
       ]
     },
     {
-      "title": "Software Specialist (Yardi Voyager)",
-      "company": "Collective Residential",
-      "url": "https://jobs.workable.com/view/dHEeweDcpZX9FSDG5c9oww/remote-software-specialist-(yardi-voyager)-in-colombia-at-collective-residential",
+      "title": "Senior Customer Care Officer",
+      "company": "Driven Properties",
+      "url": "https://jobs.workable.com/view/bguEp8EYmTyVvWhNMGVQVv/senior-customer-care-officer-in-dubai-at-driven-properties",
       "source": "Workable",
-      "date": "2026-12-17T02:38:45.168Z",
+      "date": "2026-12-17T10:01:39.247Z",
       "tags": [
-        "Remote"
+        "Dubai, Dubai, United Arab Emirates"
       ]
     },
     {
-      "title": "Software Specialist (Yardi Voyager)",
-      "company": "Collective Residential",
-      "url": "https://jobs.workable.com/view/3yL2wtaK5tNQxWCdWMRoso/remote-software-specialist-(yardi-voyager)-in-brazil-at-collective-residential",
+      "title": "Senior Project Accountant",
+      "company": "Driven Properties",
+      "url": "https://jobs.workable.com/view/867ZfoxZmujWSdu6iEdg63/senior-project-accountant-in-dubai-at-driven-properties",
       "source": "Workable",
-      "date": "2026-12-17T02:38:46.524Z",
+      "date": "2026-12-17T10:09:09.559Z",
       "tags": [
-        "Remote"
+        "Dubai, Dubai, United Arab Emirates"
       ]
     },
     {
-      "title": "Software Specialist (Yardi Voyager)",
-      "company": "Collective Residential",
-      "url": "https://jobs.workable.com/view/oU338LnAxdZyiR9evKtAcu/remote-software-specialist-(yardi-voyager)-in-mexico-at-collective-residential",
+      "title": "Head of Asset Management",
+      "company": "Driven Properties",
+      "url": "https://jobs.workable.com/view/kRE2tbhtrpU7qCVJttgJ5k/head-of-asset-management-in-dubai-at-driven-properties",
       "source": "Workable",
-      "date": "2026-12-17T02:38:44.888Z",
+      "date": "2026-12-17T07:10:28.910Z",
       "tags": [
-        "Remote"
+        "Dubai, Dubai, United Arab Emirates"
       ]
     },
     {
-      "title": "Software Specialist (Yardi Voyager)",
-      "company": "Collective Residential",
-      "url": "https://jobs.workable.com/view/8LQT8BSr9wid6HZimy2N8R/remote-software-specialist-(yardi-voyager)-in-argentina-at-collective-residential",
+      "title": "Data Engineer",
+      "company": "WeconnectU",
+      "url": "https://jobs.workable.com/view/6p3Vywv1Uj3QtKF9K9EyKP/data-engineer-in-somerset-west-at-weconnectu",
       "source": "Workable",
-      "date": "2026-12-17T02:38:45.432Z",
+      "date": "2026-09-17T10:53:03.111Z",
       "tags": [
-        "Remote"
+        "Full-time",
+        "Somerset West, Western Cape, South Africa"
+      ]
+    },
+    {
+      "title": "Insurance Operations Manager (m/w/d)",
+      "company": "Degura GmbH",
+      "url": "https://jobs.workable.com/view/gh3itnAH1ZaC1VWz3r7s4i/hybrid-insurance-operations-manager-(m%2Fw%2Fd)-in-berlin-at-degura-gmbh",
+      "source": "Workable",
+      "date": "2026-12-17T10:45:27.322Z",
+      "tags": [
+        "Full-time",
+        "Berlin, Berlin, Germany"
       ]
     },
     {
@@ -662,6 +694,17 @@
       "tags": [
         "Full-time",
         "Toronto, Ontario, Canada"
+      ]
+    },
+    {
+      "title": "Client Tech VA",
+      "company": "AI Acquisition",
+      "url": "https://jobs.workable.com/view/pUYrwox9PCrNGhTCuZUVtv/remote-client-tech-va-in-philippines-at-ai-acquisition",
+      "source": "Workable",
+      "date": "2026-05-28T09:58:41.283Z",
+      "tags": [
+        "Other",
+        "Remote"
       ]
     },
     {
@@ -859,6 +902,16 @@
       "tags": [
         "Full-time",
         "Prudhoe, England, United Kingdom"
+      ]
+    },
+    {
+      "title": "Application Support Engineer",
+      "company": "Man Group",
+      "url": "https://jobs.workable.com/view/9q8gLLGUP5ETgUTxJhcVCm/hybrid-application-support-engineer-in-sofia-at-man-group",
+      "source": "Workable",
+      "date": "2026-12-17T09:33:30.181Z",
+      "tags": [
+        "Sofia, Sofia City Province, Bulgaria"
       ]
     }
   ]
