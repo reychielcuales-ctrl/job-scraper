@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T21:51:46.932Z",
-  "count": 90,
+  "generatedAt": "2026-12-18T04:18:59.228Z",
+  "count": 93,
   "jobs": [
     {
       "title": "Product Owner, Integrations",
@@ -506,9 +506,9 @@
     {
       "title": "Property Management Coordinator (Real Estate)",
       "company": "Propertyse",
-      "url": "https://jobs.workable.com/view/ho85iy8pJoHe8h9NUdsvhD/remote-property-management-coordinator-(real-estate)-in-peru-at-propertyse",
+      "url": "https://jobs.workable.com/view/qj1bzZzo1Y4iyvvxJnrwEa/remote-property-management-coordinator-(real-estate)-in-bogota-at-propertyse",
       "source": "Workable",
-      "date": "2026-12-10T00:29:25.998Z",
+      "date": "2026-12-10T00:29:25.253Z",
       "tags": [
         "Contract",
         "Remote"
@@ -517,9 +517,9 @@
     {
       "title": "Property Management Coordinator (Real Estate)",
       "company": "Propertyse",
-      "url": "https://jobs.workable.com/view/qj1bzZzo1Y4iyvvxJnrwEa/remote-property-management-coordinator-(real-estate)-in-bogota-at-propertyse",
+      "url": "https://jobs.workable.com/view/ho85iy8pJoHe8h9NUdsvhD/remote-property-management-coordinator-(real-estate)-in-peru-at-propertyse",
       "source": "Workable",
-      "date": "2026-12-10T00:29:25.253Z",
+      "date": "2026-12-10T00:29:25.998Z",
       "tags": [
         "Contract",
         "Remote"
@@ -613,17 +613,6 @@
       ]
     },
     {
-      "title": "Property Manager",
-      "company": "Lynco Properties",
-      "url": "https://jobs.workable.com/view/oparBYgdpSm4PC3rb5o2oV/property-manager-in-tulsa-at-lynco-properties",
-      "source": "Workable",
-      "date": "2026-06-19T14:05:28.643Z",
-      "tags": [
-        "Full-time",
-        "Tulsa, Oklahoma, United States"
-      ]
-    },
-    {
       "title": "Bilingual Business Development Specialist (English/Spanish)",
       "company": "TITAN Environmental Solutions, Inc.",
       "url": "https://jobs.workable.com/view/iUdUJfhfoZtgoiPhQxw9PA/bilingual-business-development-specialist-(english%2Fspanish)-in-fullerton-at-titan-environmental-solutions%2C-inc.",
@@ -632,6 +621,17 @@
       "tags": [
         "Full-time",
         "Fullerton, California, United States"
+      ]
+    },
+    {
+      "title": "Property Manager",
+      "company": "Lynco Properties",
+      "url": "https://jobs.workable.com/view/oparBYgdpSm4PC3rb5o2oV/property-manager-in-tulsa-at-lynco-properties",
+      "source": "Workable",
+      "date": "2026-06-19T14:05:28.643Z",
+      "tags": [
+        "Full-time",
+        "Tulsa, Oklahoma, United States"
       ]
     },
     {
@@ -650,16 +650,6 @@
       "url": "https://jobs.workable.com/view/867ZfoxZmujWSdu6iEdg63/senior-project-accountant-in-dubai-at-driven-properties",
       "source": "Workable",
       "date": "2026-12-17T10:09:09.559Z",
-      "tags": [
-        "Dubai, Dubai, United Arab Emirates"
-      ]
-    },
-    {
-      "title": "Head of Asset Management",
-      "company": "Driven Properties",
-      "url": "https://jobs.workable.com/view/kRE2tbhtrpU7qCVJttgJ5k/head-of-asset-management-in-dubai-at-driven-properties",
-      "source": "Workable",
-      "date": "2026-12-17T07:10:28.910Z",
       "tags": [
         "Dubai, Dubai, United Arab Emirates"
       ]
@@ -851,6 +841,72 @@
       ]
     },
     {
+      "title": "Marketing AI Technologist",
+      "company": "MASH",
+      "url": "https://jobs.workable.com/view/oVc2bPuDCey3EiPMAfkhte/remote-marketing-ai-technologist-in-malaysia-at-mash",
+      "source": "Workable",
+      "date": "2026-12-18T01:59:08.838Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Marketing AI Technologist",
+      "company": "MASH",
+      "url": "https://jobs.workable.com/view/m4KmhMsfzVcFiN4h4NCPHP/remote-marketing-ai-technologist-in-vietnam-at-mash",
+      "source": "Workable",
+      "date": "2026-12-18T01:59:08.606Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Marketing AI Technologist",
+      "company": "MASH",
+      "url": "https://jobs.workable.com/view/34ZUthJ6hz1DCRFtPNoEZi/remote-marketing-ai-technologist-in-australia-at-mash",
+      "source": "Workable",
+      "date": "2026-12-18T01:59:09.444Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Marketing AI Technologist",
+      "company": "MASH",
+      "url": "https://jobs.workable.com/view/gR5zNUW6R84F1zNwmjkSm9/remote-marketing-ai-technologist-in-thailand-at-mash",
+      "source": "Workable",
+      "date": "2026-12-18T01:59:08.253Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Marketing AI Technologist",
+      "company": "MASH",
+      "url": "https://jobs.workable.com/view/wL9tzocRJp38kDcTYu2qvE/remote-marketing-ai-technologist-in-philippines-at-mash",
+      "source": "Workable",
+      "date": "2026-12-18T01:59:09.228Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Marketing AI Technologist",
+      "company": "MASH",
+      "url": "https://jobs.workable.com/view/pgxFZxu4JNF8jHLWi8keb4/remote-marketing-ai-technologist-in-indonesia-at-mash",
+      "source": "Workable",
+      "date": "2026-12-18T01:59:09.088Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
       "title": "General Manager (North America)",
       "company": "Valsoft Corporation",
       "url": "https://jobs.workable.com/view/hYMw5y5MnGtXqKUCtNzfPU/remote-general-manager-(north-america)-in-canada-at-valsoft-corporation",
@@ -891,28 +947,6 @@
       "tags": [
         "Full-time",
         "New York, United States"
-      ]
-    },
-    {
-      "title": "Specialty Finance Senior Engineer",
-      "company": "Neuberger Berman",
-      "url": "https://jobs.workable.com/view/1r1pd6r3EaLdWSWQU7sJvT/specialty-finance-senior-engineer-in-minnesota-at-neuberger-berman",
-      "source": "Workable",
-      "date": "2026-12-16T11:40:37.643Z",
-      "tags": [
-        "Full-time",
-        "Minnesota, United States"
-      ]
-    },
-    {
-      "title": "Business Systems Manager",
-      "company": "OpenWorks Engineering",
-      "url": "https://jobs.workable.com/view/aNkrbTLdt1F3fophKPxYSG/business-systems-manager-in-prudhoe-at-openworks-engineering",
-      "source": "Workable",
-      "date": "2026-09-16T21:07:40.341Z",
-      "tags": [
-        "Full-time",
-        "Prudhoe, England, United Kingdom"
       ]
     }
   ]
