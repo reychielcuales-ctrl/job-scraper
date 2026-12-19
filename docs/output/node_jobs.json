@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-19T04:13:56.621Z",
-  "count": 89,
+  "generatedAt": "2026-12-19T11:36:47.237Z",
+  "count": 88,
   "jobs": [
+    {
+      "title": "Senior Manager, AI-Enabled Operations",
+      "company": "Tilt",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
+      "source": "RemoteOK",
+      "date": "2026-12-18T05:00:07+00:00",
+      "tags": [
+        "programming"
+      ]
+    },
     {
       "title": "Service Operations Lead",
       "company": "Valsoft Corporation",
@@ -119,14 +129,6 @@
       "tags": []
     },
     {
-      "title": "Customer Success Manager II - EMEA",
-      "company": "Tines",
-      "url": "https://weworkremotely.com/remote-jobs/tines-customer-success-manager-ii-emea?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "date": "Fri, 20 Nov 2026 06:01:44 +0000",
-      "tags": []
-    },
-    {
       "title": "Customer Success Manager",
       "company": "Airtable",
       "url": "https://weworkremotely.com/remote-jobs/airtable-customer-success-manager?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
@@ -218,17 +220,6 @@
       ]
     },
     {
-      "title": "Virtual Assistant - Indianapolis",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/dmYXVZyHhPd3rR61mfrRbW/remote-virtual-assistant---indianapolis-in-indianapolis-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-08-29T17:40:47.149Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
       "title": "Virtual Assistant - Tampa",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/9bdcs6ZPvCGop3uLFzQejY/remote-virtual-assistant---tampa-in-tampa-at-the-boutique-coo",
@@ -245,6 +236,17 @@
       "url": "https://jobs.workable.com/view/ft1jqh2TgBmovwKqAVMo27/remote-virtual-assistant---jacksonville-in-jacksonville-at-the-boutique-coo",
       "source": "Workable",
       "date": "2026-08-30T02:32:01.600Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Indianapolis",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/dmYXVZyHhPd3rR61mfrRbW/remote-virtual-assistant---indianapolis-in-indianapolis-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:40:47.149Z",
       "tags": [
         "Contract",
         "Remote"
@@ -653,17 +655,6 @@
       "tags": [
         "Full-time",
         "Toronto, Ontario, Canada"
-      ]
-    },
-    {
-      "title": "Client Tech VA",
-      "company": "AI Acquisition",
-      "url": "https://jobs.workable.com/view/sor2grntdSpapD7yceLzz7/remote-client-tech-va-in-poland-at-ai-acquisition",
-      "source": "Workable",
-      "date": "2026-05-28T09:58:42.143Z",
-      "tags": [
-        "Other",
-        "Remote"
       ]
     },
     {
