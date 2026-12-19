@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T21:40:10.387Z",
-  "count": 92,
+  "generatedAt": "2026-12-19T04:13:56.621Z",
+  "count": 89,
   "jobs": [
     {
       "title": "Service Operations Lead",
@@ -20,26 +20,6 @@
       "date": "2026-12-15T00:00:21+00:00",
       "tags": [
         "product"
-      ]
-    },
-    {
-      "title": "AI Software Engineer",
-      "company": "Ensono",
-      "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
-      "source": "RemoteOK",
-      "date": "2026-12-14T00:20:08+00:00",
-      "tags": [
-        "programming"
-      ]
-    },
-    {
-      "title": "Senior IT Systems Engineer",
-      "company": "Pantheon Systems, Inc",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904",
-      "source": "RemoteOK",
-      "date": "2026-12-13T00:40:09+00:00",
-      "tags": [
-        "programming"
       ]
     },
     {
@@ -924,17 +904,6 @@
       "date": "2026-12-18T01:59:08.253Z",
       "tags": [
         "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "General Manager (North America)",
-      "company": "Valsoft Corporation",
-      "url": "https://jobs.workable.com/view/hYMw5y5MnGtXqKUCtNzfPU/remote-general-manager-(north-america)-in-canada-at-valsoft-corporation",
-      "source": "Workable",
-      "date": "2026-12-17T19:59:20.468Z",
-      "tags": [
-        "Full-time",
         "Remote"
       ]
     }
