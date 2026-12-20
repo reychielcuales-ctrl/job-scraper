@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-20T03:57:27.825Z",
-  "count": 86,
+  "generatedAt": "2026-12-20T11:45:07.550Z",
+  "count": 87,
   "jobs": [
+    {
+      "title": "Onboarding Engineer - MEXICO",
+      "company": "CDW",
+      "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
+      "source": "RemoteOK",
+      "date": "2026-12-19T10:20:08+00:00",
+      "tags": [
+        "devops"
+      ]
+    },
     {
       "title": "Senior Manager, AI-Enabled Operations",
       "company": "Tilt",
@@ -23,13 +33,13 @@
       ]
     },
     {
-      "title": "Customer Care Specialist",
-      "company": "MG Properties",
-      "url": "https://jobicy.com/jobs/170037-customer-care-specialist-3",
+      "title": "Founding Staff Software Engineer • Python/FastAPI",
+      "company": "Neuroscale AI",
+      "url": "https://jobicy.com/jobs/163249-founding-staff-software-engineer-python-fastapi",
       "source": "Jobicy",
-      "date": "2026-12-19T12:38:06+00:00",
+      "date": "2026-12-20T02:48:24+00:00",
       "tags": [
-        "Customer Support & Success"
+        "Software Engineering"
       ]
     },
     {
@@ -204,17 +214,6 @@
       ]
     },
     {
-      "title": "Virtual Assistant - Indianapolis",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/dmYXVZyHhPd3rR61mfrRbW/remote-virtual-assistant---indianapolis-in-indianapolis-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-08-29T17:40:47.149Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
       "title": "Virtual Assistant - Tampa",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/9bdcs6ZPvCGop3uLFzQejY/remote-virtual-assistant---tampa-in-tampa-at-the-boutique-coo",
@@ -242,6 +241,17 @@
       "url": "https://jobs.workable.com/view/b54uKYku7f3VrCgQsrYvvL/remote-virtual-assistant---cincinnati-in-cincinnati-at-the-boutique-coo",
       "source": "Workable",
       "date": "2026-08-29T17:33:34.718Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Indianapolis",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/dmYXVZyHhPd3rR61mfrRbW/remote-virtual-assistant---indianapolis-in-indianapolis-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:40:47.149Z",
       "tags": [
         "Contract",
         "Remote"
@@ -292,22 +302,22 @@
       ]
     },
     {
-      "title": "Virtual Assistant - Oklahoma City",
+      "title": "Virtual Assistant - St. Louis",
       "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/42N8BTETAhuHRhXrZjtvjr/remote-virtual-assistant---oklahoma-city-in-oklahoma-city-at-the-boutique-coo",
+      "url": "https://jobs.workable.com/view/9EJrEazp7TAr8Baat81e2d/remote-virtual-assistant---st.-louis-in-st.-louis-at-the-boutique-coo",
       "source": "Workable",
-      "date": "2026-08-30T02:33:05.297Z",
+      "date": "2026-08-29T17:36:43.081Z",
       "tags": [
         "Contract",
         "Remote"
       ]
     },
     {
-      "title": "Virtual Assistant - St. Louis",
+      "title": "Virtual Assistant - Oklahoma City",
       "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/9EJrEazp7TAr8Baat81e2d/remote-virtual-assistant---st.-louis-in-st.-louis-at-the-boutique-coo",
+      "url": "https://jobs.workable.com/view/42N8BTETAhuHRhXrZjtvjr/remote-virtual-assistant---oklahoma-city-in-oklahoma-city-at-the-boutique-coo",
       "source": "Workable",
-      "date": "2026-08-29T17:36:43.081Z",
+      "date": "2026-08-30T02:33:05.297Z",
       "tags": [
         "Contract",
         "Remote"

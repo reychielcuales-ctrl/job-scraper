@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-20T03:57:56.824Z",
-  "count": 140,
+  "generatedAt": "2026-12-20T11:45:33.291Z",
+  "count": 138,
   "sources": {
-    "node": 86,
-    "jobspy": 54
+    "node": 87,
+    "jobspy": 51
   },
   "jobs": [
+    {
+      "title": "Onboarding Engineer - MEXICO",
+      "company": "CDW",
+      "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
+      "source": "RemoteOK",
+      "date": "2026-12-19T10:20:08+00:00",
+      "tags": [
+        "devops"
+      ]
+    },
     {
       "title": "Senior Manager, AI-Enabled Operations",
       "company": "Tilt",
@@ -27,13 +37,13 @@
       ]
     },
     {
-      "title": "Customer Care Specialist",
-      "company": "MG Properties",
-      "url": "https://jobicy.com/jobs/170037-customer-care-specialist-3",
+      "title": "Founding Staff Software Engineer • Python/FastAPI",
+      "company": "Neuroscale AI",
+      "url": "https://jobicy.com/jobs/163249-founding-staff-software-engineer-python-fastapi",
       "source": "Jobicy",
-      "date": "2026-12-19T12:38:06+00:00",
+      "date": "2026-12-20T02:48:24+00:00",
       "tags": [
-        "Customer Support & Success"
+        "Software Engineering"
       ]
     },
     {
@@ -208,17 +218,6 @@
       ]
     },
     {
-      "title": "Virtual Assistant - Indianapolis",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/dmYXVZyHhPd3rR61mfrRbW/remote-virtual-assistant---indianapolis-in-indianapolis-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-08-29T17:40:47.149Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
       "title": "Virtual Assistant - Tampa",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/9bdcs6ZPvCGop3uLFzQejY/remote-virtual-assistant---tampa-in-tampa-at-the-boutique-coo",
@@ -246,6 +245,17 @@
       "url": "https://jobs.workable.com/view/b54uKYku7f3VrCgQsrYvvL/remote-virtual-assistant---cincinnati-in-cincinnati-at-the-boutique-coo",
       "source": "Workable",
       "date": "2026-08-29T17:33:34.718Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Indianapolis",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/dmYXVZyHhPd3rR61mfrRbW/remote-virtual-assistant---indianapolis-in-indianapolis-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:40:47.149Z",
       "tags": [
         "Contract",
         "Remote"
@@ -296,22 +306,22 @@
       ]
     },
     {
-      "title": "Virtual Assistant - Oklahoma City",
+      "title": "Virtual Assistant - St. Louis",
       "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/42N8BTETAhuHRhXrZjtvjr/remote-virtual-assistant---oklahoma-city-in-oklahoma-city-at-the-boutique-coo",
+      "url": "https://jobs.workable.com/view/9EJrEazp7TAr8Baat81e2d/remote-virtual-assistant---st.-louis-in-st.-louis-at-the-boutique-coo",
       "source": "Workable",
-      "date": "2026-08-30T02:33:05.297Z",
+      "date": "2026-08-29T17:36:43.081Z",
       "tags": [
         "Contract",
         "Remote"
       ]
     },
     {
-      "title": "Virtual Assistant - St. Louis",
+      "title": "Virtual Assistant - Oklahoma City",
       "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/9EJrEazp7TAr8Baat81e2d/remote-virtual-assistant---st.-louis-in-st.-louis-at-the-boutique-coo",
+      "url": "https://jobs.workable.com/view/42N8BTETAhuHRhXrZjtvjr/remote-virtual-assistant---oklahoma-city-in-oklahoma-city-at-the-boutique-coo",
       "source": "Workable",
-      "date": "2026-08-29T17:36:43.081Z",
+      "date": "2026-08-30T02:33:05.297Z",
       "tags": [
         "Contract",
         "Remote"
@@ -895,6 +905,14 @@
       "tags": []
     },
     {
+      "title": "Operations & Client Support Virtual Assistant - Remote",
+      "company": "Nanny and me",
+      "url": "https://www.indeed.com/viewjob?jk=ef36e26e42f64912",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-16",
+      "tags": []
+    },
+    {
       "title": "Temporary Virtual Administrative Assistant (Remote- Tennessee, Texas, Kentucky-Based)",
       "company": "Wellness Together",
       "url": "https://www.indeed.com/viewjob?jk=f4a10c82c66df656",
@@ -927,25 +945,9 @@
       "tags": []
     },
     {
-      "title": "Virtual Assistant – Remote Staffing",
-      "company": "Virtustant",
-      "url": "https://www.linkedin.com/jobs/view/4502598266",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-19",
-      "tags": []
-    },
-    {
       "title": "Virtual Assistant",
       "company": "Remote Hunter",
       "url": "https://www.linkedin.com/jobs/view/4503381279",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-19",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant (Remote)",
-      "company": "Remote Hunter",
-      "url": "https://www.linkedin.com/jobs/view/4503387157",
       "source": "JobSpy/linkedin",
       "date": "2026-12-19",
       "tags": []
@@ -975,25 +977,9 @@
       "tags": []
     },
     {
-      "title": "Virtual Assistant | Full-Time",
-      "company": "Wintara Solutions",
-      "url": "https://www.linkedin.com/jobs/view/4502074335",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-18",
-      "tags": []
-    },
-    {
       "title": "Virtual Assistant",
       "company": "TALENTMATE",
       "url": "https://www.linkedin.com/jobs/view/4503498516",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "title": "Virtual Executive Assistant (Teammate) | Advanced English (B2+) | Long-Term Role | 100% Remote | USD Pay | ZR825",
-      "company": "Elevate Teams",
-      "url": "https://www.linkedin.com/jobs/view/4503730444",
       "source": "JobSpy/linkedin",
       "date": "2026-12-17",
       "tags": []
@@ -1007,33 +993,9 @@
       "tags": []
     },
     {
-      "title": "Senior Administrative Assistant",
-      "company": "Berkadia",
-      "url": "https://www.indeed.com/viewjob?jk=25f74517cc2da199",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-19",
-      "tags": []
-    },
-    {
       "title": "Executive Assistant",
       "company": "Smart Tech Contracting, LLC",
       "url": "https://www.indeed.com/viewjob?jk=f7b9a6e6887fc136",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-18",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant & EOS Integrator",
-      "company": "Stansfeld LLC",
-      "url": "https://www.indeed.com/viewjob?jk=02a6fa8f3f3131f0",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-18",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant",
-      "company": "Mayer",
-      "url": "https://www.indeed.com/viewjob?jk=4bae89e2bbb8c066",
       "source": "JobSpy/indeed",
       "date": "2026-12-18",
       "tags": []
@@ -1048,8 +1010,32 @@
     },
     {
       "title": "Executive Assistant",
+      "company": "Mayer",
+      "url": "https://www.indeed.com/viewjob?jk=4bae89e2bbb8c066",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-18",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant & EOS Integrator",
+      "company": "Stansfeld LLC",
+      "url": "https://www.indeed.com/viewjob?jk=02a6fa8f3f3131f0",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-18",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
       "company": "Lees Guiding Light",
       "url": "https://www.indeed.com/viewjob?jk=85844c90d11543a8",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-17",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant & Business Operations Coordinator",
+      "company": "Mile High Cure manufacturing",
+      "url": "https://www.indeed.com/viewjob?jk=7039442f397f2db9",
       "source": "JobSpy/indeed",
       "date": "2026-12-17",
       "tags": []
@@ -1063,25 +1049,9 @@
       "tags": []
     },
     {
-      "title": "Contract Executive Administrative Assistant",
-      "company": "RxBenefits, Inc.",
-      "url": "https://www.indeed.com/viewjob?jk=65b9a1fe91ae0a87",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant, Engineering",
-      "company": "Temporal Technologies",
-      "url": "https://www.indeed.com/viewjob?jk=8c3c3489758f56b2",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant - Business Development & Operations",
-      "company": "Emerging Tech, LLC",
-      "url": "https://www.indeed.com/viewjob?jk=ca149feb5735b6f2",
+      "title": "Executive Assistant",
+      "company": "EVOLVE Integrative Psychotherapy",
+      "url": "https://www.indeed.com/viewjob?jk=9eeeea5f2bd4a79b",
       "source": "JobSpy/indeed",
       "date": "2026-12-16",
       "tags": []
@@ -1091,6 +1061,134 @@
       "company": "DoorDash",
       "url": "https://www.indeed.com/viewjob?jk=247106e63ad2d3ea",
       "source": "JobSpy/indeed",
+      "date": "2026-12-14",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to the President",
+      "company": "NOVIUS HOLDINGS INC",
+      "url": "https://www.indeed.com/viewjob?jk=61d1e0449935d2f9",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-13",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "Link x Talent",
+      "url": "https://www.linkedin.com/jobs/view/4502820391",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-20",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to Chief Product Officer",
+      "company": "The Washington Post",
+      "url": "https://www.linkedin.com/jobs/view/4488079571",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-19",
+      "tags": []
+    },
+    {
+      "title": "Executive assistant to director",
+      "company": "Neuraleap Group",
+      "url": "https://www.linkedin.com/jobs/view/4502911721",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-18",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant To CEO in Kolkata",
+      "company": "Codezin Technology Solutions Private Limited",
+      "url": "https://www.linkedin.com/jobs/view/4503794954",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-18",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to the CEO",
+      "company": "carsales",
+      "url": "https://www.linkedin.com/jobs/view/4503438336",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-17",
+      "tags": []
+    },
+    {
+      "title": "Japanese Bilingual Executive Assistant",
+      "company": "JAC Recruitment",
+      "url": "https://www.linkedin.com/jobs/view/4493069170",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-17",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to the Chief Executive Officer",
+      "company": "Syarah",
+      "url": "https://www.linkedin.com/jobs/view/4503486345",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-17",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant in Jaipur",
+      "company": "Aselea Network",
+      "url": "https://www.linkedin.com/jobs/view/4503407030",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-17",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "BSP Financial Group Limited",
+      "url": "https://www.linkedin.com/jobs/view/4501883494",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-16",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to the CEO (m/f/x)",
+      "company": "Skeleton Technologies",
+      "url": "https://www.linkedin.com/jobs/view/4503012621",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-16",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "Launch Group",
+      "url": "https://www.linkedin.com/jobs/view/4500712469",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-15",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to the Chairman",
+      "company": "hSenid Mobile Solutions (Pvt) Ltd",
+      "url": "https://www.linkedin.com/jobs/view/4501435512",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-15",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "RSGx",
+      "url": "https://www.linkedin.com/jobs/view/4500360674",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-15",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant, Full-Time, Calgary, Alberta",
+      "company": "Baytex Energy Corp.",
+      "url": "https://www.linkedin.com/jobs/view/4500923964",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-14",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to Chief Executive Officer",
+      "company": "3A Logistics",
+      "url": "https://www.linkedin.com/jobs/view/4500955272",
+      "source": "JobSpy/linkedin",
       "date": "2026-12-14",
       "tags": []
     },
@@ -1111,6 +1209,14 @@
       "tags": []
     },
     {
+      "title": "Short-Term Rental Property Manager",
+      "company": "Mira hospitality",
+      "url": "https://www.indeed.com/viewjob?jk=90441ee13f6970cd",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-17",
+      "tags": []
+    },
+    {
       "title": "Property Manager (HOA Portfolio)",
       "company": "The Nabo Group",
       "url": "https://www.indeed.com/viewjob?jk=f276744e20bc7570",
@@ -1127,123 +1233,11 @@
       "tags": []
     },
     {
-      "title": "Property Manager",
-      "company": "LyvWell Apartments",
-      "url": "https://www.linkedin.com/jobs/view/4503346094",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-19",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Point Real Estate Management LLC | PRM",
-      "url": "https://www.linkedin.com/jobs/view/4503903955",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-18",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "ZRS Management",
-      "url": "https://www.linkedin.com/jobs/view/4504181442",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-18",
-      "tags": []
-    },
-    {
-      "title": "Property Manager - Chembur",
-      "company": "Salexi HR Advisory Pvt. Ltd",
-      "url": "https://www.linkedin.com/jobs/view/4502341875",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Opus Communities LLC",
-      "url": "https://www.linkedin.com/jobs/view/4503769199",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "title": "Property Manager - Full Time",
-      "company": "Moline Investment Management [MIM] | Moline Management, LLC",
-      "url": "https://www.linkedin.com/jobs/view/4503464589",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Housing Trust Group, LLC",
-      "url": "https://www.linkedin.com/jobs/view/4502477200",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "HomeServices of America",
-      "url": "https://www.linkedin.com/jobs/view/4494929561",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Mission Rock Residential, LLC",
-      "url": "https://www.linkedin.com/jobs/view/4503041115",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-16",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Harbor Group Management Company",
-      "url": "https://www.linkedin.com/jobs/view/4494717474",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-16",
-      "tags": []
-    },
-    {
-      "title": "Property Manager | MAA Park",
-      "company": "MAA",
-      "url": "https://www.linkedin.com/jobs/view/4501864267",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-16",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Chamberlin + Associates | Real Estate Management",
-      "url": "https://www.linkedin.com/jobs/view/4504322334",
-      "source": "JobSpy/linkedin",
+      "title": "Long-Term Rental Property Manager (Remote)",
+      "company": "Teton Homestead",
+      "url": "https://www.indeed.com/viewjob?jk=f43e718ac104afd3",
+      "source": "JobSpy/indeed",
       "date": "2026-12-15",
-      "tags": []
-    },
-    {
-      "title": "Multifamily Property Manager - Lively Grande Dunes",
-      "company": "ResProp Management",
-      "url": "https://www.linkedin.com/jobs/view/4501241796",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-15",
-      "tags": []
-    },
-    {
-      "title": "Property Manager - Clute",
-      "company": "Mosaic Residential Inc",
-      "url": "https://www.linkedin.com/jobs/view/4501496563",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-15",
-      "tags": []
-    },
-    {
-      "title": "Multifamily Property Manager",
-      "company": "ResProp Management",
-      "url": "https://www.linkedin.com/jobs/view/4499703951",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-14",
       "tags": []
     },
     {
@@ -1260,6 +1254,14 @@
       "url": "https://www.indeed.com/viewjob?jk=af601693f165b485",
       "source": "JobSpy/indeed",
       "date": "2026-12-15",
+      "tags": []
+    },
+    {
+      "title": "Claims Processing Agent",
+      "company": "Nextcare",
+      "url": "https://www.linkedin.com/jobs/view/4501775375",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-13",
       "tags": []
     },
     {
@@ -1295,27 +1297,11 @@
       "tags": []
     },
     {
-      "title": "Test Automation Engineer - Mid",
-      "company": "General Dynamics Information Technology",
-      "url": "https://www.indeed.com/viewjob?jk=796202f5b30b644d",
+      "title": "Senior Finance Workflow Automation Engineer",
+      "company": "Regal Entertainment Group",
+      "url": "https://www.indeed.com/viewjob?jk=b8e23a966f9e4b5c",
       "source": "JobSpy/indeed",
-      "date": "2026-12-19",
-      "tags": []
-    },
-    {
-      "title": "AI Workflow Engineer",
-      "company": "St Trinity Property Group",
-      "url": "https://www.linkedin.com/jobs/view/4503393039",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-19",
-      "tags": []
-    },
-    {
-      "title": "Process Automation Engineer",
-      "company": "Fortress Information Security",
-      "url": "https://www.linkedin.com/jobs/view/4494749031",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "tags": []
     }
   ]
