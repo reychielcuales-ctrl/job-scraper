@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-20T21:12:16.456Z",
-  "count": 151,
+  "generatedAt": "2026-12-21T04:26:21.553Z",
+  "count": 158,
   "sources": {
-    "node": 87,
-    "jobspy": 64
+    "node": 91,
+    "jobspy": 67
   },
   "jobs": [
+    {
+      "title": "Deal Desk Senior Manager",
+      "company": "Airtable",
+      "url": "https://remoteOK.com/remote-jobs/remote-deal-desk-senior-manager-airtable-1139296",
+      "source": "RemoteOK",
+      "date": "2026-12-20T00:40:07+00:00",
+      "tags": [
+        "programming"
+      ]
+    },
     {
       "title": "Onboarding Engineer - MEXICO",
       "company": "CDW",
@@ -34,6 +44,36 @@
       "date": "2026-12-17T05:40:07+00:00",
       "tags": [
         "programming"
+      ]
+    },
+    {
+      "title": "Manager, Business Risk and AI Automation",
+      "company": "Reddit",
+      "url": "https://jobicy.com/jobs/163556-manager-business-risk-and-ai-automation",
+      "source": "Jobicy",
+      "date": "2026-12-21T01:11:30+00:00",
+      "tags": [
+        "Legal & Compliance"
+      ]
+    },
+    {
+      "title": "Principal Customer Success Manager",
+      "company": "Fin",
+      "url": "https://jobicy.com/jobs/163511-principal-customer-success-manager",
+      "source": "Jobicy",
+      "date": "2026-12-21T01:10:26+00:00",
+      "tags": [
+        "Customer Support & Success"
+      ]
+    },
+    {
+      "title": "Director, Solutions Engineering",
+      "company": "Fin",
+      "url": "https://jobicy.com/jobs/163492-director-solutions-engineering",
+      "source": "Jobicy",
+      "date": "2026-12-21T01:10:12+00:00",
+      "tags": [
+        "Sales"
       ]
     },
     {
@@ -830,6 +870,28 @@
     {
       "title": "Marketing AI Technologist",
       "company": "MASH",
+      "url": "https://jobs.workable.com/view/oVc2bPuDCey3EiPMAfkhte/remote-marketing-ai-technologist-in-malaysia-at-mash",
+      "source": "Workable",
+      "date": "2026-12-18T01:59:08.838Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Marketing AI Technologist",
+      "company": "MASH",
+      "url": "https://jobs.workable.com/view/m4KmhMsfzVcFiN4h4NCPHP/remote-marketing-ai-technologist-in-vietnam-at-mash",
+      "source": "Workable",
+      "date": "2026-12-18T01:59:08.606Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Marketing AI Technologist",
+      "company": "MASH",
       "url": "https://jobs.workable.com/view/34ZUthJ6hz1DCRFtPNoEZi/remote-marketing-ai-technologist-in-australia-at-mash",
       "source": "Workable",
       "date": "2026-12-18T01:59:09.444Z",
@@ -855,28 +917,6 @@
       "url": "https://jobs.workable.com/view/pgxFZxu4JNF8jHLWi8keb4/remote-marketing-ai-technologist-in-indonesia-at-mash",
       "source": "Workable",
       "date": "2026-12-18T01:59:09.088Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Marketing AI Technologist",
-      "company": "MASH",
-      "url": "https://jobs.workable.com/view/oVc2bPuDCey3EiPMAfkhte/remote-marketing-ai-technologist-in-malaysia-at-mash",
-      "source": "Workable",
-      "date": "2026-12-18T01:59:08.838Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Marketing AI Technologist",
-      "company": "MASH",
-      "url": "https://jobs.workable.com/view/m4KmhMsfzVcFiN4h4NCPHP/remote-marketing-ai-technologist-in-vietnam-at-mash",
-      "source": "Workable",
-      "date": "2026-12-18T01:59:08.606Z",
       "tags": [
         "Contract",
         "Remote"
@@ -950,6 +990,14 @@
       "tags": []
     },
     {
+      "title": "Executive Administrative Assistant",
+      "company": "Namaa Partners",
+      "url": "https://www.linkedin.com/jobs/view/4503629072",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-20",
+      "tags": []
+    },
+    {
       "title": "Virtual Assistant | Full-Time",
       "company": "Wintara Solutions",
       "url": "https://www.linkedin.com/jobs/view/4502065477",
@@ -1006,6 +1054,14 @@
       "tags": []
     },
     {
+      "title": "Senior Administrative Assistant",
+      "company": "Berkadia",
+      "url": "https://www.indeed.com/viewjob?jk=25f74517cc2da199",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-19",
+      "tags": []
+    },
+    {
       "title": "Executive Assistant",
       "company": "Smart Tech Contracting, LLC",
       "url": "https://www.indeed.com/viewjob?jk=f7b9a6e6887fc136",
@@ -1022,17 +1078,17 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant & EOS Integrator",
-      "company": "Stansfeld LLC",
-      "url": "https://www.indeed.com/viewjob?jk=02a6fa8f3f3131f0",
+      "title": "Executive Assistant",
+      "company": "Mayer",
+      "url": "https://www.indeed.com/viewjob?jk=4bae89e2bbb8c066",
       "source": "JobSpy/indeed",
       "date": "2026-12-18",
       "tags": []
     },
     {
       "title": "Executive Assistant",
-      "company": "Mayer",
-      "url": "https://www.indeed.com/viewjob?jk=4bae89e2bbb8c066",
+      "company": "OpenLoop",
+      "url": "https://www.indeed.com/viewjob?jk=7699062ef08c6e9d",
       "source": "JobSpy/indeed",
       "date": "2026-12-18",
       "tags": []
@@ -1174,6 +1230,14 @@
       "tags": []
     },
     {
+      "title": "Executive Assistant to SVP/MD - Investment Banking (EIT)",
+      "company": "CIBC",
+      "url": "https://www.linkedin.com/jobs/view/4502797368",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-16",
+      "tags": []
+    },
+    {
       "title": "Executive Assistant",
       "company": "Launch Group",
       "url": "https://www.linkedin.com/jobs/view/4500712469",
@@ -1190,11 +1254,11 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant, Full-Time, Calgary, Alberta",
-      "company": "Baytex Energy Corp.",
-      "url": "https://www.linkedin.com/jobs/view/4500923964",
+      "title": "Executive Assistant to the Group CFO",
+      "company": "Gretex Corporate Services Limited",
+      "url": "https://www.linkedin.com/jobs/view/4502630685",
       "source": "JobSpy/linkedin",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "tags": []
     },
     {
