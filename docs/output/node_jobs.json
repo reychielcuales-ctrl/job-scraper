@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T00:08:39.420Z",
-  "count": 101,
+  "generatedAt": "2026-12-22T13:38:01.446Z",
+  "count": 98,
   "jobs": [
     {
       "title": "Senior Manager, Product Design - AI",
@@ -40,36 +40,6 @@
       "date": "2026-12-18T05:00:07+00:00",
       "tags": [
         "programming"
-      ]
-    },
-    {
-      "title": "Service Operations Lead",
-      "company": "Valsoft Corporation",
-      "url": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083",
-      "source": "RemoteOK",
-      "date": "2026-12-17T05:40:07+00:00",
-      "tags": [
-        "programming"
-      ]
-    },
-    {
-      "title": "QA Automation Engineer, Oracle ERP",
-      "company": "Discord",
-      "url": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp",
-      "source": "Jobicy",
-      "date": "2026-12-21T10:49:47+00:00",
-      "tags": [
-        "QA & Testing"
-      ]
-    },
-    {
-      "title": "Manager, Business Risk and AI Automation",
-      "company": "Reddit",
-      "url": "https://jobicy.com/jobs/163556-manager-business-risk-and-ai-automation",
-      "source": "Jobicy",
-      "date": "2026-12-21T01:11:30+00:00",
-      "tags": [
-        "Legal & Compliance"
       ]
     },
     {
@@ -153,14 +123,6 @@
       "tags": []
     },
     {
-      "title": "Paralegal",
-      "company": "Tines",
-      "url": "https://weworkremotely.com/remote-jobs/tines-paralegal?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "date": "Sun, 22 Nov 2026 06:02:33 +0000",
-      "tags": []
-    },
-    {
       "title": "Senior Analyst, Payment Integrity",
       "company": "Oscar Health",
       "url": "https://weworkremotely.com/remote-jobs/oscar-health-senior-analyst-payment-integrity-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
@@ -214,14 +176,6 @@
       "url": "https://weworkremotely.com/remote-jobs/oddball-lead-integration-architect?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Mon, 23 Nov 2026 17:01:36 +0000",
-      "tags": []
-    },
-    {
-      "title": "Senior Accounting Manager",
-      "company": "LaunchDarkly",
-      "url": "https://weworkremotely.com/remote-jobs/launchdarkly-senior-accounting-manager?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
-      "source": "We Work Remotely",
-      "date": "Mon, 23 Nov 2026 06:01:42 +0000",
       "tags": []
     },
     {
@@ -453,9 +407,9 @@
       ]
     },
     {
-      "title": "Property Management Craft Lead - Maternity Leave Cover (9 months)",
+      "title": "Property Management Lead - Maternity Leave Cover (9 months)",
       "company": "Connexa",
-      "url": "https://jobs.workable.com/view/qwYG36kKgrHQeHm6X111VX/property-management-craft-lead---maternity-leave-cover-(9-months)-in-auckland-at-connexa",
+      "url": "https://jobs.workable.com/view/qwYG36kKgrHQeHm6X111VX/property-management-lead---maternity-leave-cover-(9-months)-in-auckland-at-connexa",
       "source": "Workable",
       "date": "2026-12-21T20:12:39.918Z",
       "tags": [
@@ -541,6 +495,17 @@
       ]
     },
     {
+      "title": "Part Time Office Administrator Manufactured Housing and RV Park",
+      "company": "Investment Property Group",
+      "url": "https://jobs.workable.com/view/5o8bAz1BPtJo2BFcxkyBdx/part-time-office-administrator-manufactured-housing-and-rv-park-in-kelso-at-investment-property-group",
+      "source": "Workable",
+      "date": "2026-09-22T22:34:37.377Z",
+      "tags": [
+        "Part-time",
+        "Kelso, Washington, United States"
+      ]
+    },
+    {
       "title": "Director of Property Operations",
       "company": "PeakMade Real Estate",
       "url": "https://jobs.workable.com/view/1wV8nXkKgUXA2X5hCchUxt/director-of-property-operations-in-chicago-at-peakmade-real-estate",
@@ -549,17 +514,6 @@
       "tags": [
         "Full-time",
         "Chicago, Illinois, United States"
-      ]
-    },
-    {
-      "title": "Legal Counsel III - Land and RE Transactions",
-      "company": "Qiddiya Investment Company",
-      "url": "https://jobs.workable.com/view/gZRA2KZkjT5X9jUABqXi6U/legal-counsel-iii---land-and-re-transactions-in-riyadh-at-qiddiya-investment-company",
-      "source": "Workable",
-      "date": "2026-12-20T13:18:43.865Z",
-      "tags": [
-        "Full-time",
-        "Riyadh, Riyadh Province, Saudi Arabia"
       ]
     },
     {
@@ -715,6 +669,26 @@
     {
       "title": "Internal AI Automation Specialist (Claude) | Remote",
       "company": "360dialog GmbH",
+      "url": "https://jobs.workable.com/view/8cQEo8XqLKq2Hxs7JkFmuK/internal-ai-automation-specialist-(claude)-%7C-remote-in-latvia-at-360dialog-gmbh",
+      "source": "Workable",
+      "date": "2026-12-21T19:15:14.879Z",
+      "tags": [
+        "Remote"
+      ]
+    },
+    {
+      "title": "Internal AI Automation Specialist (Claude) | Remote",
+      "company": "360dialog GmbH",
+      "url": "https://jobs.workable.com/view/cUoUcR5B9LPqx4gGgetAAN/internal-ai-automation-specialist-(claude)-%7C-remote-in-poland-at-360dialog-gmbh",
+      "source": "Workable",
+      "date": "2026-12-21T19:15:14.213Z",
+      "tags": [
+        "Remote"
+      ]
+    },
+    {
+      "title": "Internal AI Automation Specialist (Claude) | Remote",
+      "company": "360dialog GmbH",
       "url": "https://jobs.workable.com/view/ahaMkNvV7Dia9osHvmzavZ/internal-ai-automation-specialist-(claude)-%7C-remote-in-portugal-at-360dialog-gmbh",
       "source": "Workable",
       "date": "2026-12-21T19:15:14.767Z",
@@ -738,26 +712,6 @@
       "url": "https://jobs.workable.com/view/bkfA3uagx8APkwbrKQbJWt/internal-ai-automation-specialist-(claude)-%7C-remote-in-brazil-at-360dialog-gmbh",
       "source": "Workable",
       "date": "2026-12-21T19:15:14.060Z",
-      "tags": [
-        "Remote"
-      ]
-    },
-    {
-      "title": "Internal AI Automation Specialist (Claude) | Remote",
-      "company": "360dialog GmbH",
-      "url": "https://jobs.workable.com/view/8cQEo8XqLKq2Hxs7JkFmuK/internal-ai-automation-specialist-(claude)-%7C-remote-in-latvia-at-360dialog-gmbh",
-      "source": "Workable",
-      "date": "2026-12-21T19:15:14.879Z",
-      "tags": [
-        "Remote"
-      ]
-    },
-    {
-      "title": "Internal AI Automation Specialist (Claude) | Remote",
-      "company": "360dialog GmbH",
-      "url": "https://jobs.workable.com/view/cUoUcR5B9LPqx4gGgetAAN/internal-ai-automation-specialist-(claude)-%7C-remote-in-poland-at-360dialog-gmbh",
-      "source": "Workable",
-      "date": "2026-12-21T19:15:14.213Z",
       "tags": [
         "Remote"
       ]
@@ -883,6 +837,77 @@
       ]
     },
     {
+      "title": "AI Workflow & Systems Engineer (Chinese & English)",
+      "company": "Petra Brands",
+      "url": "https://jobs.workable.com/view/cfteTzaH964KQsF2zr4sAh/remote-ai-workflow-%26-systems-engineer-(chinese-%26-english)-in-colombia-at-petra-brands",
+      "source": "Workable",
+      "date": "2026-12-22T10:10:15.008Z",
+      "tags": [
+        "Remote"
+      ]
+    },
+    {
+      "title": "AI Workflow & Systems Engineer (Chinese & English)",
+      "company": "Petra Brands",
+      "url": "https://jobs.workable.com/view/kcUjYb99U9hRGNfbDKrh8B/remote-ai-workflow-%26-systems-engineer-(chinese-%26-english)-in-mexico-at-petra-brands",
+      "source": "Workable",
+      "date": "2026-12-22T10:10:14.685Z",
+      "tags": [
+        "Remote"
+      ]
+    },
+    {
+      "title": "AI Workflow & Systems Engineer (Chinese & English)",
+      "company": "Petra Brands",
+      "url": "https://jobs.workable.com/view/qajr9PVTvKACe9XgjCnwbo/remote-ai-workflow-%26-systems-engineer-(chinese-%26-english)-in-pakistan-at-petra-brands",
+      "source": "Workable",
+      "date": "2026-12-22T10:10:14.483Z",
+      "tags": [
+        "Remote"
+      ]
+    },
+    {
+      "title": "AI Workflow & Systems Engineer (Chinese & English)",
+      "company": "Petra Brands",
+      "url": "https://jobs.workable.com/view/5S3xVXgfPozRzyX7j9iiXk/remote-ai-workflow-%26-systems-engineer-(chinese-%26-english)-in-panama-at-petra-brands",
+      "source": "Workable",
+      "date": "2026-12-22T10:10:15.362Z",
+      "tags": [
+        "Remote"
+      ]
+    },
+    {
+      "title": "AI Workflow & Systems Engineer (Chinese & English)",
+      "company": "Petra Brands",
+      "url": "https://jobs.workable.com/view/5DYWSU35VnHgtzwF3uevQV/remote-ai-workflow-%26-systems-engineer-(chinese-%26-english)-in-peru-at-petra-brands",
+      "source": "Workable",
+      "date": "2026-12-22T10:10:15.127Z",
+      "tags": [
+        "Remote"
+      ]
+    },
+    {
+      "title": "Data Strategist Business Manager — Alt Finance",
+      "company": "Neuberger Berman",
+      "url": "https://jobs.workable.com/view/5ktGB9oHKtD3dihygnq11a/data-strategist-business-manager-%E2%80%94-alt-finance-in-new-york-at-neuberger-berman",
+      "source": "Workable",
+      "date": "2026-12-22T12:37:25.764Z",
+      "tags": [
+        "Full-time",
+        "New York, United States"
+      ]
+    },
+    {
+      "title": "AI 工作流与系统集成工程师",
+      "company": "Petra Brands",
+      "url": "https://jobs.workable.com/view/gu73rqj9bToxR2QJpFSeja/ai-%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8E%E7%B3%BB%E7%BB%9F%E9%9B%86%E6%88%90%E5%B7%A5%E7%A8%8B%E5%B8%88-in-shenzhen-at-petra-brands",
+      "source": "Workable",
+      "date": "2026-12-22T10:12:18.587Z",
+      "tags": [
+        "Shenzhen, Guangdong Province, China"
+      ]
+    },
+    {
       "title": "Agentforce Trainer / Salesforce AI Consultant (Contract / Ongoing)",
       "company": "MaxAccelerate",
       "url": "https://jobs.workable.com/view/67fS75wDwQdzQeTfF4dvm9/remote-agentforce-trainer-%2F-salesforce-ai-consultant-(contract-%2F-ongoing)-in-united-states-at-maxaccelerate",
@@ -978,61 +1003,6 @@
       "date": "2026-09-21T18:38:24.973Z",
       "tags": [
         "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Microsoft Copilot, Digital & AI Factory Product Owner & AI Upskilling Consultant",
-      "company": "BlackStone eIT",
-      "url": "https://jobs.workable.com/view/1JUDsDBRLNbm5DAFY6ke1t/microsoft-copilot%2C-digital-%26-ai-factory-product-owner-%26-ai-upskilling-consultant-in-dubai-at-blackstone-eit",
-      "source": "Workable",
-      "date": "2026-12-20T21:03:13.685Z",
-      "tags": [
-        "Full-time",
-        "Dubai, Dubai, United Arab Emirates"
-      ]
-    },
-    {
-      "title": "Web Analytics Associate – Digital Product, Data &amp; AI (Fixed Term)",
-      "company": "BlackRock",
-      "url": "https://jobs.workable.com/view/7mTSB3DsXW5GgeeRGbktri/web-analytics-associate-%E2%80%93-digital-product%2C-data-%26amp%3B-ai-(fixed-term)-in-budapest-at-blackrock",
-      "source": "Workable",
-      "date": "2026-12-18T17:51:43.001Z",
-      "tags": [
-        "Full-time",
-        "Budapest, Hungary"
-      ]
-    },
-    {
-      "title": "Singpass Product Ops Specialist - 2 years Direct Contract (with Perm benefits)",
-      "company": "Assurity Trusted Solutions",
-      "url": "https://jobs.workable.com/view/cMMqFE4wY3xTHkHweqwkad/hybrid-singpass-product-ops-specialist---2-years-direct-contract-(with-perm-benefits)-in-singapore-at-assurity-trusted-solutions",
-      "source": "Workable",
-      "date": "2026-12-18T04:49:19.299Z",
-      "tags": [
-        "Full-time",
-        "Singapore, Singapore, Singapore"
-      ]
-    },
-    {
-      "title": "Marketing AI Technologist",
-      "company": "MASH",
-      "url": "https://jobs.workable.com/view/oVc2bPuDCey3EiPMAfkhte/remote-marketing-ai-technologist-in-malaysia-at-mash",
-      "source": "Workable",
-      "date": "2026-12-18T01:59:08.838Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Marketing AI Technologist",
-      "company": "MASH",
-      "url": "https://jobs.workable.com/view/m4KmhMsfzVcFiN4h4NCPHP/remote-marketing-ai-technologist-in-vietnam-at-mash",
-      "source": "Workable",
-      "date": "2026-12-18T01:59:08.606Z",
-      "tags": [
-        "Contract",
         "Remote"
       ]
     }
