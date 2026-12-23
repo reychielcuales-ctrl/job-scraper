@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T05:04:50.125Z",
-  "count": 100,
+  "generatedAt": "2026-12-23T13:14:57.794Z",
+  "count": 94,
   "jobs": [
     {
       "title": "Staff Software Engineer - Procurement Integrations",
@@ -63,23 +63,23 @@
       ]
     },
     {
-      "title": "Test Automation Engineer (f/m/d)",
-      "company": "ecosio",
-      "url": "https://jobicy.com/jobs/170509-test-automation-engineer-f-m-d-2",
+      "title": "Process Automation Specialist",
+      "company": "Nebius",
+      "url": "https://jobicy.com/jobs/170812-process-automation-specialist",
       "source": "Jobicy",
-      "date": "2026-12-22T11:33:34+00:00",
+      "date": "2026-12-23T09:22:52+00:00",
       "tags": [
-        "QA & Testing"
+        "Product & Operations"
       ]
     },
     {
-      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
-      "company": "ecosio",
-      "url": "https://jobicy.com/jobs/170504-senior-java-test-automation-engineer-m-f-d-2",
+      "title": "Director of Multifamily Partnerships",
+      "company": "Lemonade",
+      "url": "https://jobicy.com/jobs/170740-director-of-multifamily-partnerships",
       "source": "Jobicy",
-      "date": "2026-12-22T11:32:39+00:00",
+      "date": "2026-12-23T03:08:49+00:00",
       "tags": [
-        "QA & Testing"
+        "Business Development"
       ]
     },
     {
@@ -171,14 +171,6 @@
       "tags": []
     },
     {
-      "title": "Design Operations Manager",
-      "company": "Lyra Health",
-      "url": "https://weworkremotely.com/remote-jobs/lyra-health-design-operations-manager?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
-      "source": "We Work Remotely",
-      "date": "Tue, 22 Dec 2026 16:20:21 +0000",
-      "tags": []
-    },
-    {
       "title": "Senior Business Operations Manager",
       "company": "Guidewire",
       "url": "https://weworkremotely.com/remote-jobs/guidewire-senior-business-operations-manager?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
@@ -227,14 +219,6 @@
       "tags": []
     },
     {
-      "title": "Sr. Security Operations Manager",
-      "company": "Carrot",
-      "url": "https://weworkremotely.com/remote-jobs/carrot-sr-security-operations-manager?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
-      "source": "We Work Remotely",
-      "date": "Mon, 23 Nov 2026 06:00:54 +0000",
-      "tags": []
-    },
-    {
       "title": "Virtual Assistant",
       "company": "Onramp Lab",
       "url": "https://jobs.workable.com/view/at2iy6ZVvz77dyJmku1YZZ/remote-virtual-assistant-in-metro-manila-at-onramp-lab",
@@ -242,6 +226,17 @@
       "date": "2026-09-03T08:06:26.344Z",
       "tags": [
         "Full-time",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Indianapolis",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/dmYXVZyHhPd3rR61mfrRbW/remote-virtual-assistant---indianapolis-in-indianapolis-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:40:47.149Z",
+      "tags": [
+        "Contract",
         "Remote"
       ]
     },
@@ -262,17 +257,6 @@
       "url": "https://jobs.workable.com/view/ft1jqh2TgBmovwKqAVMo27/remote-virtual-assistant---jacksonville-in-jacksonville-at-the-boutique-coo",
       "source": "Workable",
       "date": "2026-08-30T02:32:01.600Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant - Indianapolis",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/dmYXVZyHhPd3rR61mfrRbW/remote-virtual-assistant---indianapolis-in-indianapolis-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-08-29T17:40:47.149Z",
       "tags": [
         "Contract",
         "Remote"
@@ -640,17 +624,6 @@
       ]
     },
     {
-      "title": "Property Manager",
-      "company": "Lynco Properties",
-      "url": "https://jobs.workable.com/view/oparBYgdpSm4PC3rb5o2oV/property-manager-in-tulsa-at-lynco-properties",
-      "source": "Workable",
-      "date": "2026-06-19T14:05:28.643Z",
-      "tags": [
-        "Full-time",
-        "Tulsa, Oklahoma, United States"
-      ]
-    },
-    {
       "title": "Insurance Operations Manager (m/w/d)",
       "company": "Degura GmbH",
       "url": "https://jobs.workable.com/view/gh3itnAH1ZaC1VWz3r7s4i/hybrid-insurance-operations-manager-(m%2Fw%2Fd)-in-berlin-at-degura-gmbh",
@@ -702,6 +675,17 @@
       "tags": [
         "Full-time",
         "Berlin, Berlin, Germany"
+      ]
+    },
+    {
+      "title": "AI Agent Engineer Intern - Portugal (Estágio IEFP)",
+      "company": "GetVocal AI",
+      "url": "https://jobs.workable.com/view/4iufaECMtHrR2FxRf5hnj9/hybrid-ai-agent-engineer-intern---portugal-(est%C3%A1gio-iefp)-in-lisbon-at-getvocal-ai",
+      "source": "Workable",
+      "date": "2026-12-23T09:02:53.127Z",
+      "tags": [
+        "Other",
+        "Lisbon, Lisbon, Portugal"
       ]
     },
     {
@@ -875,6 +859,39 @@
       ]
     },
     {
+      "title": "AI Workflow Analyst",
+      "company": "AJAIA",
+      "url": "https://jobs.workable.com/view/9bAcQuAF2p1hrQVgwxq3JV/remote-ai-workflow-analyst-in-india-at-ajaia",
+      "source": "Workable",
+      "date": "2026-06-25T14:00:17.406Z",
+      "tags": [
+        "Full-time",
+        "Remote"
+      ]
+    },
+    {
+      "title": "AI Workflow Analyst",
+      "company": "AJAIA",
+      "url": "https://jobs.workable.com/view/9Td5MFfk3Cu9KaN1o1WWTf/remote-ai-workflow-analyst-in-pakistan-at-ajaia",
+      "source": "Workable",
+      "date": "2026-06-25T14:00:17.784Z",
+      "tags": [
+        "Full-time",
+        "Remote"
+      ]
+    },
+    {
+      "title": "AI Workflow Analyst",
+      "company": "AJAIA",
+      "url": "https://jobs.workable.com/view/7YRWkpUaL85SwvSWLwn5TE/remote-ai-workflow-analyst-in-philippines-at-ajaia",
+      "source": "Workable",
+      "date": "2026-06-25T14:00:17.039Z",
+      "tags": [
+        "Full-time",
+        "Remote"
+      ]
+    },
+    {
       "title": "Data Strategist Business Manager — Alt Finance",
       "company": "Neuberger Berman",
       "url": "https://jobs.workable.com/view/5ktGB9oHKtD3dihygnq11a/data-strategist-business-manager-%E2%80%94-alt-finance-in-new-york-at-neuberger-berman",
@@ -943,83 +960,6 @@
       "date": "2026-12-22T10:12:18.587Z",
       "tags": [
         "Shenzhen, Guangdong Province, China"
-      ]
-    },
-    {
-      "title": "Agentforce Trainer / Salesforce AI Consultant (Contract / Ongoing)",
-      "company": "MaxAccelerate",
-      "url": "https://jobs.workable.com/view/67fS75wDwQdzQeTfF4dvm9/remote-agentforce-trainer-%2F-salesforce-ai-consultant-(contract-%2F-ongoing)-in-united-states-at-maxaccelerate",
-      "source": "Workable",
-      "date": "2026-03-24T13:41:42.749Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Agentforce Trainer / Salesforce AI Consultant (Contract / Ongoing)",
-      "company": "MaxAccelerate",
-      "url": "https://jobs.workable.com/view/fthHt35VDNMWrnGsZoyvXd/remote-agentforce-trainer-%2F-salesforce-ai-consultant-(contract-%2F-ongoing)-in-united-kingdom-at-maxaccelerate",
-      "source": "Workable",
-      "date": "2026-03-24T13:41:42.344Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Agentforce Trainer / Salesforce AI Consultant (Contract / Ongoing)",
-      "company": "MaxAccelerate",
-      "url": "https://jobs.workable.com/view/4jwaPfv6jpSPgKpza76dRd/remote-agentforce-trainer-%2F-salesforce-ai-consultant-(contract-%2F-ongoing)-in-portugal-at-maxaccelerate",
-      "source": "Workable",
-      "date": "2026-03-24T13:41:41.929Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Agentforce Trainer / Salesforce AI Consultant (Contract / Ongoing)",
-      "company": "MaxAccelerate",
-      "url": "https://jobs.workable.com/view/bmRXkGvFYv4FUtL1VSuK4L/remote-agentforce-trainer-%2F-salesforce-ai-consultant-(contract-%2F-ongoing)-in-dubai-at-maxaccelerate",
-      "source": "Workable",
-      "date": "2026-03-24T13:41:41.567Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Lead Product Manager (SaaS & AI Agent)",
-      "company": "CWILL",
-      "url": "https://jobs.workable.com/view/53MYqGjVGAdavtkUQvMADL/remote-lead-product-manager-(saas-%26-ai-agent)-in-texas-at-cwill",
-      "source": "Workable",
-      "date": "2026-09-21T18:38:24.654Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Lead Product Manager (SaaS & AI Agent)",
-      "company": "CWILL",
-      "url": "https://jobs.workable.com/view/mLigZZrBxPuFX6yWDzQpb4/remote-lead-product-manager-(saas-%26-ai-agent)-in-california-at-cwill",
-      "source": "Workable",
-      "date": "2026-09-21T18:38:24.318Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Lead Product Manager (SaaS & AI Agent)",
-      "company": "CWILL",
-      "url": "https://jobs.workable.com/view/6G9FwmuPdPvKW4vpgBsi3A/remote-lead-product-manager-(saas-%26-ai-agent)-in-north-carolina-at-cwill",
-      "source": "Workable",
-      "date": "2026-09-21T18:38:23.925Z",
-      "tags": [
-        "Full-time",
-        "Remote"
       ]
     }
   ]
