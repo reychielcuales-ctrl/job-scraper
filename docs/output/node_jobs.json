@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-22T22:48:16.908Z",
+  "generatedAt": "2026-12-23T05:04:50.125Z",
   "count": 100,
   "jobs": [
+    {
+      "title": "Staff Software Engineer - Procurement Integrations",
+      "company": "agiloft",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
+      "source": "RemoteOK",
+      "date": "2026-12-22T01:00:07+00:00",
+      "tags": [
+        "product"
+      ]
+    },
+    {
+      "title": "Senior Product Manager, Clinical Quality",
+      "company": "Reveleer",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383",
+      "source": "RemoteOK",
+      "date": "2026-12-21T23:00:07+00:00",
+      "tags": [
+        "product"
+      ]
+    },
     {
       "title": "Principal Analyst, Actuarial Services",
       "company": "Reveleer",
@@ -40,16 +60,6 @@
       "date": "2026-12-19T10:20:08+00:00",
       "tags": [
         "devops"
-      ]
-    },
-    {
-      "title": "Senior Manager, AI-Enabled Operations",
-      "company": "Tilt",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
-      "source": "RemoteOK",
-      "date": "2026-12-18T05:00:07+00:00",
-      "tags": [
-        "programming"
       ]
     },
     {
@@ -236,17 +246,6 @@
       ]
     },
     {
-      "title": "Virtual Assistant - Indianapolis",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/dmYXVZyHhPd3rR61mfrRbW/remote-virtual-assistant---indianapolis-in-indianapolis-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-08-29T17:40:47.149Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
       "title": "Virtual Assistant - Tampa",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/9bdcs6ZPvCGop3uLFzQejY/remote-virtual-assistant---tampa-in-tampa-at-the-boutique-coo",
@@ -263,6 +262,17 @@
       "url": "https://jobs.workable.com/view/ft1jqh2TgBmovwKqAVMo27/remote-virtual-assistant---jacksonville-in-jacksonville-at-the-boutique-coo",
       "source": "Workable",
       "date": "2026-08-30T02:32:01.600Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Indianapolis",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/dmYXVZyHhPd3rR61mfrRbW/remote-virtual-assistant---indianapolis-in-indianapolis-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:40:47.149Z",
       "tags": [
         "Contract",
         "Remote"
@@ -533,6 +543,17 @@
       ]
     },
     {
+      "title": "Painter / Turn Technician",
+      "company": "Collective Residential",
+      "url": "https://jobs.workable.com/view/xkwvHFLvcXU8NGiofSvKGT/painter-%2F-turn-technician-in-columbia-at-collective-residential",
+      "source": "Workable",
+      "date": "2026-12-22T23:26:01.644Z",
+      "tags": [
+        "Full-time",
+        "Columbia, South Carolina, United States"
+      ]
+    },
+    {
       "title": "Administrative Assistant | Luxury High-Rise - East Denver",
       "company": "WRMC, Inc.",
       "url": "https://jobs.workable.com/view/4FurnUpYqw6f2HgMW7zEUb/administrative-assistant-%7C-luxury-high-rise---east-denver-in-denver-at-wrmc%2C-inc.",
@@ -627,17 +648,6 @@
       "tags": [
         "Full-time",
         "Tulsa, Oklahoma, United States"
-      ]
-    },
-    {
-      "title": "Data Engineer",
-      "company": "WeconnectU",
-      "url": "https://jobs.workable.com/view/6p3Vywv1Uj3QtKF9K9EyKP/data-engineer-in-somerset-west-at-weconnectu",
-      "source": "Workable",
-      "date": "2026-09-17T10:53:03.111Z",
-      "tags": [
-        "Full-time",
-        "Somerset West, Western Cape, South Africa"
       ]
     },
     {
@@ -821,17 +831,6 @@
       ]
     },
     {
-      "title": "AI Automation Specialist",
-      "company": "Campéon Gaming",
-      "url": "https://jobs.workable.com/view/iDYGYaKtVXrEogzMHA9w8D/remote-ai-automation-specialist-in-athens-at-camp%C3%A9on-gaming",
-      "source": "Workable",
-      "date": "2026-11-24T09:34:18.393Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
       "title": "Monday.com & Domo Developer/Workflow Automation Specialist - Remote, USA Support",
       "company": "Bit by Bit Inc",
       "url": "https://jobs.workable.com/view/mNhDr7nWhv3CbBjXR637Pe/monday.com-%26-domo-developer%2Fworkflow-automation-specialist---remote%2C-usa-support-in-indonesia-at-bit-by-bit-inc",
@@ -855,6 +854,17 @@
     },
     {
       "title": "AI Automation Specialist",
+      "company": "Campéon Gaming",
+      "url": "https://jobs.workable.com/view/iDYGYaKtVXrEogzMHA9w8D/remote-ai-automation-specialist-in-athens-at-camp%C3%A9on-gaming",
+      "source": "Workable",
+      "date": "2026-11-24T09:34:18.393Z",
+      "tags": [
+        "Full-time",
+        "Remote"
+      ]
+    },
+    {
+      "title": "AI Automation Specialist",
       "company": "Campeόn Gaming",
       "url": "https://jobs.workable.com/view/4TGT1MpTHbLwuFviGYvTAV/hybrid-ai-automation-specialist-in-athens-at-campe%CF%8Cn-gaming",
       "source": "Workable",
@@ -862,17 +872,6 @@
       "tags": [
         "Full-time",
         "Athens, Attica, Greece"
-      ]
-    },
-    {
-      "title": "QA Automation specialist",
-      "company": "Tecsys Inc.",
-      "url": "https://jobs.workable.com/view/my5dHtyWm94yi5DaVd85Kr/hybrid-qa-automation-specialist-in-montreal-at-tecsys-inc.",
-      "source": "Workable",
-      "date": "2026-12-03T12:18:45.042Z",
-      "tags": [
-        "Full-time",
-        "Montreal, Quebec, Canada"
       ]
     },
     {
