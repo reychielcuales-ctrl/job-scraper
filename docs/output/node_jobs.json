@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-23T22:38:56.245Z",
-  "count": 91,
+  "generatedAt": "2026-12-24T05:12:08.049Z",
+  "count": 92,
   "jobs": [
+    {
+      "title": "Staff Software Engineer - Backend",
+      "company": "agiloft",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441",
+      "source": "RemoteOK",
+      "date": "2026-12-23T00:40:20+00:00",
+      "tags": [
+        "product"
+      ]
+    },
+    {
+      "title": "Senior Data Scientist, Marketing Analytics (copy)",
+      "company": "TTEC Digital",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-marketing-analytics-copy-ttec-digital-1139439",
+      "source": "RemoteOK",
+      "date": "2026-12-23T00:00:22+00:00",
+      "tags": [
+        "programming"
+      ]
+    },
     {
       "title": "Staff Software Engineer - Procurement Integrations",
       "company": "agiloft",
@@ -53,16 +73,6 @@
       ]
     },
     {
-      "title": "Onboarding Engineer - MEXICO",
-      "company": "CDW",
-      "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
-      "source": "RemoteOK",
-      "date": "2026-12-19T10:20:08+00:00",
-      "tags": [
-        "devops"
-      ]
-    },
-    {
       "title": "Sr. Property Account Executive",
       "company": "SOCi",
       "url": "https://jobicy.com/jobs/170930-sr-property-account-executive",
@@ -78,6 +88,14 @@
       "url": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Tue, 15 Dec 2026 12:16:51 +0000",
+      "tags": []
+    },
+    {
+      "title": "Sr MyVES Liaison, VES",
+      "company": "Blue Lake Government Services LLC",
+      "url": "https://weworkremotely.com/remote-jobs/blue-lake-government-services-llc-sr-myves-liaison-ves?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
+      "source": "We Work Remotely",
+      "date": "Thu, 24 Dec 2026 00:40:20 +0000",
       "tags": []
     },
     {
@@ -142,14 +160,6 @@
       "url": "https://weworkremotely.com/remote-jobs/oscar-health-senior-analyst-payment-integrity-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "date": "Tue, 15 Dec 2026 17:00:40 +0000",
-      "tags": []
-    },
-    {
-      "title": "Staff Accountant",
-      "company": "SailPoint",
-      "url": "https://weworkremotely.com/remote-jobs/sailpoint-staff-accountant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
-      "source": "We Work Remotely",
-      "date": "Wed, 23 Dec 2026 20:40:22 +0000",
       "tags": []
     },
     {
@@ -687,16 +697,6 @@
     {
       "title": "Internal AI Automation Specialist (Claude) | Remote",
       "company": "360dialog GmbH",
-      "url": "https://jobs.workable.com/view/cUoUcR5B9LPqx4gGgetAAN/internal-ai-automation-specialist-(claude)-%7C-remote-in-poland-at-360dialog-gmbh",
-      "source": "Workable",
-      "date": "2026-12-21T19:15:14.213Z",
-      "tags": [
-        "Remote"
-      ]
-    },
-    {
-      "title": "Internal AI Automation Specialist (Claude) | Remote",
-      "company": "360dialog GmbH",
       "url": "https://jobs.workable.com/view/ahaMkNvV7Dia9osHvmzavZ/internal-ai-automation-specialist-(claude)-%7C-remote-in-portugal-at-360dialog-gmbh",
       "source": "Workable",
       "date": "2026-12-21T19:15:14.767Z",
@@ -710,6 +710,16 @@
       "url": "https://jobs.workable.com/view/n5zKhA66GS8UqKFzRihyre/internal-ai-automation-specialist-(claude)-%7C-remote-in-spain-at-360dialog-gmbh",
       "source": "Workable",
       "date": "2026-12-21T19:15:14.494Z",
+      "tags": [
+        "Remote"
+      ]
+    },
+    {
+      "title": "Internal AI Automation Specialist (Claude) | Remote",
+      "company": "360dialog GmbH",
+      "url": "https://jobs.workable.com/view/cUoUcR5B9LPqx4gGgetAAN/internal-ai-automation-specialist-(claude)-%7C-remote-in-poland-at-360dialog-gmbh",
+      "source": "Workable",
+      "date": "2026-12-21T19:15:14.213Z",
       "tags": [
         "Remote"
       ]
@@ -746,6 +756,17 @@
       ]
     },
     {
+      "title": "QA & Testing Automation Specialist",
+      "company": "Advansys",
+      "url": "https://jobs.workable.com/view/rAqB5qDF3NnmSh2kqSA1ko/hybrid-qa-%26-testing-automation-specialist-in-6th-of-october-city-at-advansys",
+      "source": "Workable",
+      "date": "2026-12-08T12:46:01.136Z",
+      "tags": [
+        "Full-time",
+        "6th of October City, Giza Governorate, Egypt"
+      ]
+    },
+    {
       "title": "Automation Specialist (OT/ICSS)",
       "company": "Pacific Energy Canada",
       "url": "https://jobs.workable.com/view/4WdQKheiNazMbFjWrupdeZ/automation-specialist-(ot%2Ficss)-in-vancouver-at-pacific-energy-canada",
@@ -765,17 +786,6 @@
       "tags": [
         "Full-time",
         "Squamish, British Columbia, Canada"
-      ]
-    },
-    {
-      "title": "QA & Testing Automation Specialist",
-      "company": "Advansys",
-      "url": "https://jobs.workable.com/view/rAqB5qDF3NnmSh2kqSA1ko/hybrid-qa-%26-testing-automation-specialist-in-6th-of-october-city-at-advansys",
-      "source": "Workable",
-      "date": "2026-12-08T12:46:01.136Z",
-      "tags": [
-        "Full-time",
-        "6th of October City, Giza Governorate, Egypt"
       ]
     },
     {
