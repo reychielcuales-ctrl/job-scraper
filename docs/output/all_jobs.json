@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T05:12:38.159Z",
-  "count": 140,
+  "generatedAt": "2026-12-24T13:24:51.625Z",
+  "count": 150,
   "sources": {
-    "node": 92,
-    "jobspy": 48
+    "node": 90,
+    "jobspy": 60
   },
   "jobs": [
     {
@@ -77,16 +77,6 @@
       ]
     },
     {
-      "title": "Sr. Property Account Executive",
-      "company": "SOCi",
-      "url": "https://jobicy.com/jobs/170930-sr-property-account-executive",
-      "source": "Jobicy",
-      "date": "2026-12-23T19:36:14+00:00",
-      "tags": [
-        "Sales"
-      ]
-    },
-    {
       "title": "Technical Support Engineer (Laravel/PHP)",
       "company": "FansAPI",
       "url": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
@@ -132,14 +122,6 @@
       "url": "https://weworkremotely.com/remote-jobs/trm-labs-customer-success-systems-revenue-ops?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Fri, 11 Dec 2026 18:20:08 +0000",
-      "tags": []
-    },
-    {
-      "title": "Technical Support Engineer, Canada",
-      "company": "Customer.io",
-      "url": "https://weworkremotely.com/remote-jobs/customer-io-technical-support-engineer-canada?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "date": "Wed, 09 Dec 2026 06:01:06 +0000",
       "tags": []
     },
     {
@@ -515,6 +497,27 @@
       ]
     },
     {
+      "title": "Onsite Property Manager",
+      "company": "Taylor Management",
+      "url": "https://jobs.workable.com/view/5L56DEB19cWnYZft6QT8t5/onsite-property-manager-in-boonton-at-taylor-management",
+      "source": "Workable",
+      "date": "2026-09-24T19:25:15.902Z",
+      "tags": [
+        "Boonton, New Jersey, United States"
+      ]
+    },
+    {
+      "title": "Administrative Coordinator / Property Operations Administrative Assistant",
+      "company": "E-State Management, LLC",
+      "url": "https://jobs.workable.com/view/4rHedZ4ChugMNYr2TgpCmB/administrative-coordinator-%2F-property-operations-administrative-assistant-in-lawrence-at-e-state-management%2C-llc",
+      "source": "Workable",
+      "date": "2026-09-24T18:46:34.303Z",
+      "tags": [
+        "Full-time",
+        "Lawrence, Kansas, United States"
+      ]
+    },
+    {
       "title": "Leasing Agent",
       "company": "BK Management",
       "url": "https://jobs.workable.com/view/qbzrWDvShM9Q977xUMByog/leasing-agent-in-west-lafayette-at-bk-management",
@@ -577,28 +580,6 @@
       "tags": [
         "Full-time",
         "Chicago, Illinois, United States"
-      ]
-    },
-    {
-      "title": "Property Manager",
-      "company": "Admiral Communities",
-      "url": "https://jobs.workable.com/view/6LTM5K9Nm64USs9XET9m32/property-manager-in-columbia-at-admiral-communities",
-      "source": "Workable",
-      "date": "2026-12-18T19:49:36.444Z",
-      "tags": [
-        "Full-time",
-        "Columbia, Tennessee, United States"
-      ]
-    },
-    {
-      "title": "Director of Account Management",
-      "company": "Verifast",
-      "url": "https://jobs.workable.com/view/jHnUw8sequ4gFh1ut9vDgr/remote-director-of-account-management-in-united-states-at-verifast",
-      "source": "Workable",
-      "date": "2026-12-18T14:54:35.437Z",
-      "tags": [
-        "Full-time",
-        "Remote"
       ]
     },
     {
@@ -701,6 +682,16 @@
     {
       "title": "Internal AI Automation Specialist (Claude) | Remote",
       "company": "360dialog GmbH",
+      "url": "https://jobs.workable.com/view/cUoUcR5B9LPqx4gGgetAAN/internal-ai-automation-specialist-(claude)-%7C-remote-in-poland-at-360dialog-gmbh",
+      "source": "Workable",
+      "date": "2026-12-21T19:15:14.213Z",
+      "tags": [
+        "Remote"
+      ]
+    },
+    {
+      "title": "Internal AI Automation Specialist (Claude) | Remote",
+      "company": "360dialog GmbH",
       "url": "https://jobs.workable.com/view/ahaMkNvV7Dia9osHvmzavZ/internal-ai-automation-specialist-(claude)-%7C-remote-in-portugal-at-360dialog-gmbh",
       "source": "Workable",
       "date": "2026-12-21T19:15:14.767Z",
@@ -714,16 +705,6 @@
       "url": "https://jobs.workable.com/view/n5zKhA66GS8UqKFzRihyre/internal-ai-automation-specialist-(claude)-%7C-remote-in-spain-at-360dialog-gmbh",
       "source": "Workable",
       "date": "2026-12-21T19:15:14.494Z",
-      "tags": [
-        "Remote"
-      ]
-    },
-    {
-      "title": "Internal AI Automation Specialist (Claude) | Remote",
-      "company": "360dialog GmbH",
-      "url": "https://jobs.workable.com/view/cUoUcR5B9LPqx4gGgetAAN/internal-ai-automation-specialist-(claude)-%7C-remote-in-poland-at-360dialog-gmbh",
-      "source": "Workable",
-      "date": "2026-12-21T19:15:14.213Z",
       "tags": [
         "Remote"
       ]
@@ -952,9 +933,25 @@
       ]
     },
     {
+      "title": "Virtual Assistant I",
+      "company": "Porch Group",
+      "url": "https://www.indeed.com/viewjob?jk=878b4457cc9a92e9",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "TalentHop",
+      "url": "https://www.linkedin.com/jobs/view/4504214007",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
       "title": "Virtual Assistant",
       "company": "Remote Hunter",
-      "url": "https://www.linkedin.com/jobs/view/4504963161",
+      "url": "https://www.linkedin.com/jobs/view/4504977539",
       "source": "JobSpy/linkedin",
       "date": "2026-12-24",
       "tags": []
@@ -963,14 +960,6 @@
       "title": "Virtual Assistant | Full-Time",
       "company": "Waverly Consulting",
       "url": "https://www.linkedin.com/jobs/view/4505615841",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "TalentHop",
-      "url": "https://www.linkedin.com/jobs/view/4503845778",
       "source": "JobSpy/linkedin",
       "date": "2026-12-23",
       "tags": []
@@ -1024,22 +1013,6 @@
       "tags": []
     },
     {
-      "title": "Virtual Assistant to CEO (Remote)",
-      "company": "Viva Talent",
-      "url": "https://www.linkedin.com/jobs/view/4505945674",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant to CEO (Remote)",
-      "company": "Viva Talent",
-      "url": "https://www.linkedin.com/jobs/view/4505958355",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
       "title": "Virtual Assistant",
       "company": "CS Outsource",
       "url": "https://www.linkedin.com/jobs/view/4504484238",
@@ -1048,25 +1021,9 @@
       "tags": []
     },
     {
-      "title": "Virtual Executive Assistant (Teammate) | Advanced English (B2+) | Long-Term Role | 100% Remote | USD Pay | ZR825",
-      "company": "Elevate Teams",
-      "url": "https://www.linkedin.com/jobs/view/4503730444",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
       "title": "Senior Executive Assistant",
       "company": "Instacart",
       "url": "https://www.indeed.com/viewjob?jk=47d5e4cbf8c8f3ce",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant to the President",
-      "company": "Power Marketing Agency",
-      "url": "https://www.indeed.com/viewjob?jk=cc04a9083c629c3a",
       "source": "JobSpy/indeed",
       "date": "2026-12-23",
       "tags": []
@@ -1088,6 +1045,22 @@
       "tags": []
     },
     {
+      "title": "Executive Assistant to the President",
+      "company": "Power Marketing Agency",
+      "url": "https://www.indeed.com/viewjob?jk=cc04a9083c629c3a",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Administrative Assistant / Project Coordinator – Business Development",
+      "company": "On Point Market Research Group, LLC",
+      "url": "https://www.indeed.com/viewjob?jk=829729b10b22def8",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
       "title": "Sr Administrative Assistant - Customer Solutions",
       "company": "Grainger",
       "url": "https://www.indeed.com/viewjob?jk=d497f4380b642cc1",
@@ -1096,25 +1069,25 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant/Program Manager",
-      "company": "Socure",
-      "url": "https://www.indeed.com/viewjob?jk=3c629c1091c787f3",
+      "title": "Executive Assistant/Office Manager",
+      "company": "Proffessoal Wilderness Outfitters Association (PWOA)",
+      "url": "https://www.indeed.com/viewjob?jk=eb5ef1fdc918d5cd",
       "source": "JobSpy/indeed",
-      "date": "2026-12-19",
-      "tags": []
-    },
-    {
-      "title": "Senior Administrative Assistant",
-      "company": "Berkadia",
-      "url": "https://www.indeed.com/viewjob?jk=25f74517cc2da199",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "tags": []
     },
     {
       "title": "Executive Assistant",
       "company": "Smart Tech Contracting, LLC",
       "url": "https://www.indeed.com/viewjob?jk=f7b9a6e6887fc136",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-18",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant & EOS Integrator",
+      "company": "Stansfeld LLC",
+      "url": "https://www.indeed.com/viewjob?jk=02a6fa8f3f3131f0",
       "source": "JobSpy/indeed",
       "date": "2026-12-18",
       "tags": []
@@ -1128,9 +1101,9 @@
       "tags": []
     },
     {
-      "title": "Sr. Executive Assistant",
-      "company": "TrendAI",
-      "url": "https://www.indeed.com/viewjob?jk=41f1860bef3f5c40",
+      "title": "Executive Assistant & Business Operations Coordinator",
+      "company": "Mile High Cure manufacturing",
+      "url": "https://www.indeed.com/viewjob?jk=7039442f397f2db9",
       "source": "JobSpy/indeed",
       "date": "2026-12-17",
       "tags": []
@@ -1200,11 +1173,11 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant to the CEO",
-      "company": "carsales",
-      "url": "https://www.linkedin.com/jobs/view/4503438336",
+      "title": "Executive Assistant to Chief Product Officer",
+      "company": "The Washington Post",
+      "url": "https://www.linkedin.com/jobs/view/4488079571",
       "source": "JobSpy/linkedin",
-      "date": "2026-12-17",
+      "date": "2026-12-19",
       "tags": []
     },
     {
@@ -1248,11 +1221,123 @@
       "tags": []
     },
     {
-      "title": "Claims Processing Agent",
-      "company": "Nextcare",
-      "url": "https://www.linkedin.com/jobs/view/4506103001",
+      "title": "Property Manager",
+      "company": "Harbor Group Management Company",
+      "url": "https://www.linkedin.com/jobs/view/4496983735",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Armco",
+      "url": "https://www.linkedin.com/jobs/view/4504950047",
       "source": "JobSpy/linkedin",
       "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Mission Rock Residential, LLC",
+      "url": "https://www.linkedin.com/jobs/view/4505411926",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-22",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "LyvWell Apartments",
+      "url": "https://www.linkedin.com/jobs/view/4478257540",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-22",
+      "tags": []
+    },
+    {
+      "title": "Property Manager (CM)",
+      "company": "Levco Management",
+      "url": "https://www.linkedin.com/jobs/view/4505442995",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-22",
+      "tags": []
+    },
+    {
+      "title": "Senior Student Housing Property Manager",
+      "company": "PRIDEROCK CAPITAL MANAGEMENT, LLC",
+      "url": "https://www.linkedin.com/jobs/view/4503541728",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-22",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Apartment Management Consultants",
+      "url": "https://www.linkedin.com/jobs/view/4505441852",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-22",
+      "tags": []
+    },
+    {
+      "title": "Property Manager - Suncrest Apartments",
+      "company": "Broadstreet Properties",
+      "url": "https://www.linkedin.com/jobs/view/4504886856",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-21",
+      "tags": []
+    },
+    {
+      "title": "Property Manager - The District, Charlotte",
+      "company": "Pegasus Residential",
+      "url": "https://www.linkedin.com/jobs/view/4505106415",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-21",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Mission Rock Residential, LLC",
+      "url": "https://www.linkedin.com/jobs/view/4505101631",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-21",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Chamberlin Associates",
+      "url": "https://www.linkedin.com/jobs/view/4504529582",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-20",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "LyvWell Apartments",
+      "url": "https://www.linkedin.com/jobs/view/4503346094",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-19",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Point Real Estate Management LLC | PRM",
+      "url": "https://www.linkedin.com/jobs/view/4503903955",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-18",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "ZRS Management",
+      "url": "https://www.linkedin.com/jobs/view/4504181442",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-18",
+      "tags": []
+    },
+    {
+      "title": "Property Manager",
+      "company": "Opus Communities LLC",
+      "url": "https://www.linkedin.com/jobs/view/4503769199",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-17",
       "tags": []
     },
     {
@@ -1261,14 +1346,6 @@
       "url": "https://www.linkedin.com/jobs/view/4503855315",
       "source": "JobSpy/linkedin",
       "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "AI Automation Specialist",
-      "company": "Samako",
-      "url": "https://www.linkedin.com/jobs/view/4505175744",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-22",
       "tags": []
     },
     {
@@ -1322,7 +1399,7 @@
     {
       "title": "AI Workflow Engineer",
       "company": "St Trinity Property Group",
-      "url": "https://www.linkedin.com/jobs/view/4503393045",
+      "url": "https://www.linkedin.com/jobs/view/4503390147",
       "source": "JobSpy/linkedin",
       "date": "2026-12-19",
       "tags": []

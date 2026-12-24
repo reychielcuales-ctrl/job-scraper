@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T05:12:08.049Z",
-  "count": 92,
+  "generatedAt": "2026-12-24T13:24:24.068Z",
+  "count": 90,
   "jobs": [
     {
       "title": "Staff Software Engineer - Backend",
@@ -73,16 +73,6 @@
       ]
     },
     {
-      "title": "Sr. Property Account Executive",
-      "company": "SOCi",
-      "url": "https://jobicy.com/jobs/170930-sr-property-account-executive",
-      "source": "Jobicy",
-      "date": "2026-12-23T19:36:14+00:00",
-      "tags": [
-        "Sales"
-      ]
-    },
-    {
       "title": "Technical Support Engineer (Laravel/PHP)",
       "company": "FansAPI",
       "url": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
@@ -128,14 +118,6 @@
       "url": "https://weworkremotely.com/remote-jobs/trm-labs-customer-success-systems-revenue-ops?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Fri, 11 Dec 2026 18:20:08 +0000",
-      "tags": []
-    },
-    {
-      "title": "Technical Support Engineer, Canada",
-      "company": "Customer.io",
-      "url": "https://weworkremotely.com/remote-jobs/customer-io-technical-support-engineer-canada?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "date": "Wed, 09 Dec 2026 06:01:06 +0000",
       "tags": []
     },
     {
@@ -511,6 +493,27 @@
       ]
     },
     {
+      "title": "Onsite Property Manager",
+      "company": "Taylor Management",
+      "url": "https://jobs.workable.com/view/5L56DEB19cWnYZft6QT8t5/onsite-property-manager-in-boonton-at-taylor-management",
+      "source": "Workable",
+      "date": "2026-09-24T19:25:15.902Z",
+      "tags": [
+        "Boonton, New Jersey, United States"
+      ]
+    },
+    {
+      "title": "Administrative Coordinator / Property Operations Administrative Assistant",
+      "company": "E-State Management, LLC",
+      "url": "https://jobs.workable.com/view/4rHedZ4ChugMNYr2TgpCmB/administrative-coordinator-%2F-property-operations-administrative-assistant-in-lawrence-at-e-state-management%2C-llc",
+      "source": "Workable",
+      "date": "2026-09-24T18:46:34.303Z",
+      "tags": [
+        "Full-time",
+        "Lawrence, Kansas, United States"
+      ]
+    },
+    {
       "title": "Leasing Agent",
       "company": "BK Management",
       "url": "https://jobs.workable.com/view/qbzrWDvShM9Q977xUMByog/leasing-agent-in-west-lafayette-at-bk-management",
@@ -573,28 +576,6 @@
       "tags": [
         "Full-time",
         "Chicago, Illinois, United States"
-      ]
-    },
-    {
-      "title": "Property Manager",
-      "company": "Admiral Communities",
-      "url": "https://jobs.workable.com/view/6LTM5K9Nm64USs9XET9m32/property-manager-in-columbia-at-admiral-communities",
-      "source": "Workable",
-      "date": "2026-12-18T19:49:36.444Z",
-      "tags": [
-        "Full-time",
-        "Columbia, Tennessee, United States"
-      ]
-    },
-    {
-      "title": "Director of Account Management",
-      "company": "Verifast",
-      "url": "https://jobs.workable.com/view/jHnUw8sequ4gFh1ut9vDgr/remote-director-of-account-management-in-united-states-at-verifast",
-      "source": "Workable",
-      "date": "2026-12-18T14:54:35.437Z",
-      "tags": [
-        "Full-time",
-        "Remote"
       ]
     },
     {
@@ -697,6 +678,16 @@
     {
       "title": "Internal AI Automation Specialist (Claude) | Remote",
       "company": "360dialog GmbH",
+      "url": "https://jobs.workable.com/view/cUoUcR5B9LPqx4gGgetAAN/internal-ai-automation-specialist-(claude)-%7C-remote-in-poland-at-360dialog-gmbh",
+      "source": "Workable",
+      "date": "2026-12-21T19:15:14.213Z",
+      "tags": [
+        "Remote"
+      ]
+    },
+    {
+      "title": "Internal AI Automation Specialist (Claude) | Remote",
+      "company": "360dialog GmbH",
       "url": "https://jobs.workable.com/view/ahaMkNvV7Dia9osHvmzavZ/internal-ai-automation-specialist-(claude)-%7C-remote-in-portugal-at-360dialog-gmbh",
       "source": "Workable",
       "date": "2026-12-21T19:15:14.767Z",
@@ -710,16 +701,6 @@
       "url": "https://jobs.workable.com/view/n5zKhA66GS8UqKFzRihyre/internal-ai-automation-specialist-(claude)-%7C-remote-in-spain-at-360dialog-gmbh",
       "source": "Workable",
       "date": "2026-12-21T19:15:14.494Z",
-      "tags": [
-        "Remote"
-      ]
-    },
-    {
-      "title": "Internal AI Automation Specialist (Claude) | Remote",
-      "company": "360dialog GmbH",
-      "url": "https://jobs.workable.com/view/cUoUcR5B9LPqx4gGgetAAN/internal-ai-automation-specialist-(claude)-%7C-remote-in-poland-at-360dialog-gmbh",
-      "source": "Workable",
-      "date": "2026-12-21T19:15:14.213Z",
       "tags": [
         "Remote"
       ]
