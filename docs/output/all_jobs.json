@@ -1,11 +1,41 @@
 {
-  "generatedAt": "2026-12-24T13:24:51.625Z",
-  "count": 150,
+  "generatedAt": "2026-12-24T22:34:16.184Z",
+  "count": 140,
   "sources": {
-    "node": 90,
-    "jobspy": 60
+    "node": 91,
+    "jobspy": 49
   },
   "jobs": [
+    {
+      "title": "Senior People Operations Specialist",
+      "company": "Model N",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-people-operations-specialist-model-n-1139475",
+      "source": "RemoteOK",
+      "date": "2026-12-23T18:20:20+00:00",
+      "tags": [
+        "product"
+      ]
+    },
+    {
+      "title": "Sr Payroll Analyst",
+      "company": "CDW",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-payroll-analyst-cdw-1139474",
+      "source": "RemoteOK",
+      "date": "2026-12-23T18:00:21+00:00",
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "title": "Sr. Sales Commission Analyst",
+      "company": "SailPoint",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-sales-commission-analyst-sailpoint-1139473",
+      "source": "RemoteOK",
+      "date": "2026-12-23T17:40:21+00:00",
+      "tags": [
+        "programming"
+      ]
+    },
     {
       "title": "Staff Software Engineer - Backend",
       "company": "agiloft",
@@ -14,16 +44,6 @@
       "date": "2026-12-23T00:40:20+00:00",
       "tags": [
         "product"
-      ]
-    },
-    {
-      "title": "Senior Data Scientist, Marketing Analytics (copy)",
-      "company": "TTEC Digital",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-marketing-analytics-copy-ttec-digital-1139439",
-      "source": "RemoteOK",
-      "date": "2026-12-23T00:00:22+00:00",
-      "tags": [
-        "programming"
       ]
     },
     {
@@ -64,16 +84,6 @@
       "date": "2026-12-20T12:40:09+00:00",
       "tags": [
         "product"
-      ]
-    },
-    {
-      "title": "Deal Desk Senior Manager",
-      "company": "Airtable",
-      "url": "https://remoteOK.com/remote-jobs/remote-deal-desk-senior-manager-airtable-1139296",
-      "source": "RemoteOK",
-      "date": "2026-12-20T00:40:07+00:00",
-      "tags": [
-        "programming"
       ]
     },
     {
@@ -949,9 +959,33 @@
       "tags": []
     },
     {
+      "title": "Virtual Executive Assistant",
+      "company": "Virtustant",
+      "url": "https://www.linkedin.com/jobs/view/4504230034",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
       "title": "Virtual Assistant",
       "company": "Remote Hunter",
       "url": "https://www.linkedin.com/jobs/view/4504977539",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant to CEO (Remote)",
+      "company": "Viva Talent",
+      "url": "https://www.linkedin.com/jobs/view/4506188290",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant to CEO (Remote)",
+      "company": "Viva Talent",
+      "url": "https://www.linkedin.com/jobs/view/4506184695",
       "source": "JobSpy/linkedin",
       "date": "2026-12-24",
       "tags": []
@@ -1021,9 +1055,33 @@
       "tags": []
     },
     {
+      "title": "Executive Assistant – Accounting, Tax Administration & Project Management",
+      "company": "EMPIRE TAX PROFESSIONALS, INC",
+      "url": "https://www.indeed.com/viewjob?jk=69db494503ab17fa",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
+      "title": "Senior Executive Assistant to the CEO",
+      "company": "Cha Law Ethics",
+      "url": "https://www.indeed.com/viewjob?jk=b982cf9f22509a5a",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
       "title": "Senior Executive Assistant",
       "company": "Instacart",
       "url": "https://www.indeed.com/viewjob?jk=47d5e4cbf8c8f3ce",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to the President",
+      "company": "Power Marketing Agency",
+      "url": "https://www.indeed.com/viewjob?jk=cc04a9083c629c3a",
       "source": "JobSpy/indeed",
       "date": "2026-12-23",
       "tags": []
@@ -1045,22 +1103,6 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant to the President",
-      "company": "Power Marketing Agency",
-      "url": "https://www.indeed.com/viewjob?jk=cc04a9083c629c3a",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Administrative Assistant / Project Coordinator – Business Development",
-      "company": "On Point Market Research Group, LLC",
-      "url": "https://www.indeed.com/viewjob?jk=829729b10b22def8",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
       "title": "Sr Administrative Assistant - Customer Solutions",
       "company": "Grainger",
       "url": "https://www.indeed.com/viewjob?jk=d497f4380b642cc1",
@@ -1077,11 +1119,19 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant",
-      "company": "Smart Tech Contracting, LLC",
-      "url": "https://www.indeed.com/viewjob?jk=f7b9a6e6887fc136",
+      "title": "Senior Administrative Assistant",
+      "company": "Berkadia",
+      "url": "https://www.indeed.com/viewjob?jk=25f74517cc2da199",
       "source": "JobSpy/indeed",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant/Program Manager",
+      "company": "Socure",
+      "url": "https://www.indeed.com/viewjob?jk=3c629c1091c787f3",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-19",
       "tags": []
     },
     {
@@ -1093,17 +1143,9 @@
       "tags": []
     },
     {
-      "title": "Executive Administrative Assistant (contract)",
-      "company": "Microsoft",
-      "url": "https://www.indeed.com/viewjob?jk=02ad696e910139d9",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant & Business Operations Coordinator",
-      "company": "Mile High Cure manufacturing",
-      "url": "https://www.indeed.com/viewjob?jk=7039442f397f2db9",
+      "title": "Sr. Executive Assistant",
+      "company": "TrendAI",
+      "url": "https://www.indeed.com/viewjob?jk=41f1860bef3f5c40",
       "source": "JobSpy/indeed",
       "date": "2026-12-17",
       "tags": []
@@ -1112,6 +1154,14 @@
       "title": "Executive Assistant",
       "company": "Nexora Dynamics Pvt. Ltd.",
       "url": "https://www.linkedin.com/jobs/view/4504675537",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to Chief Executive Officer",
+      "company": "432 Health Group",
+      "url": "https://www.linkedin.com/jobs/view/4504999879",
       "source": "JobSpy/linkedin",
       "date": "2026-12-24",
       "tags": []
@@ -1157,6 +1207,22 @@
       "tags": []
     },
     {
+      "title": "Senior Executive Assistant to Chief Markets Officer",
+      "company": "agilon health",
+      "url": "https://www.linkedin.com/jobs/view/4504902994",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "Moksha Media Group",
+      "url": "https://www.linkedin.com/jobs/view/4503176502",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-22",
+      "tags": []
+    },
+    {
       "title": "Executive Assistant to Chief Executive Officer",
       "company": "ValuationCore",
       "url": "https://www.linkedin.com/jobs/view/4504008771",
@@ -1181,11 +1247,19 @@
       "tags": []
     },
     {
-      "title": "Japanese Bilingual Executive Assistant",
-      "company": "JAC Recruitment",
-      "url": "https://www.linkedin.com/jobs/view/4493069170",
+      "title": "Executive assistant to director",
+      "company": "Neuraleap Group",
+      "url": "https://www.linkedin.com/jobs/view/4502911721",
       "source": "JobSpy/linkedin",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant To CEO in Kolkata",
+      "company": "Codezin Technology Solutions Private Limited",
+      "url": "https://www.linkedin.com/jobs/view/4503794954",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-18",
       "tags": []
     },
     {
@@ -1213,155 +1287,19 @@
       "tags": []
     },
     {
-      "title": "National Account Manager - Logistics & Property Management",
-      "company": "Stallion Infrastructure Services",
-      "url": "https://www.indeed.com/viewjob?jk=eaf578c6d748b722",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Harbor Group Management Company",
-      "url": "https://www.linkedin.com/jobs/view/4496983735",
+      "title": "Claims Processing Agent",
+      "company": "Allianz Services",
+      "url": "https://www.linkedin.com/jobs/view/4506186259",
       "source": "JobSpy/linkedin",
       "date": "2026-12-24",
       "tags": []
     },
     {
-      "title": "Property Manager",
-      "company": "Armco",
-      "url": "https://www.linkedin.com/jobs/view/4504950047",
+      "title": "Claims Processing Agent",
+      "company": "Nextcare",
+      "url": "https://www.linkedin.com/jobs/view/4506103001",
       "source": "JobSpy/linkedin",
       "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Mission Rock Residential, LLC",
-      "url": "https://www.linkedin.com/jobs/view/4505411926",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-22",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "LyvWell Apartments",
-      "url": "https://www.linkedin.com/jobs/view/4478257540",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-22",
-      "tags": []
-    },
-    {
-      "title": "Property Manager (CM)",
-      "company": "Levco Management",
-      "url": "https://www.linkedin.com/jobs/view/4505442995",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-22",
-      "tags": []
-    },
-    {
-      "title": "Senior Student Housing Property Manager",
-      "company": "PRIDEROCK CAPITAL MANAGEMENT, LLC",
-      "url": "https://www.linkedin.com/jobs/view/4503541728",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-22",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Apartment Management Consultants",
-      "url": "https://www.linkedin.com/jobs/view/4505441852",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-22",
-      "tags": []
-    },
-    {
-      "title": "Property Manager - Suncrest Apartments",
-      "company": "Broadstreet Properties",
-      "url": "https://www.linkedin.com/jobs/view/4504886856",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-21",
-      "tags": []
-    },
-    {
-      "title": "Property Manager - The District, Charlotte",
-      "company": "Pegasus Residential",
-      "url": "https://www.linkedin.com/jobs/view/4505106415",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-21",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Mission Rock Residential, LLC",
-      "url": "https://www.linkedin.com/jobs/view/4505101631",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-21",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Chamberlin Associates",
-      "url": "https://www.linkedin.com/jobs/view/4504529582",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-20",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "LyvWell Apartments",
-      "url": "https://www.linkedin.com/jobs/view/4503346094",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-19",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Point Real Estate Management LLC | PRM",
-      "url": "https://www.linkedin.com/jobs/view/4503903955",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-18",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "ZRS Management",
-      "url": "https://www.linkedin.com/jobs/view/4504181442",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-18",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Opus Communities LLC",
-      "url": "https://www.linkedin.com/jobs/view/4503769199",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-17",
-      "tags": []
-    },
-    {
-      "title": "Automation Engineer",
-      "company": "Amoha Recruitment Services LLC",
-      "url": "https://www.linkedin.com/jobs/view/4503855315",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "AI and Automation Engineer",
-      "company": "Blue Light Card",
-      "url": "https://www.linkedin.com/jobs/view/4487915860",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-22",
-      "tags": []
-    },
-    {
-      "title": "Senior AI Automation Specialist - Revenue Operations",
-      "company": "Wolters Kluwer",
-      "url": "https://www.linkedin.com/jobs/view/4504067865",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-21",
       "tags": []
     },
     {
@@ -1394,22 +1332,6 @@
       "url": "https://www.linkedin.com/jobs/view/4503372849",
       "source": "JobSpy/linkedin",
       "date": "2026-12-19",
-      "tags": []
-    },
-    {
-      "title": "AI Workflow Engineer",
-      "company": "St Trinity Property Group",
-      "url": "https://www.linkedin.com/jobs/view/4503390147",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-19",
-      "tags": []
-    },
-    {
-      "title": "Service Automation Engineer",
-      "company": "Colonial First State",
-      "url": "https://www.linkedin.com/jobs/view/4486808675",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-18",
       "tags": []
     }
   ]

@@ -1,7 +1,37 @@
 {
-  "generatedAt": "2026-12-24T13:24:24.068Z",
-  "count": 90,
+  "generatedAt": "2026-12-24T22:33:48.884Z",
+  "count": 91,
   "jobs": [
+    {
+      "title": "Senior People Operations Specialist",
+      "company": "Model N",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-people-operations-specialist-model-n-1139475",
+      "source": "RemoteOK",
+      "date": "2026-12-23T18:20:20+00:00",
+      "tags": [
+        "product"
+      ]
+    },
+    {
+      "title": "Sr Payroll Analyst",
+      "company": "CDW",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-payroll-analyst-cdw-1139474",
+      "source": "RemoteOK",
+      "date": "2026-12-23T18:00:21+00:00",
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "title": "Sr. Sales Commission Analyst",
+      "company": "SailPoint",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-sales-commission-analyst-sailpoint-1139473",
+      "source": "RemoteOK",
+      "date": "2026-12-23T17:40:21+00:00",
+      "tags": [
+        "programming"
+      ]
+    },
     {
       "title": "Staff Software Engineer - Backend",
       "company": "agiloft",
@@ -10,16 +40,6 @@
       "date": "2026-12-23T00:40:20+00:00",
       "tags": [
         "product"
-      ]
-    },
-    {
-      "title": "Senior Data Scientist, Marketing Analytics (copy)",
-      "company": "TTEC Digital",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-marketing-analytics-copy-ttec-digital-1139439",
-      "source": "RemoteOK",
-      "date": "2026-12-23T00:00:22+00:00",
-      "tags": [
-        "programming"
       ]
     },
     {
@@ -60,16 +80,6 @@
       "date": "2026-12-20T12:40:09+00:00",
       "tags": [
         "product"
-      ]
-    },
-    {
-      "title": "Deal Desk Senior Manager",
-      "company": "Airtable",
-      "url": "https://remoteOK.com/remote-jobs/remote-deal-desk-senior-manager-airtable-1139296",
-      "source": "RemoteOK",
-      "date": "2026-12-20T00:40:07+00:00",
-      "tags": [
-        "programming"
       ]
     },
     {
