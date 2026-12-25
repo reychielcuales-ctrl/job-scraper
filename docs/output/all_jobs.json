@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T04:57:40.923Z",
+  "generatedAt": "2026-12-25T13:13:28.607Z",
   "count": 138,
   "sources": {
-    "node": 91,
-    "jobspy": 47
+    "node": 90,
+    "jobspy": 48
   },
   "jobs": [
     {
@@ -77,13 +77,23 @@
       ]
     },
     {
-      "title": "Sales Operations & Executive Assistant",
-      "company": "Fresh Prints",
-      "url": "https://jobicy.com/jobs/171327-sales-operations-executive-assistant",
+      "title": "Senior Field Engineer",
+      "company": "Teleport",
+      "url": "https://jobicy.com/jobs/171444-senior-field-engineer",
       "source": "Jobicy",
-      "date": "2026-12-25T00:13:05+00:00",
+      "date": "2026-12-25T07:12:23+00:00",
       "tags": [
-        "Admin & Virtual Assistance"
+        "Technical Support"
+      ]
+    },
+    {
+      "title": "Enterprise Account Executive - Bay Area",
+      "company": "Teleport",
+      "url": "https://jobicy.com/jobs/171436-enterprise-account-executive-bay-area-3",
+      "source": "Jobicy",
+      "date": "2026-12-25T07:11:54+00:00",
+      "tags": [
+        "Sales"
       ]
     },
     {
@@ -571,28 +581,6 @@
       ]
     },
     {
-      "title": "Part Time Office Administrator Manufactured Housing and RV Park",
-      "company": "Investment Property Group",
-      "url": "https://jobs.workable.com/view/5o8bAz1BPtJo2BFcxkyBdx/part-time-office-administrator-manufactured-housing-and-rv-park-in-kelso-at-investment-property-group",
-      "source": "Workable",
-      "date": "2026-09-22T22:34:37.377Z",
-      "tags": [
-        "Part-time",
-        "Kelso, Washington, United States"
-      ]
-    },
-    {
-      "title": "Director of Property Operations",
-      "company": "PeakMade Real Estate",
-      "url": "https://jobs.workable.com/view/1wV8nXkKgUXA2X5hCchUxt/director-of-property-operations-in-chicago-at-peakmade-real-estate",
-      "source": "Workable",
-      "date": "2026-12-21T19:09:35.138Z",
-      "tags": [
-        "Full-time",
-        "Chicago, Illinois, United States"
-      ]
-    },
-    {
       "title": "Insurance Operations Manager (m/w/d)",
       "company": "Degura GmbH",
       "url": "https://jobs.workable.com/view/gh3itnAH1ZaC1VWz3r7s4i/hybrid-insurance-operations-manager-(m%2Fw%2Fd)-in-berlin-at-degura-gmbh",
@@ -952,73 +940,9 @@
     },
     {
       "title": "Virtual Assistant",
-      "company": "TalentHop",
-      "url": "https://www.linkedin.com/jobs/view/4504214007",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-24",
-      "tags": []
-    },
-    {
-      "title": "Virtual Executive Assistant",
-      "company": "Virtustant",
-      "url": "https://www.linkedin.com/jobs/view/4504230034",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-24",
-      "tags": []
-    },
-    {
-      "title": "Remote Administrative Assistant",
-      "company": "TalentHop",
-      "url": "https://www.linkedin.com/jobs/view/4503893586",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-24",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant | Full-Time",
-      "company": "Waverly Consulting",
-      "url": "https://www.linkedin.com/jobs/view/4505615841",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant | Full-Time",
-      "company": "Waverly Consulting",
-      "url": "https://www.linkedin.com/jobs/view/4505630097",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant (Remote)",
-      "company": "TekPioneers",
-      "url": "https://www.linkedin.com/jobs/view/4505622125",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "Renfield Systems",
-      "url": "https://www.linkedin.com/jobs/view/4505629217",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "CS Outsource",
-      "url": "https://www.linkedin.com/jobs/view/4504695232",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "CS Outsource",
-      "url": "https://www.linkedin.com/jobs/view/4504484238",
-      "source": "JobSpy/linkedin",
+      "company": "FINEX AUDIT",
+      "url": "https://www.indeed.com/viewjob?jk=a50200f031573227",
+      "source": "JobSpy/indeed",
       "date": "2026-12-22",
       "tags": []
     },
@@ -1087,17 +1011,17 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant/Program Manager",
-      "company": "Socure",
-      "url": "https://www.indeed.com/viewjob?jk=3c629c1091c787f3",
+      "title": "Senior Administrative Assistant",
+      "company": "Berkadia",
+      "url": "https://www.indeed.com/viewjob?jk=25f74517cc2da199",
       "source": "JobSpy/indeed",
       "date": "2026-12-19",
       "tags": []
     },
     {
-      "title": "Senior Administrative Assistant",
-      "company": "Berkadia",
-      "url": "https://www.indeed.com/viewjob?jk=25f74517cc2da199",
+      "title": "Executive Assistant/Program Manager",
+      "company": "Socure",
+      "url": "https://www.indeed.com/viewjob?jk=3c629c1091c787f3",
       "source": "JobSpy/indeed",
       "date": "2026-12-19",
       "tags": []
@@ -1108,6 +1032,118 @@
       "url": "https://www.indeed.com/viewjob?jk=02a6fa8f3f3131f0",
       "source": "JobSpy/indeed",
       "date": "2026-12-18",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "Nexora Dynamics Pvt. Ltd.",
+      "url": "https://www.linkedin.com/jobs/view/4504675537",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "Nepal Talent Network",
+      "url": "https://www.linkedin.com/jobs/view/4504680280",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "PZ Cussons",
+      "url": "https://www.linkedin.com/jobs/view/4504912093",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to Director",
+      "company": "Hulas Steel Industries Limited",
+      "url": "https://www.linkedin.com/jobs/view/4504685218",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to the CFO",
+      "company": "The Washington Post",
+      "url": "https://www.linkedin.com/jobs/view/4481795561",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to the Chief Executive Officer",
+      "company": "Syarah",
+      "url": "https://www.linkedin.com/jobs/view/4503486345",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Senior Executive Assistant to Chief Markets Officer",
+      "company": "agilon health",
+      "url": "https://www.linkedin.com/jobs/view/4504902994",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant | Chinese Speaker",
+      "company": "ICBC Turkey",
+      "url": "https://www.linkedin.com/jobs/view/4495496407",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Executive assistant to Director",
+      "company": "Neuraleap Group",
+      "url": "https://www.linkedin.com/jobs/view/4504662481",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "Moksha Media Group",
+      "url": "https://www.linkedin.com/jobs/view/4503176502",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-22",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to Chief Executive Officer",
+      "company": "ValuationCore",
+      "url": "https://www.linkedin.com/jobs/view/4504008771",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-21",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to Senior Leadership Team",
+      "company": "Quantum Management Services Ltd.",
+      "url": "https://www.linkedin.com/jobs/view/4504872055",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-21",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "Hillside - Alarko Tourism Group",
+      "url": "https://www.linkedin.com/jobs/view/4502857273",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-21",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to Chief Product Officer",
+      "company": "The Washington Post",
+      "url": "https://www.linkedin.com/jobs/view/4488079571",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-19",
       "tags": []
     },
     {
@@ -1151,14 +1187,6 @@
       "tags": []
     },
     {
-      "title": "Property Manager - Residential",
-      "company": "ACG Property Management LLC",
-      "url": "https://www.linkedin.com/jobs/view/4505974044",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
       "title": "Property Manager",
       "company": "Mission Rock Residential, LLC",
       "url": "https://www.linkedin.com/jobs/view/4505411926",
@@ -1178,30 +1206,6 @@
       "title": "Property Manager (CM)",
       "company": "Levco Management",
       "url": "https://www.linkedin.com/jobs/view/4505442995",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-22",
-      "tags": []
-    },
-    {
-      "title": "Senior Student Housing Property Manager",
-      "company": "PRIDEROCK CAPITAL MANAGEMENT, LLC",
-      "url": "https://www.linkedin.com/jobs/view/4503541728",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-22",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Apartment Management Consultants",
-      "url": "https://www.linkedin.com/jobs/view/4505441852",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-22",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Level 10 Management",
-      "url": "https://www.linkedin.com/jobs/view/4505937451",
       "source": "JobSpy/linkedin",
       "date": "2026-12-22",
       "tags": []
@@ -1247,14 +1251,6 @@
       "tags": []
     },
     {
-      "title": "Property Manager",
-      "company": "ZRS Management",
-      "url": "https://www.linkedin.com/jobs/view/4504181442",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-18",
-      "tags": []
-    },
-    {
       "title": "Claims Processing Agent",
       "company": "Allianz Services",
       "url": "https://www.linkedin.com/jobs/view/4506186259",
@@ -1297,7 +1293,7 @@
     {
       "title": "AI Workflow Engineer",
       "company": "St Trinity Property Group",
-      "url": "https://www.linkedin.com/jobs/view/4503372849",
+      "url": "https://www.linkedin.com/jobs/view/4503393039",
       "source": "JobSpy/linkedin",
       "date": "2026-12-19",
       "tags": []
