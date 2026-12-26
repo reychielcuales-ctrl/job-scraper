@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T12:36:11.575Z",
-  "count": 161,
+  "generatedAt": "2026-12-26T21:29:21.924Z",
+  "count": 154,
   "sources": {
-    "node": 90,
-    "jobspy": 71
+    "node": 88,
+    "jobspy": 66
   },
   "jobs": [
     {
@@ -64,26 +64,6 @@
       "date": "2026-12-21T23:00:07+00:00",
       "tags": [
         "product"
-      ]
-    },
-    {
-      "title": "Principal Analyst, Actuarial Services",
-      "company": "Reveleer",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-analyst-actuarial-services-reveleer-1139379",
-      "source": "RemoteOK",
-      "date": "2026-12-21T21:40:07+00:00",
-      "tags": [
-        "customer support"
-      ]
-    },
-    {
-      "title": "AI Agent Engineer - US Remote",
-      "company": "TRM Labs",
-      "url": "https://jobicy.com/jobs/171786-ai-agent-engineer-us-remote",
-      "source": "Jobicy",
-      "date": "2026-12-26T08:21:22+00:00",
-      "tags": [
-        "Software Engineering"
       ]
     },
     {
@@ -213,17 +193,6 @@
       "source": "We Work Remotely",
       "date": "Wed, 02 Dec 2026 16:20:22 +0000",
       "tags": []
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "Dragonfly Cares",
-      "url": "https://jobs.workable.com/view/eZfdmYWfNfjBRck4RUnZdS/remote-virtual-assistant-in-united-states-at-dragonfly-cares",
-      "source": "Workable",
-      "date": "2026-12-03T17:28:54.419Z",
-      "tags": [
-        "Other",
-        "Remote"
-      ]
     },
     {
       "title": "Virtual Assistant",
@@ -418,6 +387,17 @@
       "url": "https://jobs.workable.com/view/kCshLw1EXfiQVFLhsBtaFT/remote-virtual-assistant---houzz-pro-experience-in-united-states-at-the-boutique-coo",
       "source": "Workable",
       "date": "2026-07-31T04:17:08.151Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Houston",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/9KHrTTPUhbXUMy7ER9bEQA/remote-virtual-assistant---houston-in-houston-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-10-25T03:00:52.813Z",
       "tags": [
         "Contract",
         "Remote"
@@ -824,9 +804,9 @@
     {
       "title": "AI Workflow Analyst",
       "company": "AJAIA",
-      "url": "https://jobs.workable.com/view/9Td5MFfk3Cu9KaN1o1WWTf/remote-ai-workflow-analyst-in-pakistan-at-ajaia",
+      "url": "https://jobs.workable.com/view/9bAcQuAF2p1hrQVgwxq3JV/remote-ai-workflow-analyst-in-india-at-ajaia",
       "source": "Workable",
-      "date": "2026-06-25T14:00:17.784Z",
+      "date": "2026-06-25T14:00:17.406Z",
       "tags": [
         "Full-time",
         "Remote"
@@ -835,9 +815,9 @@
     {
       "title": "AI Workflow Analyst",
       "company": "AJAIA",
-      "url": "https://jobs.workable.com/view/9bAcQuAF2p1hrQVgwxq3JV/remote-ai-workflow-analyst-in-india-at-ajaia",
+      "url": "https://jobs.workable.com/view/9Td5MFfk3Cu9KaN1o1WWTf/remote-ai-workflow-analyst-in-pakistan-at-ajaia",
       "source": "Workable",
-      "date": "2026-06-25T14:00:17.406Z",
+      "date": "2026-06-25T14:00:17.784Z",
       "tags": [
         "Full-time",
         "Remote"
@@ -934,11 +914,11 @@
       "tags": []
     },
     {
-      "title": "Virtual Assistant",
-      "company": "FINEX AUDIT",
-      "url": "https://www.indeed.com/viewjob?jk=a50200f031573227",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-22",
+      "title": "Virtual Executive Assistant",
+      "company": "Virtustant",
+      "url": "https://www.linkedin.com/jobs/view/4504707482",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-26",
       "tags": []
     },
     {
@@ -961,14 +941,6 @@
       "title": "Virtual Assistant",
       "company": "TalentHop",
       "url": "https://www.linkedin.com/jobs/view/4504251789",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-25",
-      "tags": []
-    },
-    {
-      "title": "Virtual Executive Assistant",
-      "company": "Virtustant",
-      "url": "https://www.linkedin.com/jobs/view/4504266645",
       "source": "JobSpy/linkedin",
       "date": "2026-12-25",
       "tags": []
@@ -1070,9 +1042,9 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant - Bookkeeping Support",
-      "company": "Veta Virtual",
-      "url": "https://www.indeed.com/viewjob?jk=97bc765eeedba37a",
+      "title": "Executive Assistant to the President",
+      "company": "Power Marketing Agency",
+      "url": "https://www.indeed.com/viewjob?jk=cc04a9083c629c3a",
       "source": "JobSpy/indeed",
       "date": "2026-12-23",
       "tags": []
@@ -1086,17 +1058,9 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant to the President",
-      "company": "Power Marketing Agency",
-      "url": "https://www.indeed.com/viewjob?jk=cc04a9083c629c3a",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Administrative Assistant / Project Coordinator – Business Development",
-      "company": "On Point Market Research Group, LLC",
-      "url": "https://www.indeed.com/viewjob?jk=829729b10b22def8",
+      "title": "Executive Assistant - Bookkeeping Support",
+      "company": "Veta Virtual",
+      "url": "https://www.indeed.com/viewjob?jk=97bc765eeedba37a",
       "source": "JobSpy/indeed",
       "date": "2026-12-23",
       "tags": []
@@ -1129,14 +1093,6 @@
       "title": "Executive Assistant",
       "company": "Primerica",
       "url": "https://www.linkedin.com/jobs/view/4490738637",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-26",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant to Chief Executive Officer",
-      "company": "Schilthorn Precision Engineering Pvt. Ltd.",
-      "url": "https://www.linkedin.com/jobs/view/4504295680",
       "source": "JobSpy/linkedin",
       "date": "2026-12-26",
       "tags": []
@@ -1206,9 +1162,25 @@
       "tags": []
     },
     {
+      "title": "Executive assistant to Director",
+      "company": "Neuraleap Group",
+      "url": "https://www.linkedin.com/jobs/view/4504662481",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
       "title": "Executive Assistant",
       "company": "Moksha Media Group",
       "url": "https://www.linkedin.com/jobs/view/4503176502",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-22",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "WELL Health Technologies Corp. (TSX: WELL)",
+      "url": "https://www.linkedin.com/jobs/view/4505428273",
       "source": "JobSpy/linkedin",
       "date": "2026-12-22",
       "tags": []
@@ -1235,14 +1207,6 @@
       "url": "https://www.linkedin.com/jobs/view/4502857273",
       "source": "JobSpy/linkedin",
       "date": "2026-12-21",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant to Chief Product Officer",
-      "company": "The Washington Post",
-      "url": "https://www.linkedin.com/jobs/view/4488079571",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-19",
       "tags": []
     },
     {
@@ -1382,22 +1346,6 @@
       "tags": []
     },
     {
-      "title": "Claims Processing Agent",
-      "company": "Allianz Services",
-      "url": "https://www.linkedin.com/jobs/view/4506186259",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-24",
-      "tags": []
-    },
-    {
-      "title": "Claims Processing Agent",
-      "company": "Nextcare",
-      "url": "https://www.linkedin.com/jobs/view/4506103001",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
       "title": "AI Automation Engineer (m/w) - Agentic AI & Workflow & Automation",
       "company": "RIB Software",
       "url": "https://www.linkedin.com/jobs/view/4506390604",
@@ -1454,6 +1402,14 @@
       "tags": []
     },
     {
+      "title": "Lead AI Automation Engineer",
+      "company": "Humana",
+      "url": "https://www.indeed.com/viewjob?jk=9332f2ab399a523d",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-24",
+      "tags": []
+    },
+    {
       "title": "Enterprise Automation Engineer - Onsite Louisville, KY",
       "company": "Stock Yards Bank & Trust",
       "url": "https://www.linkedin.com/jobs/view/4494875852",
@@ -1475,22 +1431,6 @@
       "url": "https://www.linkedin.com/jobs/view/4505434486",
       "source": "JobSpy/linkedin",
       "date": "2026-12-22",
-      "tags": []
-    },
-    {
-      "title": "AI Workflow Engineer",
-      "company": "St Trinity Property Group",
-      "url": "https://www.linkedin.com/jobs/view/4503372849",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-19",
-      "tags": []
-    },
-    {
-      "title": "AI Workflow Engineer",
-      "company": "St Trinity Property Group",
-      "url": "https://www.linkedin.com/jobs/view/4503390147",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-19",
       "tags": []
     }
   ]
