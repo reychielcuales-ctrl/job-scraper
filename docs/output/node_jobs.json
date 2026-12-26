@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T22:32:54.850Z",
-  "count": 89,
+  "generatedAt": "2026-12-26T04:55:06.284Z",
+  "count": 97,
   "jobs": [
     {
       "title": "Senior People Operations Specialist",
@@ -73,13 +73,93 @@
       ]
     },
     {
-      "title": "Senior Field Engineer - UK",
+      "title": "Senior Channel Sales Manager - LATAM",
       "company": "Teleport",
-      "url": "https://jobicy.com/jobs/171517-senior-field-engineer-uk",
+      "url": "https://jobicy.com/jobs/171658-senior-channel-sales-manager-latam",
       "source": "Jobicy",
-      "date": "2026-12-25T13:16:43+00:00",
+      "date": "2026-12-25T22:20:56+00:00",
+      "tags": [
+        "Sales"
+      ]
+    },
+    {
+      "title": "Senior Technical Account Manager",
+      "company": "Teleport",
+      "url": "https://jobicy.com/jobs/171654-senior-technical-account-manager-7",
+      "source": "Jobicy",
+      "date": "2026-12-25T22:20:49+00:00",
       "tags": [
         "Technical Support"
+      ]
+    },
+    {
+      "title": "Staff Backend Engineer - Infrastructure Access - US",
+      "company": "Teleport",
+      "url": "https://jobicy.com/jobs/171649-staff-backend-engineer-infrastructure-access-us",
+      "source": "Jobicy",
+      "date": "2026-12-25T22:20:42+00:00",
+      "tags": [
+        "Software Engineering"
+      ]
+    },
+    {
+      "title": "Senior AI Engineer",
+      "company": "Paddle",
+      "url": "https://jobicy.com/jobs/171632-senior-ai-engineer-12",
+      "source": "Jobicy",
+      "date": "2026-12-25T20:21:42+00:00",
+      "tags": [
+        "Software Engineering"
+      ]
+    },
+    {
+      "title": "Staff Data Scientist",
+      "company": "Paddle",
+      "url": "https://jobicy.com/jobs/171631-staff-data-scientist-3",
+      "source": "Jobicy",
+      "date": "2026-12-25T20:21:40+00:00",
+      "tags": [
+        "Data Science & Analytics"
+      ]
+    },
+    {
+      "title": "Engineering Manager (Seller Risk)",
+      "company": "Paddle",
+      "url": "https://jobicy.com/jobs/171630-engineering-manager-seller-risk",
+      "source": "Jobicy",
+      "date": "2026-12-25T20:21:38+00:00",
+      "tags": [
+        "Software Engineering"
+      ]
+    },
+    {
+      "title": "Senior Product Manager (Seller Risk)",
+      "company": "Paddle",
+      "url": "https://jobicy.com/jobs/171629-senior-product-manager-seller-risk",
+      "source": "Jobicy",
+      "date": "2026-12-25T20:21:37+00:00",
+      "tags": [
+        "Product & Operations"
+      ]
+    },
+    {
+      "title": "Senior Account Executive, APAC",
+      "company": "Paddle",
+      "url": "https://jobicy.com/jobs/171627-senior-account-executive-apac-2",
+      "source": "Jobicy",
+      "date": "2026-12-25T20:21:10+00:00",
+      "tags": [
+        "Sales"
+      ]
+    },
+    {
+      "title": "Director of Data Science",
+      "company": "Paddle",
+      "url": "https://jobicy.com/jobs/171626-director-of-data-science-3",
+      "source": "Jobicy",
+      "date": "2026-12-25T20:21:08+00:00",
+      "tags": [
+        "Data Science & Analytics"
       ]
     },
     {
@@ -88,6 +168,14 @@
       "url": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "date": "Tue, 15 Dec 2026 12:16:51 +0000",
+      "tags": []
+    },
+    {
+      "title": "Remote - Customer Success Manager",
+      "company": "Stellar",
+      "url": "https://weworkremotely.com/remote-jobs/stellar-remote-customer-success-manager?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
+      "source": "We Work Remotely",
+      "date": "Sat, 26 Dec 2026 01:20:21 +0000",
       "tags": []
     },
     {
@@ -193,6 +281,17 @@
       "source": "We Work Remotely",
       "date": "Wed, 02 Dec 2026 16:20:22 +0000",
       "tags": []
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "Dragonfly Cares",
+      "url": "https://jobs.workable.com/view/eZfdmYWfNfjBRck4RUnZdS/remote-virtual-assistant-in-united-states-at-dragonfly-cares",
+      "source": "Workable",
+      "date": "2026-12-03T17:28:54.419Z",
+      "tags": [
+        "Other",
+        "Remote"
+      ]
     },
     {
       "title": "Virtual Assistant",
@@ -387,28 +486,6 @@
       "url": "https://jobs.workable.com/view/kCshLw1EXfiQVFLhsBtaFT/remote-virtual-assistant---houzz-pro-experience-in-united-states-at-the-boutique-coo",
       "source": "Workable",
       "date": "2026-07-31T04:17:08.151Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant - Houston",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/9KHrTTPUhbXUMy7ER9bEQA/remote-virtual-assistant---houston-in-houston-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-10-25T03:00:52.813Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/2d6upfjMnrCKVmq376bwZR/remote-virtual-assistant-in-united-states-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-10-09T18:57:23.372Z",
       "tags": [
         "Contract",
         "Remote"
