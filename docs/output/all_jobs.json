@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T12:47:30.833Z",
-  "count": 140,
+  "generatedAt": "2026-12-27T21:57:01.994Z",
+  "count": 154,
   "sources": {
     "node": 87,
-    "jobspy": 53
+    "jobspy": 67
   },
   "jobs": [
     {
@@ -493,17 +493,6 @@
       ]
     },
     {
-      "title": "Senior Property Management Surveyor",
-      "company": "Workman LLP",
-      "url": "https://jobs.workable.com/view/gWasvRivZX2HMveePxQmaz/hybrid-senior-property-management-surveyor-in-london-at-workman-llp",
-      "source": "Workable",
-      "date": "2026-12-01T14:52:41.443Z",
-      "tags": [
-        "Full-time",
-        "London, England, United Kingdom"
-      ]
-    },
-    {
       "title": "Onsite Property Manager",
       "company": "Taylor Management",
       "url": "https://jobs.workable.com/view/5L56DEB19cWnYZft6QT8t5/onsite-property-manager-in-boonton-at-taylor-management",
@@ -543,6 +532,17 @@
       "date": "2026-12-23T15:06:39.553Z",
       "tags": [
         "Remote"
+      ]
+    },
+    {
+      "title": "Senior Property Management Surveyor",
+      "company": "Workman LLP",
+      "url": "https://jobs.workable.com/view/gWasvRivZX2HMveePxQmaz/hybrid-senior-property-management-surveyor-in-london-at-workman-llp",
+      "source": "Workable",
+      "date": "2026-12-01T14:52:41.443Z",
+      "tags": [
+        "Full-time",
+        "London, England, United Kingdom"
       ]
     },
     {
@@ -906,9 +906,17 @@
     {
       "title": "Virtual Executive Assistant",
       "company": "Virtustant",
-      "url": "https://www.linkedin.com/jobs/view/4504707482",
+      "url": "https://www.linkedin.com/jobs/view/4504731927",
       "source": "JobSpy/linkedin",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "Remote Hunter",
+      "url": "https://www.linkedin.com/jobs/view/4505514862",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-27",
       "tags": []
     },
     {
@@ -952,11 +960,11 @@
       "tags": []
     },
     {
-      "title": "Virtual Assistant",
-      "company": "Remote Hunter",
-      "url": "https://www.linkedin.com/jobs/view/4504977539",
+      "title": "Virtual Assistant to CEO (Remote)",
+      "company": "Viva Talent",
+      "url": "https://www.linkedin.com/jobs/view/4506367227",
       "source": "JobSpy/linkedin",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "tags": []
     },
     {
@@ -1024,14 +1032,6 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant - Bookkeeping Support",
-      "company": "Veta Virtual",
-      "url": "https://www.indeed.com/viewjob?jk=97bc765eeedba37a",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
       "title": "Executive Assistant & Program Coordinator",
       "company": "Resmed",
       "url": "https://www.indeed.com/viewjob?jk=ec530ec0b133eccc",
@@ -1040,17 +1040,17 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant to the President",
-      "company": "Power Marketing Agency",
-      "url": "https://www.indeed.com/viewjob?jk=cc04a9083c629c3a",
+      "title": "Executive Assistant - Bookkeeping Support",
+      "company": "Veta Virtual",
+      "url": "https://www.indeed.com/viewjob?jk=97bc765eeedba37a",
       "source": "JobSpy/indeed",
       "date": "2026-12-23",
       "tags": []
     },
     {
-      "title": "Administrative Assistant / Project Coordinator – Business Development",
-      "company": "On Point Market Research Group, LLC",
-      "url": "https://www.indeed.com/viewjob?jk=829729b10b22def8",
+      "title": "Executive Assistant to the President",
+      "company": "Power Marketing Agency",
+      "url": "https://www.indeed.com/viewjob?jk=cc04a9083c629c3a",
       "source": "JobSpy/indeed",
       "date": "2026-12-23",
       "tags": []
@@ -1072,10 +1072,122 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant/Office Manager",
-      "company": "Proffessoal Wilderness Outfitters Association (PWOA)",
-      "url": "https://www.indeed.com/viewjob?jk=eb5ef1fdc918d5cd",
-      "source": "JobSpy/indeed",
+      "title": "Executive Assistant to CEO(J10062)",
+      "company": "广州南顺清洁用品有限公司",
+      "url": "https://www.linkedin.com/jobs/view/4504714744",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-27",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "Primerica",
+      "url": "https://www.linkedin.com/jobs/view/4490738637",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-26",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "Nepal Talent Network",
+      "url": "https://www.linkedin.com/jobs/view/4504680280",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "PZ Cussons",
+      "url": "https://www.linkedin.com/jobs/view/4504912093",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to Director",
+      "company": "Hulas Steel Industries Limited",
+      "url": "https://www.linkedin.com/jobs/view/4504685218",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to the CFO",
+      "company": "The Washington Post",
+      "url": "https://www.linkedin.com/jobs/view/4481795561",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to the Chief Executive Officer",
+      "company": "Syarah",
+      "url": "https://www.linkedin.com/jobs/view/4503486345",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Senior Executive Assistant to Chief Markets Officer",
+      "company": "agilon health",
+      "url": "https://www.linkedin.com/jobs/view/4504902994",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant | Chinese Speaker",
+      "company": "ICBC Turkey",
+      "url": "https://www.linkedin.com/jobs/view/4495496407",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Executive assistant to Director",
+      "company": "Neuraleap Group",
+      "url": "https://www.linkedin.com/jobs/view/4504662481",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "Moksha Media Group",
+      "url": "https://www.linkedin.com/jobs/view/4503176502",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-22",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "WELL Health Technologies Corp. (TSX: WELL)",
+      "url": "https://www.linkedin.com/jobs/view/4505428273",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-22",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to Chief Executive Officer",
+      "company": "ValuationCore",
+      "url": "https://www.linkedin.com/jobs/view/4504008771",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-21",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to Senior Leadership Team",
+      "company": "Quantum Management Services Ltd.",
+      "url": "https://www.linkedin.com/jobs/view/4504872055",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-21",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "Hillside - Alarko Tourism Group",
+      "url": "https://www.linkedin.com/jobs/view/4502857273",
+      "source": "JobSpy/linkedin",
       "date": "2026-12-21",
       "tags": []
     },
@@ -1184,6 +1296,14 @@
       "tags": []
     },
     {
+      "title": "Property Manager",
+      "company": "James Gibb residential factors",
+      "url": "https://www.linkedin.com/jobs/view/4500317376",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-22",
+      "tags": []
+    },
+    {
       "title": "Property Manager - Suncrest Apartments",
       "company": "Broadstreet Properties",
       "url": "https://www.linkedin.com/jobs/view/4504886856",
@@ -1208,14 +1328,6 @@
       "tags": []
     },
     {
-      "title": "Property Manager",
-      "company": "Chamberlin Associates",
-      "url": "https://www.linkedin.com/jobs/view/4504529582",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-20",
-      "tags": []
-    },
-    {
       "title": "Claims Processing Agent",
       "company": "Allianz Services",
       "url": "https://www.linkedin.com/jobs/view/4506186259",
@@ -1229,6 +1341,14 @@
       "url": "https://www.linkedin.com/jobs/view/4506103001",
       "source": "JobSpy/linkedin",
       "date": "2026-12-23",
+      "tags": []
+    },
+    {
+      "title": "AI & Systems Automation Specialist",
+      "company": "Stonewood Group",
+      "url": "https://www.linkedin.com/jobs/view/4500593284",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-27",
       "tags": []
     },
     {
@@ -1269,14 +1389,6 @@
       "url": "https://www.linkedin.com/jobs/view/4488886574",
       "source": "JobSpy/linkedin",
       "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "AI Automation Specialist",
-      "company": "Samako",
-      "url": "https://www.linkedin.com/jobs/view/4505175744",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-22",
       "tags": []
     },
     {
