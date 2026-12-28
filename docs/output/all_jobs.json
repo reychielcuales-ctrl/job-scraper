@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T21:57:01.994Z",
-  "count": 154,
+  "generatedAt": "2026-12-28T05:09:02.179Z",
+  "count": 145,
   "sources": {
-    "node": 87,
-    "jobspy": 67
+    "node": 88,
+    "jobspy": 57
   },
   "jobs": [
     {
@@ -54,6 +54,16 @@
       "date": "2026-12-22T01:00:07+00:00",
       "tags": [
         "product"
+      ]
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "Demandbase, Inc.",
+      "url": "https://jobicy.com/jobs/172274-executive-assistant-7",
+      "source": "Jobicy",
+      "date": "2026-12-27T21:02:05+00:00",
+      "tags": [
+        "Admin & Virtual Assistance"
       ]
     },
     {
@@ -535,14 +545,14 @@
       ]
     },
     {
-      "title": "Senior Property Management Surveyor",
-      "company": "Workman LLP",
-      "url": "https://jobs.workable.com/view/gWasvRivZX2HMveePxQmaz/hybrid-senior-property-management-surveyor-in-london-at-workman-llp",
+      "title": "Painter / Turn Technician",
+      "company": "Collective Residential",
+      "url": "https://jobs.workable.com/view/xkwvHFLvcXU8NGiofSvKGT/painter-%2F-turn-technician-in-columbia-at-collective-residential",
       "source": "Workable",
-      "date": "2026-12-01T14:52:41.443Z",
+      "date": "2026-12-22T23:26:01.644Z",
       "tags": [
         "Full-time",
-        "London, England, United Kingdom"
+        "Columbia, South Carolina, United States"
       ]
     },
     {
@@ -794,9 +804,9 @@
     {
       "title": "AI Workflow Analyst",
       "company": "AJAIA",
-      "url": "https://jobs.workable.com/view/9bAcQuAF2p1hrQVgwxq3JV/remote-ai-workflow-analyst-in-india-at-ajaia",
+      "url": "https://jobs.workable.com/view/9Td5MFfk3Cu9KaN1o1WWTf/remote-ai-workflow-analyst-in-pakistan-at-ajaia",
       "source": "Workable",
-      "date": "2026-06-25T14:00:17.406Z",
+      "date": "2026-06-25T14:00:17.784Z",
       "tags": [
         "Full-time",
         "Remote"
@@ -805,9 +815,9 @@
     {
       "title": "AI Workflow Analyst",
       "company": "AJAIA",
-      "url": "https://jobs.workable.com/view/9Td5MFfk3Cu9KaN1o1WWTf/remote-ai-workflow-analyst-in-pakistan-at-ajaia",
+      "url": "https://jobs.workable.com/view/9bAcQuAF2p1hrQVgwxq3JV/remote-ai-workflow-analyst-in-india-at-ajaia",
       "source": "Workable",
-      "date": "2026-06-25T14:00:17.784Z",
+      "date": "2026-06-25T14:00:17.406Z",
       "tags": [
         "Full-time",
         "Remote"
@@ -904,17 +914,33 @@
       "tags": []
     },
     {
-      "title": "Virtual Executive Assistant",
-      "company": "Virtustant",
-      "url": "https://www.linkedin.com/jobs/view/4504731927",
+      "title": "Virtual Executive Assistant (Remote)",
+      "company": "Ropestone Global",
+      "url": "https://www.linkedin.com/jobs/view/4506680344",
       "source": "JobSpy/linkedin",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "tags": []
     },
     {
       "title": "Virtual Assistant",
       "company": "Remote Hunter",
-      "url": "https://www.linkedin.com/jobs/view/4505514862",
+      "url": "https://www.linkedin.com/jobs/view/4505525995",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-28",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant Administrator / Data Entry Specialist",
+      "company": "Ropestone Global",
+      "url": "https://www.linkedin.com/jobs/view/4506674675",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-28",
+      "tags": []
+    },
+    {
+      "title": "Virtual Executive Assistant",
+      "company": "Virtustant",
+      "url": "https://www.linkedin.com/jobs/view/4504731927",
       "source": "JobSpy/linkedin",
       "date": "2026-12-27",
       "tags": []
@@ -960,14 +986,6 @@
       "tags": []
     },
     {
-      "title": "Virtual Assistant to CEO (Remote)",
-      "company": "Viva Talent",
-      "url": "https://www.linkedin.com/jobs/view/4506367227",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-25",
-      "tags": []
-    },
-    {
       "title": "Virtual Assistant | Full-Time",
       "company": "Waverly Consulting",
       "url": "https://www.linkedin.com/jobs/view/4505630097",
@@ -1008,14 +1026,6 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant – Accounting, Tax Administration & Project Management",
-      "company": "EMPIRE TAX PROFESSIONALS, INC",
-      "url": "https://www.indeed.com/viewjob?jk=69db494503ab17fa",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-24",
-      "tags": []
-    },
-    {
       "title": "Senior Executive Assistant to the CEO",
       "company": "Cha Law Ethics",
       "url": "https://www.indeed.com/viewjob?jk=b982cf9f22509a5a",
@@ -1043,14 +1053,6 @@
       "title": "Executive Assistant - Bookkeeping Support",
       "company": "Veta Virtual",
       "url": "https://www.indeed.com/viewjob?jk=97bc765eeedba37a",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Executive Assistant to the President",
-      "company": "Power Marketing Agency",
-      "url": "https://www.indeed.com/viewjob?jk=cc04a9083c629c3a",
       "source": "JobSpy/indeed",
       "date": "2026-12-23",
       "tags": []
@@ -1333,78 +1335,6 @@
       "url": "https://www.linkedin.com/jobs/view/4506186259",
       "source": "JobSpy/linkedin",
       "date": "2026-12-24",
-      "tags": []
-    },
-    {
-      "title": "Claims Processing Agent",
-      "company": "Nextcare",
-      "url": "https://www.linkedin.com/jobs/view/4506103001",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "AI & Systems Automation Specialist",
-      "company": "Stonewood Group",
-      "url": "https://www.linkedin.com/jobs/view/4500593284",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-27",
-      "tags": []
-    },
-    {
-      "title": "AI Automation Engineer (m/w) - Agentic AI & Workflow & Automation",
-      "company": "RIB Software",
-      "url": "https://www.linkedin.com/jobs/view/4506390604",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-26",
-      "tags": []
-    },
-    {
-      "title": "AI Automation Engineer Junior (H/F)",
-      "company": "TRIGO",
-      "url": "https://www.linkedin.com/jobs/view/4504229426",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-24",
-      "tags": []
-    },
-    {
-      "title": "AI Automation Engineer",
-      "company": "Harmattan AI",
-      "url": "https://www.linkedin.com/jobs/view/4506137210",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-24",
-      "tags": []
-    },
-    {
-      "title": "Automation Engineer",
-      "company": "Amoha Recruitment Services LLC",
-      "url": "https://www.linkedin.com/jobs/view/4503855315",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Process Automation Developer – AI & n8n (m/f/d)",
-      "company": "Flix",
-      "url": "https://www.linkedin.com/jobs/view/4488886574",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "AI and Automation Engineer",
-      "company": "Blue Light Card",
-      "url": "https://www.linkedin.com/jobs/view/4487915860",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-22",
-      "tags": []
-    },
-    {
-      "title": "Senior AI Automation Specialist - Revenue Operations",
-      "company": "Wolters Kluwer",
-      "url": "https://www.linkedin.com/jobs/view/4504067865",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-21",
       "tags": []
     },
     {
