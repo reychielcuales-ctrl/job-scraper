@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-29T23:12:25.992Z",
-  "count": 153,
+  "generatedAt": "2026-12-30T05:20:53.814Z",
+  "count": 142,
   "sources": {
     "node": 91,
-    "jobspy": 62
+    "jobspy": 51
   },
   "jobs": [
+    {
+      "title": "Analyst Relations Manager",
+      "company": "Rubrik Job Board",
+      "url": "https://remoteOK.com/remote-jobs/remote-analyst-relations-manager-rubrik-job-board-1139565",
+      "source": "RemoteOK",
+      "date": "2026-12-29T04:48:49+00:00",
+      "tags": [
+        "marketing"
+      ]
+    },
     {
       "title": "Customer Experience Manager",
       "company": "Protective Life",
@@ -62,16 +72,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441",
       "source": "RemoteOK",
       "date": "2026-12-23T00:40:20+00:00",
-      "tags": [
-        "product"
-      ]
-    },
-    {
-      "title": "Staff Software Engineer - Procurement Integrations",
-      "company": "agiloft",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
-      "source": "RemoteOK",
-      "date": "2026-12-22T01:00:07+00:00",
       "tags": [
         "product"
       ]
@@ -249,6 +249,17 @@
       ]
     },
     {
+      "title": "Virtual Assistant - Cincinnati",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/b54uKYku7f3VrCgQsrYvvL/remote-virtual-assistant---cincinnati-in-cincinnati-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:33:34.718Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
       "title": "Virtual Assistant - Memphis",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/9NoqEK8Zy8TrCcso5GEfX6/remote-virtual-assistant---memphis-in-memphis-at-the-boutique-coo",
@@ -293,17 +304,6 @@
       ]
     },
     {
-      "title": "Virtual Assistant - Cincinnati",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/b54uKYku7f3VrCgQsrYvvL/remote-virtual-assistant---cincinnati-in-cincinnati-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-08-29T17:33:34.718Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
       "title": "Virtual Assistant - Oklahoma City",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/42N8BTETAhuHRhXrZjtvjr/remote-virtual-assistant---oklahoma-city-in-oklahoma-city-at-the-boutique-coo",
@@ -315,22 +315,22 @@
       ]
     },
     {
-      "title": "Virtual Assistant - Kansas City",
+      "title": "Virtual Assistant - St. Louis",
       "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/3FpiP2cHbzEcYB8tuBYLZ7/remote-virtual-assistant---kansas-city-in-kansas-city-at-the-boutique-coo",
+      "url": "https://jobs.workable.com/view/9EJrEazp7TAr8Baat81e2d/remote-virtual-assistant---st.-louis-in-st.-louis-at-the-boutique-coo",
       "source": "Workable",
-      "date": "2026-08-29T17:39:44.724Z",
+      "date": "2026-08-29T17:36:43.081Z",
       "tags": [
         "Contract",
         "Remote"
       ]
     },
     {
-      "title": "Virtual Assistant - St. Louis",
+      "title": "Virtual Assistant - Kansas City",
       "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/9EJrEazp7TAr8Baat81e2d/remote-virtual-assistant---st.-louis-in-st.-louis-at-the-boutique-coo",
+      "url": "https://jobs.workable.com/view/3FpiP2cHbzEcYB8tuBYLZ7/remote-virtual-assistant---kansas-city-in-kansas-city-at-the-boutique-coo",
       "source": "Workable",
-      "date": "2026-08-29T17:36:43.081Z",
+      "date": "2026-08-29T17:39:44.724Z",
       "tags": [
         "Contract",
         "Remote"
@@ -941,19 +941,27 @@
       ]
     },
     {
-      "title": "Remote Administrative Assistant",
-      "company": "Brief Psychotherapy Istitute",
-      "url": "https://www.indeed.com/viewjob?jk=5e89465f03dfadf9",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-29",
-      "tags": []
-    },
-    {
       "title": "Virtual Assistant I",
       "company": "Porch Group",
       "url": "https://www.indeed.com/viewjob?jk=878b4457cc9a92e9",
       "source": "JobSpy/indeed",
       "date": "2026-12-24",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "RemoteVA",
+      "url": "https://www.linkedin.com/jobs/view/4506290525",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-30",
+      "tags": []
+    },
+    {
+      "title": "Administrative Assistant",
+      "company": "Working Quarter",
+      "url": "https://www.linkedin.com/jobs/view/4506284828",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-30",
       "tags": []
     },
     {
@@ -1037,35 +1045,19 @@
       "tags": []
     },
     {
+      "title": "Real Estate Virtual Assistant",
+      "company": "ClearDesk",
+      "url": "https://www.linkedin.com/jobs/view/4505037449",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-28",
+      "tags": []
+    },
+    {
       "title": "Virtual Assistant | Full-Time",
       "company": "Minton Resources",
       "url": "https://www.linkedin.com/jobs/view/4506341117",
       "source": "JobSpy/linkedin",
       "date": "2026-12-25",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant | Full-Time",
-      "company": "Waverly Consulting",
-      "url": "https://www.linkedin.com/jobs/view/4505630097",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant (Remote)",
-      "company": "TekPioneers",
-      "url": "https://www.linkedin.com/jobs/view/4505622125",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant (Remote)",
-      "company": "TekPioneers",
-      "url": "https://www.linkedin.com/jobs/view/4505618208",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
       "tags": []
     },
     {
@@ -1101,11 +1093,11 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant & Program Coordinator",
-      "company": "Resmed",
-      "url": "https://www.indeed.com/viewjob?jk=ec530ec0b133eccc",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-23",
+      "title": "Sr. Executive Administrative Assistant",
+      "company": "Republic Space",
+      "url": "https://www.linkedin.com/jobs/view/4505340435",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-30",
       "tags": []
     },
     {
@@ -1157,14 +1149,6 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant to CEO(J10062)",
-      "company": "广州南顺清洁用品有限公司",
-      "url": "https://www.linkedin.com/jobs/view/4504714744",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-27",
-      "tags": []
-    },
-    {
       "title": "Executive Assistant",
       "company": "Nepal Talent Network",
       "url": "https://www.linkedin.com/jobs/view/4504680280",
@@ -1213,27 +1197,11 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant - Development and Alumni",
-      "company": "University of Calgary",
-      "url": "https://www.linkedin.com/jobs/view/4503793645",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-22",
-      "tags": []
-    },
-    {
       "title": "Property Manager",
       "company": "JLL",
       "url": "https://www.indeed.com/viewjob?jk=388835ba971dc65f",
       "source": "JobSpy/indeed",
       "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Mission Rock Residential, LLC",
-      "url": "https://www.linkedin.com/jobs/view/4507310515",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-29",
       "tags": []
     },
     {
@@ -1256,14 +1224,6 @@
       "title": "Property Manager",
       "company": "Apartment Management Consultants",
       "url": "https://www.linkedin.com/jobs/view/4507300195",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-29",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Harbor Group Management Company",
-      "url": "https://www.linkedin.com/jobs/view/4498673233",
       "source": "JobSpy/linkedin",
       "date": "2026-12-29",
       "tags": []
@@ -1293,25 +1253,9 @@
       "tags": []
     },
     {
-      "title": "Property Manager",
-      "company": "Broad Management Group LLC",
-      "url": "https://www.linkedin.com/jobs/view/4506860782",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-28",
-      "tags": []
-    },
-    {
       "title": "Property Manager - Chembur",
       "company": "Salexi HR Advisory Pvt. Ltd",
       "url": "https://www.linkedin.com/jobs/view/4505519223",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-27",
-      "tags": []
-    },
-    {
-      "title": "Property Manager - Chembur",
-      "company": "Salexi HR Advisory Pvt. Ltd",
-      "url": "https://www.linkedin.com/jobs/view/4505502977",
       "source": "JobSpy/linkedin",
       "date": "2026-12-27",
       "tags": []
@@ -1336,14 +1280,6 @@
       "title": "Property Manager - Residential",
       "company": "ACG Property Management LLC",
       "url": "https://www.linkedin.com/jobs/view/4505974044",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "SPM, LLC",
-      "url": "https://www.linkedin.com/jobs/view/4482992379",
       "source": "JobSpy/linkedin",
       "date": "2026-12-23",
       "tags": []
@@ -1389,14 +1325,6 @@
       "tags": []
     },
     {
-      "title": "AI Automation Engineer",
-      "company": "Harmattan AI",
-      "url": "https://www.linkedin.com/jobs/view/4506137210",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-24",
-      "tags": []
-    },
-    {
       "title": "Automation Engineer",
       "company": "Amoha Recruitment Services LLC",
       "url": "https://www.linkedin.com/jobs/view/4503855315",
@@ -1418,22 +1346,6 @@
       "url": "https://www.indeed.com/viewjob?jk=ead49e5e9ffedb01",
       "source": "JobSpy/indeed",
       "date": "2026-12-28",
-      "tags": []
-    },
-    {
-      "title": "Automation Engineer - RPA",
-      "company": "Steer Health",
-      "url": "https://www.linkedin.com/jobs/view/4505622358",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
-      "tags": []
-    },
-    {
-      "title": "Automation Engineer - RPA",
-      "company": "Steer Health",
-      "url": "https://www.linkedin.com/jobs/view/4505615767",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-23",
       "tags": []
     }
   ]
