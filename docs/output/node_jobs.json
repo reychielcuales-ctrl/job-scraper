@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T23:36:30.667Z",
-  "count": 93,
+  "generatedAt": "2026-12-31T05:22:48.049Z",
+  "count": 92,
   "jobs": [
     {
       "title": "Analyst Relations Manager",
@@ -60,16 +60,6 @@
       "date": "2026-12-23T00:40:20+00:00",
       "tags": [
         "product"
-      ]
-    },
-    {
-      "title": "Director of Risk Operations",
-      "company": "Paddle",
-      "url": "https://jobicy.com/jobs/173519-director-of-risk-operations",
-      "source": "Jobicy",
-      "date": "2026-12-30T16:52:33+00:00",
-      "tags": [
-        "Product & Operations"
       ]
     },
     {
@@ -212,39 +202,6 @@
       ]
     },
     {
-      "title": "Virtual Assistant - Indianapolis",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/dmYXVZyHhPd3rR61mfrRbW/remote-virtual-assistant---indianapolis-in-indianapolis-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-08-29T17:40:47.149Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant - Tampa",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/9bdcs6ZPvCGop3uLFzQejY/remote-virtual-assistant---tampa-in-tampa-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-08-30T02:36:13.745Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant - Jacksonville",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/ft1jqh2TgBmovwKqAVMo27/remote-virtual-assistant---jacksonville-in-jacksonville-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-08-30T02:32:01.600Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
       "title": "Virtual Assistant - Memphis",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/9NoqEK8Zy8TrCcso5GEfX6/remote-virtual-assistant---memphis-in-memphis-at-the-boutique-coo",
@@ -267,6 +224,17 @@
       ]
     },
     {
+      "title": "Virtual Assistant - Indianapolis",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/dmYXVZyHhPd3rR61mfrRbW/remote-virtual-assistant---indianapolis-in-indianapolis-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:40:47.149Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
       "title": "Virtual Assistant - Pittsburgh",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/pdoQEXjwtpKuSufpnrBkX8/remote-virtual-assistant---pittsburgh-in-pittsburgh-at-the-boutique-coo",
@@ -283,6 +251,28 @@
       "url": "https://jobs.workable.com/view/fd9vxyPP8DW21Cksi8pStm/remote-virtual-assistant---cleveland-in-cleveland-at-the-boutique-coo",
       "source": "Workable",
       "date": "2026-08-29T17:34:37.354Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Tampa",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/9bdcs6ZPvCGop3uLFzQejY/remote-virtual-assistant---tampa-in-tampa-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-30T02:36:13.745Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Jacksonville",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/ft1jqh2TgBmovwKqAVMo27/remote-virtual-assistant---jacksonville-in-jacksonville-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-30T02:32:01.600Z",
       "tags": [
         "Contract",
         "Remote"
@@ -522,23 +512,23 @@
     {
       "title": "Head of Property Operations",
       "company": "Collective Residential",
-      "url": "https://jobs.workable.com/view/sdEctsGVciN17uZtbD7h4c/hybrid-head-of-property-operations-in-chicago-at-collective-residential",
-      "source": "Workable",
-      "date": "2026-12-30T22:02:50.783Z",
-      "tags": [
-        "Full-time",
-        "Chicago, Illinois, United States"
-      ]
-    },
-    {
-      "title": "Head of Property Operations",
-      "company": "Collective Residential",
       "url": "https://jobs.workable.com/view/ongT3Df1KDnKQgzLu8KCgT/hybrid-head-of-property-operations-in-bethesda-at-collective-residential",
       "source": "Workable",
       "date": "2026-12-30T22:02:50.392Z",
       "tags": [
         "Full-time",
         "Bethesda, Maryland, United States"
+      ]
+    },
+    {
+      "title": "Head of Property Operations",
+      "company": "Collective Residential",
+      "url": "https://jobs.workable.com/view/sdEctsGVciN17uZtbD7h4c/hybrid-head-of-property-operations-in-chicago-at-collective-residential",
+      "source": "Workable",
+      "date": "2026-12-30T22:02:50.783Z",
+      "tags": [
+        "Full-time",
+        "Chicago, Illinois, United States"
       ]
     },
     {
@@ -553,16 +543,6 @@
       ]
     },
     {
-      "title": "Property Coordinator",
-      "company": "Driven Properties",
-      "url": "https://jobs.workable.com/view/3TBGqgUdQQeirzJX88ajy3/property-coordinator-in-dubai-at-driven-properties",
-      "source": "Workable",
-      "date": "2026-12-30T06:28:35.348Z",
-      "tags": [
-        "Dubai, Dubai, United Arab Emirates"
-      ]
-    },
-    {
       "title": "Development Project Manager",
       "company": "Denton Floyd Real Estate Group",
       "url": "https://jobs.workable.com/view/dajuNYwqqymTrVVkQ3wvqY/development-project-manager-in-jeffersonville-at-denton-floyd-real-estate-group",
@@ -571,6 +551,16 @@
       "tags": [
         "Full-time",
         "Jeffersonville, Indiana, United States"
+      ]
+    },
+    {
+      "title": "Property Coordinator",
+      "company": "Driven Properties",
+      "url": "https://jobs.workable.com/view/3TBGqgUdQQeirzJX88ajy3/property-coordinator-in-dubai-at-driven-properties",
+      "source": "Workable",
+      "date": "2026-12-30T06:28:35.348Z",
+      "tags": [
+        "Dubai, Dubai, United Arab Emirates"
       ]
     },
     {
@@ -863,11 +853,22 @@
       ]
     },
     {
-      "title": "Senior Platform Owner, Automation Platforms EN 028",
+      "title": "Senior Platform Owner, Automation Platforms 028 EN",
       "company": "Export Development Canada | Exportation et développement Canada",
-      "url": "https://jobs.workable.com/view/o62GTUi2RAGvxzYygtRDGr/hybrid-senior-platform-owner%2C-automation-platforms-en-028-in-ottawa-at-export-development-canada-%7C-exportation-et-d%C3%A9veloppement-canada",
+      "url": "https://jobs.workable.com/view/o62GTUi2RAGvxzYygtRDGr/hybrid-senior-platform-owner%2C-automation-platforms-028-en-in-ottawa-at-export-development-canada-%7C-exportation-et-d%C3%A9veloppement-canada",
       "source": "Workable",
       "date": "2026-12-30T23:32:50.140Z",
+      "tags": [
+        "Full-time",
+        "Ottawa, Ontario, Canada"
+      ]
+    },
+    {
+      "title": "Senior Business Systems Analyst, Salesforce Sales Cloud 986 EN",
+      "company": "Export Development Canada | Exportation et développement Canada",
+      "url": "https://jobs.workable.com/view/2R7Lb418DkWC5je8mw6B3L/hybrid-senior-business-systems-analyst%2C-salesforce-sales-cloud-986-en-in-ottawa-at-export-development-canada-%7C-exportation-et-d%C3%A9veloppement-canada",
+      "source": "Workable",
+      "date": "2026-12-30T23:37:17.313Z",
       "tags": [
         "Full-time",
         "Ottawa, Ontario, Canada"
@@ -945,17 +946,6 @@
       "url": "https://jobs.workable.com/view/9Td5MFfk3Cu9KaN1o1WWTf/remote-ai-workflow-analyst-in-pakistan-at-ajaia",
       "source": "Workable",
       "date": "2026-06-25T14:00:17.784Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
-      "title": "AI Workflow Analyst",
-      "company": "AJAIA",
-      "url": "https://jobs.workable.com/view/7YRWkpUaL85SwvSWLwn5TE/remote-ai-workflow-analyst-in-philippines-at-ajaia",
-      "source": "Workable",
-      "date": "2026-06-25T14:00:17.039Z",
       "tags": [
         "Full-time",
         "Remote"
