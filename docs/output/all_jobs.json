@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-31T13:59:59.909Z",
-  "count": 128,
+  "generatedAt": "2026-12-31T23:14:41.895Z",
+  "count": 116,
   "sources": {
-    "node": 98,
-    "jobspy": 30
+    "node": 96,
+    "jobspy": 20
   },
   "jobs": [
+    {
+      "title": "DevOps Engineer (US Remote)",
+      "company": "Motorola Solutions",
+      "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601",
+      "source": "RemoteOK",
+      "date": "2026-12-30T17:00:04+00:00",
+      "tags": [
+        "devops"
+      ]
+    },
     {
       "title": "Analyst Relations Manager",
       "company": "Rubrik Job Board",
@@ -64,36 +74,6 @@
       "date": "2026-12-23T00:40:20+00:00",
       "tags": [
         "product"
-      ]
-    },
-    {
-      "title": "Account Manager (f/m/d)",
-      "company": "Apaleo",
-      "url": "https://jobicy.com/jobs/173721-account-manager-f-m-d-2",
-      "source": "Jobicy",
-      "date": "2026-12-31T04:56:31+00:00",
-      "tags": [
-        "Sales"
-      ]
-    },
-    {
-      "title": "Executive Assistant, Product and Marketing",
-      "company": "GitLab",
-      "url": "https://jobicy.com/jobs/173710-executive-assistant-product-and-marketing",
-      "source": "Jobicy",
-      "date": "2026-12-31T03:53:03+00:00",
-      "tags": [
-        "Admin & Virtual Assistance"
-      ]
-    },
-    {
-      "title": "Executive Assistant, Office of the CTO",
-      "company": "GitLab",
-      "url": "https://jobicy.com/jobs/173709-executive-assistant-office-of-the-cto",
-      "source": "Jobicy",
-      "date": "2026-12-31T03:52:47+00:00",
-      "tags": [
-        "Admin & Virtual Assistance"
       ]
     },
     {
@@ -533,14 +513,25 @@
       ]
     },
     {
-      "title": "Debt Collector",
-      "company": "Makowsky Ringel Greenberg, LLC",
-      "url": "https://jobs.workable.com/view/uKSR9ZxFcS3AMmH6y4FyRs/debt-collector-in-memphis-at-makowsky-ringel-greenberg%2C-llc",
+      "title": "Property Manager",
+      "company": "CYM Living LLC",
+      "url": "https://jobs.workable.com/view/2nRVJ1tYJMsFwFL61PAN3G/property-manager-in-bridgeton-at-cym-living-llc",
       "source": "Workable",
-      "date": "2021-07-28T11:39:59.000Z",
+      "date": "2026-12-31T22:08:28.235Z",
       "tags": [
         "Full-time",
-        "Memphis, Tennessee, United States"
+        "Bridgeton, Missouri, United States"
+      ]
+    },
+    {
+      "title": "Accounts Payable (AP) Specialist",
+      "company": "F&F Property Management, Inc.",
+      "url": "https://jobs.workable.com/view/tFJwYLM5bpoYooyga8636j/accounts-payable-(ap)-specialist-in-san-diego-at-f%26f-property-management%2C-inc.",
+      "source": "Workable",
+      "date": "2026-12-31T21:43:24.910Z",
+      "tags": [
+        "Full-time",
+        "San Diego, California, United States"
       ]
     },
     {
@@ -560,17 +551,6 @@
       "url": "https://jobs.workable.com/view/nsbeasmtKwH4oujkEkxbGb/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-port-louis-at-supportyourapp",
       "source": "Workable",
       "date": "2026-12-31T08:38:42.537Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
-      "company": "SupportYourApp",
-      "url": "https://jobs.workable.com/view/nUSQESc3x9URuEaSF5KknN/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-tunis-at-supportyourapp",
-      "source": "Workable",
-      "date": "2026-12-31T08:38:42.337Z",
       "tags": [
         "Contract",
         "Remote"
@@ -601,12 +581,34 @@
     {
       "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
       "company": "SupportYourApp",
+      "url": "https://jobs.workable.com/view/nUSQESc3x9URuEaSF5KknN/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-tunis-at-supportyourapp",
+      "source": "Workable",
+      "date": "2026-12-31T08:38:42.337Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
+      "company": "SupportYourApp",
       "url": "https://jobs.workable.com/view/tkHEqhEjaWoq1izCqgjKAc/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-yamoussoukro-at-supportyourapp",
       "source": "Workable",
       "date": "2026-12-31T08:38:41.683Z",
       "tags": [
         "Contract",
         "Remote"
+      ]
+    },
+    {
+      "title": "Debt Collector",
+      "company": "Makowsky Ringel Greenberg, LLC",
+      "url": "https://jobs.workable.com/view/uKSR9ZxFcS3AMmH6y4FyRs/debt-collector-in-memphis-at-makowsky-ringel-greenberg%2C-llc",
+      "source": "Workable",
+      "date": "2021-07-28T11:39:59.000Z",
+      "tags": [
+        "Full-time",
+        "Memphis, Tennessee, United States"
       ]
     },
     {
@@ -634,34 +636,12 @@
     {
       "title": "Head of Property Operations",
       "company": "Collective Residential",
-      "url": "https://jobs.workable.com/view/ongT3Df1KDnKQgzLu8KCgT/hybrid-head-of-property-operations-in-bethesda-at-collective-residential",
-      "source": "Workable",
-      "date": "2026-12-30T22:02:50.392Z",
-      "tags": [
-        "Full-time",
-        "Bethesda, Maryland, United States"
-      ]
-    },
-    {
-      "title": "Head of Property Operations",
-      "company": "Collective Residential",
       "url": "https://jobs.workable.com/view/sdEctsGVciN17uZtbD7h4c/hybrid-head-of-property-operations-in-chicago-at-collective-residential",
       "source": "Workable",
       "date": "2026-12-30T22:02:50.783Z",
       "tags": [
         "Full-time",
         "Chicago, Illinois, United States"
-      ]
-    },
-    {
-      "title": "Assistant General Manager | Luxury High-Rise Residential - Turtle Creek Area",
-      "company": "WRMC, Inc.",
-      "url": "https://jobs.workable.com/view/7vkh3d27Pb5ubihWucu5TP/assistant-general-manager-%7C-luxury-high-rise-residential---turtle-creek-area-in-dallas-at-wrmc%2C-inc.",
-      "source": "Workable",
-      "date": "2026-12-30T19:34:59.130Z",
-      "tags": [
-        "Full-time",
-        "Dallas, Texas, United States"
       ]
     },
     {
@@ -849,9 +829,9 @@
     {
       "title": "Internal AI Automation Specialist (Claude) | Remote",
       "company": "360dialog GmbH",
-      "url": "https://jobs.workable.com/view/7NfBmL5UrHCWxR9fpNM8Qz/internal-ai-automation-specialist-(claude)-%7C-remote-in-serbia-at-360dialog-gmbh",
+      "url": "https://jobs.workable.com/view/bkfA3uagx8APkwbrKQbJWt/internal-ai-automation-specialist-(claude)-%7C-remote-in-brazil-at-360dialog-gmbh",
       "source": "Workable",
-      "date": "2026-12-21T19:15:15.025Z",
+      "date": "2026-12-21T19:15:14.060Z",
       "tags": [
         "Remote"
       ]
@@ -859,9 +839,9 @@
     {
       "title": "Internal AI Automation Specialist (Claude) | Remote",
       "company": "360dialog GmbH",
-      "url": "https://jobs.workable.com/view/bkfA3uagx8APkwbrKQbJWt/internal-ai-automation-specialist-(claude)-%7C-remote-in-brazil-at-360dialog-gmbh",
+      "url": "https://jobs.workable.com/view/7NfBmL5UrHCWxR9fpNM8Qz/internal-ai-automation-specialist-(claude)-%7C-remote-in-serbia-at-360dialog-gmbh",
       "source": "Workable",
-      "date": "2026-12-21T19:15:14.060Z",
+      "date": "2026-12-21T19:15:15.025Z",
       "tags": [
         "Remote"
       ]
@@ -930,17 +910,6 @@
       "tags": [
         "Full-time",
         "New York, New York, United States"
-      ]
-    },
-    {
-      "title": "Responsible AI Consultant",
-      "company": "Accenture Greece",
-      "url": "https://jobs.workable.com/view/cm2MKTeZErRrHbFba7n45S/responsible-ai-consultant-in-athens-at-accenture-greece",
-      "source": "Workable",
-      "date": "2026-12-31T10:19:49.486Z",
-      "tags": [
-        "Full-time",
-        "Athens, Central Athens, Greece"
       ]
     },
     {
@@ -1021,6 +990,17 @@
       ]
     },
     {
+      "title": "AI Workflow Analyst",
+      "company": "AJAIA",
+      "url": "https://jobs.workable.com/view/9bAcQuAF2p1hrQVgwxq3JV/remote-ai-workflow-analyst-in-india-at-ajaia",
+      "source": "Workable",
+      "date": "2026-06-25T14:00:17.406Z",
+      "tags": [
+        "Full-time",
+        "Remote"
+      ]
+    },
+    {
       "title": "Executive Assistant to the President (Remote – Eastern Time Zone)",
       "company": "Cleanwater1",
       "url": "https://www.indeed.com/viewjob?jk=37dddb7b7072b295",
@@ -1034,6 +1014,14 @@
       "url": "https://www.indeed.com/viewjob?jk=5e89465f03dfadf9",
       "source": "JobSpy/indeed",
       "date": "2026-12-29",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant & Project Coordinator",
+      "company": "Michigan Wellbeing Therapy Clinic",
+      "url": "https://www.indeed.com/viewjob?jk=1909bbcf620536f9",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-31",
       "tags": []
     },
     {
@@ -1061,19 +1049,19 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant",
-      "company": "Havas Creative Network India",
-      "url": "https://www.linkedin.com/jobs/view/4502418903",
+      "title": "Executive Assistant - Senior Leadership Team",
+      "company": "Quantum Management Services Ltd.",
+      "url": "https://www.linkedin.com/jobs/view/4507809189",
       "source": "JobSpy/linkedin",
       "date": "2026-12-31",
       "tags": []
     },
     {
-      "title": "Sr. Executive Administrative Assistant",
-      "company": "Republic Space",
-      "url": "https://www.linkedin.com/jobs/view/4505340435",
+      "title": "Executive Assistant To The CEO",
+      "company": "Valvoline Global Operations",
+      "url": "https://www.linkedin.com/jobs/view/4483735801",
       "source": "JobSpy/linkedin",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "tags": []
     },
     {
@@ -1125,91 +1113,11 @@
       "tags": []
     },
     {
-      "title": "Property Manager",
-      "company": "Apartment Management Consultants",
-      "url": "https://www.linkedin.com/jobs/view/4507559094",
+      "title": "Workflow & AI Automation Specialist",
+      "company": "TOMRA",
+      "url": "https://www.linkedin.com/jobs/view/4498975399",
       "source": "JobSpy/linkedin",
       "date": "2026-12-31",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Morgan Properties",
-      "url": "https://www.linkedin.com/jobs/view/4500459816",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-31",
-      "tags": []
-    },
-    {
-      "title": "Property Manager (CM)",
-      "company": "Levco Management",
-      "url": "https://www.linkedin.com/jobs/view/4506548153",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-30",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Mission Rock Residential, LLC",
-      "url": "https://www.linkedin.com/jobs/view/4507310515",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-29",
-      "tags": []
-    },
-    {
-      "title": "Property Manager- West Station",
-      "company": "Cornerstone Residential",
-      "url": "https://www.linkedin.com/jobs/view/4507052899",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-29",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Kimco Realty Corporation",
-      "url": "https://www.linkedin.com/jobs/view/4446865099",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-29",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Apartment Management Consultants",
-      "url": "https://www.linkedin.com/jobs/view/4507300195",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-29",
-      "tags": []
-    },
-    {
-      "title": "Senior Property Manager - Lullwater Riverwood",
-      "company": "Pegasus Residential",
-      "url": "https://www.linkedin.com/jobs/view/4506841106",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-28",
-      "tags": []
-    },
-    {
-      "title": "Property Manager/Fort Lauderdale",
-      "company": "AKAM",
-      "url": "https://www.linkedin.com/jobs/view/4505033797",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-28",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "ZRS Management",
-      "url": "https://www.linkedin.com/jobs/view/4506854985",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-28",
-      "tags": []
-    },
-    {
-      "title": "D&T Intelligent Automation Engineer I",
-      "company": "General Mills",
-      "url": "https://www.linkedin.com/jobs/view/4482679795",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-30",
       "tags": []
     },
     {
@@ -1242,14 +1150,6 @@
       "url": "https://www.indeed.com/viewjob?jk=0b9e8023713019ca",
       "source": "JobSpy/indeed",
       "date": "2026-12-30",
-      "tags": []
-    },
-    {
-      "title": "Senior QA Automation Engineer – Playwright",
-      "company": "Triwave Solutions Inc",
-      "url": "https://www.indeed.com/viewjob?jk=ead49e5e9ffedb01",
-      "source": "JobSpy/indeed",
-      "date": "2026-12-28",
       "tags": []
     },
     {
