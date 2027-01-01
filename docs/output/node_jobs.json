@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2027-01-01T05:44:15.732Z",
-  "count": 96,
+  "generatedAt": "2027-01-01T14:38:34.171Z",
+  "count": 100,
   "jobs": [
+    {
+      "title": "Senior Product Designer",
+      "company": "Super Dispatch",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618",
+      "source": "RemoteOK",
+      "date": "2026-12-31T13:45:04+00:00",
+      "tags": [
+        "design"
+      ]
+    },
     {
       "title": "Sr. Manager, Core Operations",
       "company": "Samsara",
@@ -70,6 +80,26 @@
       "date": "2026-12-23T17:40:21+00:00",
       "tags": [
         "programming"
+      ]
+    },
+    {
+      "title": "Member Support Specialist",
+      "company": "Fruitful Ventures",
+      "url": "https://jobicy.com/jobs/174195-member-support-specialist-2",
+      "source": "Jobicy",
+      "date": "2027-01-01T10:21:58+00:00",
+      "tags": [
+        "Customer Support & Success"
+      ]
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "Ping Identity",
+      "url": "https://jobicy.com/jobs/174180-executive-assistant",
+      "source": "Jobicy",
+      "date": "2027-01-01T08:22:37+00:00",
+      "tags": [
+        "Admin & Virtual Assistance"
       ]
     },
     {
@@ -223,6 +253,28 @@
       ]
     },
     {
+      "title": "Virtual Assistant - Tampa",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/9bdcs6ZPvCGop3uLFzQejY/remote-virtual-assistant---tampa-in-tampa-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-30T02:36:13.745Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Jacksonville",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/ft1jqh2TgBmovwKqAVMo27/remote-virtual-assistant---jacksonville-in-jacksonville-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-30T02:32:01.600Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
       "title": "Virtual Assistant - Memphis",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/9NoqEK8Zy8TrCcso5GEfX6/remote-virtual-assistant---memphis-in-memphis-at-the-boutique-coo",
@@ -267,28 +319,6 @@
       ]
     },
     {
-      "title": "Virtual Assistant - Tampa",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/9bdcs6ZPvCGop3uLFzQejY/remote-virtual-assistant---tampa-in-tampa-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-08-30T02:36:13.745Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant - Jacksonville",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/ft1jqh2TgBmovwKqAVMo27/remote-virtual-assistant---jacksonville-in-jacksonville-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-08-30T02:32:01.600Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
       "title": "Virtual Assistant - Cincinnati",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/b54uKYku7f3VrCgQsrYvvL/remote-virtual-assistant---cincinnati-in-cincinnati-at-the-boutique-coo",
@@ -322,22 +352,22 @@
       ]
     },
     {
-      "title": "Virtual Assistant - San Antonio",
+      "title": "Virtual Assistant - St. Louis",
       "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/bUiozKEDrmYGKNGqBRKH55/remote-virtual-assistant---san-antonio-in-san-antonio-at-the-boutique-coo",
+      "url": "https://jobs.workable.com/view/9EJrEazp7TAr8Baat81e2d/remote-virtual-assistant---st.-louis-in-st.-louis-at-the-boutique-coo",
       "source": "Workable",
-      "date": "2026-08-29T17:32:35.030Z",
+      "date": "2026-08-29T17:36:43.081Z",
       "tags": [
         "Contract",
         "Remote"
       ]
     },
     {
-      "title": "Virtual Assistant - St. Louis",
+      "title": "Virtual Assistant - San Antonio",
       "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/9EJrEazp7TAr8Baat81e2d/remote-virtual-assistant---st.-louis-in-st.-louis-at-the-boutique-coo",
+      "url": "https://jobs.workable.com/view/bUiozKEDrmYGKNGqBRKH55/remote-virtual-assistant---san-antonio-in-san-antonio-at-the-boutique-coo",
       "source": "Workable",
-      "date": "2026-08-29T17:36:43.081Z",
+      "date": "2026-08-29T17:32:35.030Z",
       "tags": [
         "Contract",
         "Remote"
@@ -673,6 +703,17 @@
       ]
     },
     {
+      "title": "Senior Account Executive - Enterprise",
+      "company": "Leena AI",
+      "url": "https://jobs.workable.com/view/m8bq1kgb3B9KwecntKCaXF/remote-senior-account-executive---enterprise-in-united-states-at-leena-ai",
+      "source": "Workable",
+      "date": "2026-10-02T13:33:23.768Z",
+      "tags": [
+        "Full-time",
+        "Remote"
+      ]
+    },
+    {
       "title": "Associate Business Development (m/w/d)",
       "company": "Beam AI",
       "url": "https://jobs.workable.com/view/mW8UyaTcffyVgcCbWWvk9B/hybrid-associate-business-development-(m%2Fw%2Fd)-in-munich-at-beam-ai",
@@ -909,6 +950,17 @@
       ]
     },
     {
+      "title": "Senior Product Development & Brand Manager",
+      "company": "Pulse Trading Cards",
+      "url": "https://jobs.workable.com/view/4xM2pn6wzjEQaZSyWAypn5/remote-senior-product-development-%26-brand-manager-in-neptune-at-pulse-trading-cards",
+      "source": "Workable",
+      "date": "2026-10-02T14:19:33.296Z",
+      "tags": [
+        "Full-time",
+        "Remote"
+      ]
+    },
+    {
       "title": "Senior Platform Owner, Automation Platforms 028 EN",
       "company": "Export Development Canada | Exportation et développement Canada",
       "url": "https://jobs.workable.com/view/o62GTUi2RAGvxzYygtRDGr/hybrid-senior-platform-owner%2C-automation-platforms-028-en-in-ottawa-at-export-development-canada-%7C-exportation-et-d%C3%A9veloppement-canada",
@@ -983,17 +1035,6 @@
       "tags": [
         "Full-time",
         "Point Salines, Saint George, Grenada"
-      ]
-    },
-    {
-      "title": "AI Workflow Analyst",
-      "company": "AJAIA",
-      "url": "https://jobs.workable.com/view/9bAcQuAF2p1hrQVgwxq3JV/remote-ai-workflow-analyst-in-india-at-ajaia",
-      "source": "Workable",
-      "date": "2026-06-25T14:00:17.406Z",
-      "tags": [
-        "Full-time",
-        "Remote"
       ]
     }
   ]

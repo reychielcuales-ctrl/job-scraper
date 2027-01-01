@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2027-01-01T05:44:49.914Z",
-  "count": 124,
+  "generatedAt": "2027-01-01T14:39:09.762Z",
+  "count": 127,
   "sources": {
-    "node": 96,
-    "jobspy": 28
+    "node": 100,
+    "jobspy": 27
   },
   "jobs": [
+    {
+      "title": "Senior Product Designer",
+      "company": "Super Dispatch",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618",
+      "source": "RemoteOK",
+      "date": "2026-12-31T13:45:04+00:00",
+      "tags": [
+        "design"
+      ]
+    },
     {
       "title": "Sr. Manager, Core Operations",
       "company": "Samsara",
@@ -74,6 +84,26 @@
       "date": "2026-12-23T17:40:21+00:00",
       "tags": [
         "programming"
+      ]
+    },
+    {
+      "title": "Member Support Specialist",
+      "company": "Fruitful Ventures",
+      "url": "https://jobicy.com/jobs/174195-member-support-specialist-2",
+      "source": "Jobicy",
+      "date": "2027-01-01T10:21:58+00:00",
+      "tags": [
+        "Customer Support & Success"
+      ]
+    },
+    {
+      "title": "Executive Assistant",
+      "company": "Ping Identity",
+      "url": "https://jobicy.com/jobs/174180-executive-assistant",
+      "source": "Jobicy",
+      "date": "2027-01-01T08:22:37+00:00",
+      "tags": [
+        "Admin & Virtual Assistance"
       ]
     },
     {
@@ -227,6 +257,28 @@
       ]
     },
     {
+      "title": "Virtual Assistant - Tampa",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/9bdcs6ZPvCGop3uLFzQejY/remote-virtual-assistant---tampa-in-tampa-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-30T02:36:13.745Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "Virtual Assistant - Jacksonville",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/ft1jqh2TgBmovwKqAVMo27/remote-virtual-assistant---jacksonville-in-jacksonville-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-30T02:32:01.600Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
       "title": "Virtual Assistant - Memphis",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/9NoqEK8Zy8TrCcso5GEfX6/remote-virtual-assistant---memphis-in-memphis-at-the-boutique-coo",
@@ -271,28 +323,6 @@
       ]
     },
     {
-      "title": "Virtual Assistant - Tampa",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/9bdcs6ZPvCGop3uLFzQejY/remote-virtual-assistant---tampa-in-tampa-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-08-30T02:36:13.745Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "Virtual Assistant - Jacksonville",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/ft1jqh2TgBmovwKqAVMo27/remote-virtual-assistant---jacksonville-in-jacksonville-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-08-30T02:32:01.600Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
       "title": "Virtual Assistant - Cincinnati",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/b54uKYku7f3VrCgQsrYvvL/remote-virtual-assistant---cincinnati-in-cincinnati-at-the-boutique-coo",
@@ -326,22 +356,22 @@
       ]
     },
     {
-      "title": "Virtual Assistant - San Antonio",
+      "title": "Virtual Assistant - St. Louis",
       "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/bUiozKEDrmYGKNGqBRKH55/remote-virtual-assistant---san-antonio-in-san-antonio-at-the-boutique-coo",
+      "url": "https://jobs.workable.com/view/9EJrEazp7TAr8Baat81e2d/remote-virtual-assistant---st.-louis-in-st.-louis-at-the-boutique-coo",
       "source": "Workable",
-      "date": "2026-08-29T17:32:35.030Z",
+      "date": "2026-08-29T17:36:43.081Z",
       "tags": [
         "Contract",
         "Remote"
       ]
     },
     {
-      "title": "Virtual Assistant - St. Louis",
+      "title": "Virtual Assistant - San Antonio",
       "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/9EJrEazp7TAr8Baat81e2d/remote-virtual-assistant---st.-louis-in-st.-louis-at-the-boutique-coo",
+      "url": "https://jobs.workable.com/view/bUiozKEDrmYGKNGqBRKH55/remote-virtual-assistant---san-antonio-in-san-antonio-at-the-boutique-coo",
       "source": "Workable",
-      "date": "2026-08-29T17:36:43.081Z",
+      "date": "2026-08-29T17:32:35.030Z",
       "tags": [
         "Contract",
         "Remote"
@@ -677,6 +707,17 @@
       ]
     },
     {
+      "title": "Senior Account Executive - Enterprise",
+      "company": "Leena AI",
+      "url": "https://jobs.workable.com/view/m8bq1kgb3B9KwecntKCaXF/remote-senior-account-executive---enterprise-in-united-states-at-leena-ai",
+      "source": "Workable",
+      "date": "2026-10-02T13:33:23.768Z",
+      "tags": [
+        "Full-time",
+        "Remote"
+      ]
+    },
+    {
       "title": "Associate Business Development (m/w/d)",
       "company": "Beam AI",
       "url": "https://jobs.workable.com/view/mW8UyaTcffyVgcCbWWvk9B/hybrid-associate-business-development-(m%2Fw%2Fd)-in-munich-at-beam-ai",
@@ -913,6 +954,17 @@
       ]
     },
     {
+      "title": "Senior Product Development & Brand Manager",
+      "company": "Pulse Trading Cards",
+      "url": "https://jobs.workable.com/view/4xM2pn6wzjEQaZSyWAypn5/remote-senior-product-development-%26-brand-manager-in-neptune-at-pulse-trading-cards",
+      "source": "Workable",
+      "date": "2026-10-02T14:19:33.296Z",
+      "tags": [
+        "Full-time",
+        "Remote"
+      ]
+    },
+    {
       "title": "Senior Platform Owner, Automation Platforms 028 EN",
       "company": "Export Development Canada | Exportation et développement Canada",
       "url": "https://jobs.workable.com/view/o62GTUi2RAGvxzYygtRDGr/hybrid-senior-platform-owner%2C-automation-platforms-028-en-in-ottawa-at-export-development-canada-%7C-exportation-et-d%C3%A9veloppement-canada",
@@ -990,17 +1042,6 @@
       ]
     },
     {
-      "title": "AI Workflow Analyst",
-      "company": "AJAIA",
-      "url": "https://jobs.workable.com/view/9bAcQuAF2p1hrQVgwxq3JV/remote-ai-workflow-analyst-in-india-at-ajaia",
-      "source": "Workable",
-      "date": "2026-06-25T14:00:17.406Z",
-      "tags": [
-        "Full-time",
-        "Remote"
-      ]
-    },
-    {
       "title": "Executive Assistant to the President (Remote – Eastern Time Zone)",
       "company": "Cleanwater1",
       "url": "https://www.indeed.com/viewjob?jk=37dddb7b7072b295",
@@ -1013,78 +1054,6 @@
       "company": "Brief Psychotherapy Istitute",
       "url": "https://www.indeed.com/viewjob?jk=5e89465f03dfadf9",
       "source": "JobSpy/indeed",
-      "date": "2026-12-29",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant - Real Estate (POD 1)",
-      "company": "Somewhere",
-      "url": "https://www.linkedin.com/jobs/view/4500458821",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-31",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "Remote Hunter",
-      "url": "https://www.linkedin.com/jobs/view/4506748175",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-31",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "RemoteVA",
-      "url": "https://www.linkedin.com/jobs/view/4506290525",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-30",
-      "tags": []
-    },
-    {
-      "title": "Virtual Executive Assistant (Remote)",
-      "company": "Skypark Solutions",
-      "url": "https://www.linkedin.com/jobs/view/4507340680",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-30",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "Skypark Solutions",
-      "url": "https://www.linkedin.com/jobs/view/4507338880",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-30",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant for Advertising Agency (Full-Time, Remote)",
-      "company": "Marketing Investments Enterprise",
-      "url": "https://www.linkedin.com/jobs/view/4505702354",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-30",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant",
-      "company": "TalentHop",
-      "url": "https://www.linkedin.com/jobs/view/4505071648",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-29",
-      "tags": []
-    },
-    {
-      "title": "Remote Administrative Assistant",
-      "company": "TalentHop",
-      "url": "https://www.linkedin.com/jobs/view/4505060963",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-29",
-      "tags": []
-    },
-    {
-      "title": "Virtual Assistant - Support Top-Tier Entrepreneurs",
-      "company": "RAY AI",
-      "url": "https://www.linkedin.com/jobs/view/4507026112",
-      "source": "JobSpy/linkedin",
       "date": "2026-12-29",
       "tags": []
     },
@@ -1121,6 +1090,78 @@
       "tags": []
     },
     {
+      "title": "Executive Assistant",
+      "company": "CPB Contractors",
+      "url": "https://www.linkedin.com/jobs/view/4499115356",
+      "source": "JobSpy/linkedin",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to the Chief Operating Officer, BCCH and SHHCC",
+      "company": "Sanya’k̓ula",
+      "url": "https://www.linkedin.com/jobs/view/4506762692",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-31",
+      "tags": []
+    },
+    {
+      "title": "Senior Executive Assistant to President",
+      "company": "agilon health",
+      "url": "https://www.linkedin.com/jobs/view/4506589911",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-31",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant - Senior Leadership Team",
+      "company": "Quantum Management Services Ltd.",
+      "url": "https://www.linkedin.com/jobs/view/4507809189",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-31",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to the ELT",
+      "company": "CPB Contractors",
+      "url": "https://www.linkedin.com/jobs/view/4499494448",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-29",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to the Chief Executive Officer",
+      "company": "Syarah",
+      "url": "https://www.linkedin.com/jobs/view/4503486345",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-29",
+      "tags": []
+    },
+    {
+      "title": "Executive Administrative Assistant",
+      "company": "Lenovo",
+      "url": "https://www.linkedin.com/jobs/view/4498675869",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-29",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to CEO (m/f/x)",
+      "company": "Skeleton Technologies",
+      "url": "https://www.linkedin.com/jobs/view/4507030298",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-29",
+      "tags": []
+    },
+    {
+      "title": "Property Manager (Residential)",
+      "company": "SmartCentres REIT",
+      "url": "https://www.linkedin.com/jobs/view/4446925202",
+      "source": "JobSpy/linkedin",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
       "title": "Property Manager (CM)",
       "company": "Levco Management",
       "url": "https://www.linkedin.com/jobs/view/4506736116",
@@ -1132,14 +1173,6 @@
       "title": "Property Manager",
       "company": "Apartment Management Consultants",
       "url": "https://www.linkedin.com/jobs/view/4507559094",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-31",
-      "tags": []
-    },
-    {
-      "title": "Property Manager",
-      "company": "Morgan Properties",
-      "url": "https://www.linkedin.com/jobs/view/4500459816",
       "source": "JobSpy/linkedin",
       "date": "2026-12-31",
       "tags": []
