@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-31T23:14:09.176Z",
+  "generatedAt": "2027-01-01T05:44:15.732Z",
   "count": 96,
   "jobs": [
+    {
+      "title": "Sr. Manager, Core Operations",
+      "company": "Samsara",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615",
+      "source": "RemoteOK",
+      "date": "2026-12-31T05:32:09+00:00",
+      "tags": [
+        "exec"
+      ]
+    },
     {
       "title": "DevOps Engineer (US Remote)",
       "company": "Motorola Solutions",
@@ -60,16 +70,6 @@
       "date": "2026-12-23T17:40:21+00:00",
       "tags": [
         "programming"
-      ]
-    },
-    {
-      "title": "Staff Software Engineer - Backend",
-      "company": "agiloft",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441",
-      "source": "RemoteOK",
-      "date": "2026-12-23T00:40:20+00:00",
-      "tags": [
-        "product"
       ]
     },
     {
@@ -555,6 +555,17 @@
     {
       "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
       "company": "SupportYourApp",
+      "url": "https://jobs.workable.com/view/nUSQESc3x9URuEaSF5KknN/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-tunis-at-supportyourapp",
+      "source": "Workable",
+      "date": "2026-12-31T08:38:42.337Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
+      "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
+      "company": "SupportYourApp",
       "url": "https://jobs.workable.com/view/qWnH1W1jXRLZZ2Zbi8HKpu/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-algiers-province-at-supportyourapp",
       "source": "Workable",
       "date": "2026-12-31T08:38:41.997Z",
@@ -569,17 +580,6 @@
       "url": "https://jobs.workable.com/view/2irda7eigp8Fddf7hq5RcT/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-tangier-at-supportyourapp",
       "source": "Workable",
       "date": "2026-12-31T08:38:41.889Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
-      "company": "SupportYourApp",
-      "url": "https://jobs.workable.com/view/nUSQESc3x9URuEaSF5KknN/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-tunis-at-supportyourapp",
-      "source": "Workable",
-      "date": "2026-12-31T08:38:42.337Z",
       "tags": [
         "Contract",
         "Remote"
@@ -632,12 +632,12 @@
     {
       "title": "Head of Property Operations",
       "company": "Collective Residential",
-      "url": "https://jobs.workable.com/view/sdEctsGVciN17uZtbD7h4c/hybrid-head-of-property-operations-in-chicago-at-collective-residential",
+      "url": "https://jobs.workable.com/view/ongT3Df1KDnKQgzLu8KCgT/hybrid-head-of-property-operations-in-bethesda-at-collective-residential",
       "source": "Workable",
-      "date": "2026-12-30T22:02:50.783Z",
+      "date": "2026-12-30T22:02:50.392Z",
       "tags": [
         "Full-time",
-        "Chicago, Illinois, United States"
+        "Bethesda, Maryland, United States"
       ]
     },
     {
@@ -805,6 +805,16 @@
     {
       "title": "Internal AI Automation Specialist (Claude) | Remote",
       "company": "360dialog GmbH",
+      "url": "https://jobs.workable.com/view/7NfBmL5UrHCWxR9fpNM8Qz/internal-ai-automation-specialist-(claude)-%7C-remote-in-serbia-at-360dialog-gmbh",
+      "source": "Workable",
+      "date": "2026-12-21T19:15:15.025Z",
+      "tags": [
+        "Remote"
+      ]
+    },
+    {
+      "title": "Internal AI Automation Specialist (Claude) | Remote",
+      "company": "360dialog GmbH",
       "url": "https://jobs.workable.com/view/ahaMkNvV7Dia9osHvmzavZ/internal-ai-automation-specialist-(claude)-%7C-remote-in-portugal-at-360dialog-gmbh",
       "source": "Workable",
       "date": "2026-12-21T19:15:14.767Z",
@@ -828,16 +838,6 @@
       "url": "https://jobs.workable.com/view/bkfA3uagx8APkwbrKQbJWt/internal-ai-automation-specialist-(claude)-%7C-remote-in-brazil-at-360dialog-gmbh",
       "source": "Workable",
       "date": "2026-12-21T19:15:14.060Z",
-      "tags": [
-        "Remote"
-      ]
-    },
-    {
-      "title": "Internal AI Automation Specialist (Claude) | Remote",
-      "company": "360dialog GmbH",
-      "url": "https://jobs.workable.com/view/7NfBmL5UrHCWxR9fpNM8Qz/internal-ai-automation-specialist-(claude)-%7C-remote-in-serbia-at-360dialog-gmbh",
-      "source": "Workable",
-      "date": "2026-12-21T19:15:15.025Z",
       "tags": [
         "Remote"
       ]
