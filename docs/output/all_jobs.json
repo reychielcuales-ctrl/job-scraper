@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-02T05:10:55.769Z",
-  "count": 113,
+  "generatedAt": "2027-01-02T13:11:32.005Z",
+  "count": 120,
   "sources": {
-    "node": 99,
-    "jobspy": 14
+    "node": 97,
+    "jobspy": 23
   },
   "jobs": [
     {
@@ -94,16 +94,6 @@
       "date": "2026-12-23T17:40:21+00:00",
       "tags": [
         "programming"
-      ]
-    },
-    {
-      "title": "Director of Multifamily Partnerships",
-      "company": "Lemonade",
-      "url": "https://jobicy.com/jobs/174451-director-of-multifamily-partnerships-3",
-      "source": "Jobicy",
-      "date": "2027-01-02T00:07:55+00:00",
-      "tags": [
-        "Business Development"
       ]
     },
     {
@@ -271,6 +261,17 @@
       ]
     },
     {
+      "title": "Virtual Assistant - Cincinnati",
+      "company": "The Boutique COO",
+      "url": "https://jobs.workable.com/view/b54uKYku7f3VrCgQsrYvvL/remote-virtual-assistant---cincinnati-in-cincinnati-at-the-boutique-coo",
+      "source": "Workable",
+      "date": "2026-08-29T17:33:34.718Z",
+      "tags": [
+        "Contract",
+        "Remote"
+      ]
+    },
+    {
       "title": "Virtual Assistant - Memphis",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/9NoqEK8Zy8TrCcso5GEfX6/remote-virtual-assistant---memphis-in-memphis-at-the-boutique-coo",
@@ -315,17 +316,6 @@
       ]
     },
     {
-      "title": "Virtual Assistant - Cincinnati",
-      "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/b54uKYku7f3VrCgQsrYvvL/remote-virtual-assistant---cincinnati-in-cincinnati-at-the-boutique-coo",
-      "source": "Workable",
-      "date": "2026-08-29T17:33:34.718Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
       "title": "Virtual Assistant - Oklahoma City",
       "company": "The Boutique COO",
       "url": "https://jobs.workable.com/view/42N8BTETAhuHRhXrZjtvjr/remote-virtual-assistant---oklahoma-city-in-oklahoma-city-at-the-boutique-coo",
@@ -337,22 +327,22 @@
       ]
     },
     {
-      "title": "Virtual Assistant - Kansas City",
+      "title": "Virtual Assistant - St. Louis",
       "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/3FpiP2cHbzEcYB8tuBYLZ7/remote-virtual-assistant---kansas-city-in-kansas-city-at-the-boutique-coo",
+      "url": "https://jobs.workable.com/view/9EJrEazp7TAr8Baat81e2d/remote-virtual-assistant---st.-louis-in-st.-louis-at-the-boutique-coo",
       "source": "Workable",
-      "date": "2026-08-29T17:39:44.724Z",
+      "date": "2026-08-29T17:36:43.081Z",
       "tags": [
         "Contract",
         "Remote"
       ]
     },
     {
-      "title": "Virtual Assistant - St. Louis",
+      "title": "Virtual Assistant - Kansas City",
       "company": "The Boutique COO",
-      "url": "https://jobs.workable.com/view/9EJrEazp7TAr8Baat81e2d/remote-virtual-assistant---st.-louis-in-st.-louis-at-the-boutique-coo",
+      "url": "https://jobs.workable.com/view/3FpiP2cHbzEcYB8tuBYLZ7/remote-virtual-assistant---kansas-city-in-kansas-city-at-the-boutique-coo",
       "source": "Workable",
-      "date": "2026-08-29T17:36:43.081Z",
+      "date": "2026-08-29T17:39:44.724Z",
       "tags": [
         "Contract",
         "Remote"
@@ -557,72 +547,6 @@
       ]
     },
     {
-      "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
-      "company": "SupportYourApp",
-      "url": "https://jobs.workable.com/view/qqDJhA4mdKhoCFJXgbiK6W/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-antananarivo-at-supportyourapp",
-      "source": "Workable",
-      "date": "2026-12-31T08:38:42.204Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
-      "company": "SupportYourApp",
-      "url": "https://jobs.workable.com/view/nsbeasmtKwH4oujkEkxbGb/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-port-louis-at-supportyourapp",
-      "source": "Workable",
-      "date": "2026-12-31T08:38:42.537Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
-      "company": "SupportYourApp",
-      "url": "https://jobs.workable.com/view/nUSQESc3x9URuEaSF5KknN/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-tunis-at-supportyourapp",
-      "source": "Workable",
-      "date": "2026-12-31T08:38:42.337Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
-      "company": "SupportYourApp",
-      "url": "https://jobs.workable.com/view/qWnH1W1jXRLZZ2Zbi8HKpu/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-algiers-province-at-supportyourapp",
-      "source": "Workable",
-      "date": "2026-12-31T08:38:41.997Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
-      "company": "SupportYourApp",
-      "url": "https://jobs.workable.com/view/2irda7eigp8Fddf7hq5RcT/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-tangier-at-supportyourapp",
-      "source": "Workable",
-      "date": "2026-12-31T08:38:41.889Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
-      "title": "(fluent English & French) Customer Support Consultant, hospitality (Remote)",
-      "company": "SupportYourApp",
-      "url": "https://jobs.workable.com/view/tkHEqhEjaWoq1izCqgjKAc/(fluent-english-%26-french)-customer-support-consultant%2C-hospitality-(remote)-in-yamoussoukro-at-supportyourapp",
-      "source": "Workable",
-      "date": "2026-12-31T08:38:41.683Z",
-      "tags": [
-        "Contract",
-        "Remote"
-      ]
-    },
-    {
       "title": "Debt Collector",
       "company": "Makowsky Ringel Greenberg, LLC",
       "url": "https://jobs.workable.com/view/uKSR9ZxFcS3AMmH6y4FyRs/debt-collector-in-memphis-at-makowsky-ringel-greenberg%2C-llc",
@@ -645,6 +569,28 @@
       ]
     },
     {
+      "title": "Head of Property Operations",
+      "company": "Collective Residential",
+      "url": "https://jobs.workable.com/view/ongT3Df1KDnKQgzLu8KCgT/hybrid-head-of-property-operations-in-bethesda-at-collective-residential",
+      "source": "Workable",
+      "date": "2026-12-30T22:02:50.392Z",
+      "tags": [
+        "Full-time",
+        "Bethesda, Maryland, United States"
+      ]
+    },
+    {
+      "title": "Head of Property Operations",
+      "company": "Collective Residential",
+      "url": "https://jobs.workable.com/view/sdEctsGVciN17uZtbD7h4c/hybrid-head-of-property-operations-in-chicago-at-collective-residential",
+      "source": "Workable",
+      "date": "2026-12-30T22:02:50.783Z",
+      "tags": [
+        "Full-time",
+        "Chicago, Illinois, United States"
+      ]
+    },
+    {
       "title": "Property Manager",
       "company": "CommonPlace",
       "url": "https://jobs.workable.com/view/chM4LWj8SKNJqxXq1e97va/property-manager-in-raleigh-at-commonplace",
@@ -656,14 +602,46 @@
       ]
     },
     {
-      "title": "Head of Property Operations",
-      "company": "Collective Residential",
-      "url": "https://jobs.workable.com/view/ongT3Df1KDnKQgzLu8KCgT/hybrid-head-of-property-operations-in-bethesda-at-collective-residential",
+      "title": "Assistant General Manager | Luxury High-Rise Residential - Turtle Creek Area",
+      "company": "WRMC, Inc.",
+      "url": "https://jobs.workable.com/view/7vkh3d27Pb5ubihWucu5TP/assistant-general-manager-%7C-luxury-high-rise-residential---turtle-creek-area-in-dallas-at-wrmc%2C-inc.",
       "source": "Workable",
-      "date": "2026-12-30T22:02:50.392Z",
+      "date": "2026-12-30T19:34:59.130Z",
       "tags": [
         "Full-time",
-        "Bethesda, Maryland, United States"
+        "Dallas, Texas, United States"
+      ]
+    },
+    {
+      "title": "Development Project Manager",
+      "company": "Denton Floyd Real Estate Group",
+      "url": "https://jobs.workable.com/view/dajuNYwqqymTrVVkQ3wvqY/development-project-manager-in-jeffersonville-at-denton-floyd-real-estate-group",
+      "source": "Workable",
+      "date": "2026-09-30T18:14:38.018Z",
+      "tags": [
+        "Full-time",
+        "Jeffersonville, Indiana, United States"
+      ]
+    },
+    {
+      "title": "Property Coordinator",
+      "company": "Driven Properties",
+      "url": "https://jobs.workable.com/view/3TBGqgUdQQeirzJX88ajy3/property-coordinator-in-dubai-at-driven-properties",
+      "source": "Workable",
+      "date": "2026-12-30T06:28:35.348Z",
+      "tags": [
+        "Dubai, Dubai, United Arab Emirates"
+      ]
+    },
+    {
+      "title": "Operations Manager",
+      "company": "Legacy Inc.",
+      "url": "https://jobs.workable.com/view/1MfQrE1A7RisCzNxTu3LjQ/operations-manager-in-wyndmoor-at-legacy-inc.",
+      "source": "Workable",
+      "date": "2026-12-29T19:38:42.393Z",
+      "tags": [
+        "Full-time",
+        "Wyndmoor, Pennsylvania, United States"
       ]
     },
     {
@@ -842,16 +820,6 @@
     {
       "title": "Internal AI Automation Specialist (Claude) | Remote",
       "company": "360dialog GmbH",
-      "url": "https://jobs.workable.com/view/7NfBmL5UrHCWxR9fpNM8Qz/internal-ai-automation-specialist-(claude)-%7C-remote-in-serbia-at-360dialog-gmbh",
-      "source": "Workable",
-      "date": "2026-12-21T19:15:15.025Z",
-      "tags": [
-        "Remote"
-      ]
-    },
-    {
-      "title": "Internal AI Automation Specialist (Claude) | Remote",
-      "company": "360dialog GmbH",
       "url": "https://jobs.workable.com/view/ahaMkNvV7Dia9osHvmzavZ/internal-ai-automation-specialist-(claude)-%7C-remote-in-portugal-at-360dialog-gmbh",
       "source": "Workable",
       "date": "2026-12-21T19:15:14.767Z",
@@ -865,6 +833,16 @@
       "url": "https://jobs.workable.com/view/n5zKhA66GS8UqKFzRihyre/internal-ai-automation-specialist-(claude)-%7C-remote-in-spain-at-360dialog-gmbh",
       "source": "Workable",
       "date": "2026-12-21T19:15:14.494Z",
+      "tags": [
+        "Remote"
+      ]
+    },
+    {
+      "title": "Internal AI Automation Specialist (Claude) | Remote",
+      "company": "360dialog GmbH",
+      "url": "https://jobs.workable.com/view/7NfBmL5UrHCWxR9fpNM8Qz/internal-ai-automation-specialist-(claude)-%7C-remote-in-serbia-at-360dialog-gmbh",
+      "source": "Workable",
+      "date": "2026-12-21T19:15:15.025Z",
       "tags": [
         "Remote"
       ]
@@ -1003,9 +981,9 @@
     {
       "title": "(Senior) Operations Manager (m/f/x)",
       "company": "Cara Care",
-      "url": "https://jobs.workable.com/view/xkRuuXxYKo9mxU7TgJUJ1r/remote-(senior)-operations-manager-(m%2Ff%2Fx)-in-germany-at-cara-care",
+      "url": "https://jobs.workable.com/view/fSS5RStGpwNWK4eWFknWEP/remote-(senior)-operations-manager-(m%2Ff%2Fx)-in-berlin-at-cara-care",
       "source": "Workable",
-      "date": "2026-12-28T17:20:25.944Z",
+      "date": "2026-12-28T17:20:25.639Z",
       "tags": [
         "Full-time",
         "Remote"
@@ -1014,9 +992,9 @@
     {
       "title": "(Senior) Operations Manager (m/f/x)",
       "company": "Cara Care",
-      "url": "https://jobs.workable.com/view/fSS5RStGpwNWK4eWFknWEP/remote-(senior)-operations-manager-(m%2Ff%2Fx)-in-berlin-at-cara-care",
+      "url": "https://jobs.workable.com/view/xkRuuXxYKo9mxU7TgJUJ1r/remote-(senior)-operations-manager-(m%2Ff%2Fx)-in-germany-at-cara-care",
       "source": "Workable",
-      "date": "2026-12-28T17:20:25.639Z",
+      "date": "2026-12-28T17:20:25.944Z",
       "tags": [
         "Full-time",
         "Remote"
@@ -1039,6 +1017,78 @@
       "url": "https://www.indeed.com/viewjob?jk=37dddb7b7072b295",
       "source": "JobSpy/indeed",
       "date": "2026-12-31",
+      "tags": []
+    },
+    {
+      "title": "Remote Administrative Assistant",
+      "company": "Brief Psychotherapy Istitute",
+      "url": "https://www.indeed.com/viewjob?jk=5e89465f03dfadf9",
+      "source": "JobSpy/indeed",
+      "date": "2026-12-29",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "Remote Hunter",
+      "url": "https://www.linkedin.com/jobs/view/4506783901",
+      "source": "JobSpy/linkedin",
+      "date": "2027-01-01",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant - Real Estate (POD 1)",
+      "company": "Somewhere",
+      "url": "https://www.linkedin.com/jobs/view/4500458821",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-31",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "RemoteVA",
+      "url": "https://www.linkedin.com/jobs/view/4506290525",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-30",
+      "tags": []
+    },
+    {
+      "title": "Virtual Executive Assistant (Remote)",
+      "company": "Skypark Solutions",
+      "url": "https://www.linkedin.com/jobs/view/4507340680",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-30",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "Skypark Solutions",
+      "url": "https://www.linkedin.com/jobs/view/4507338880",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-30",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant",
+      "company": "TalentHop",
+      "url": "https://www.linkedin.com/jobs/view/4505071648",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-29",
+      "tags": []
+    },
+    {
+      "title": "Remote Administrative Assistant",
+      "company": "TalentHop",
+      "url": "https://www.linkedin.com/jobs/view/4505060963",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-29",
+      "tags": []
+    },
+    {
+      "title": "Virtual Assistant - Support Top-Tier Entrepreneurs",
+      "company": "RAY AI",
+      "url": "https://www.linkedin.com/jobs/view/4507026112",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-29",
       "tags": []
     },
     {
@@ -1106,14 +1156,6 @@
       "tags": []
     },
     {
-      "title": "Executive Assistant to the CEO",
-      "company": "TeamSec",
-      "url": "https://www.linkedin.com/jobs/view/4505722866",
-      "source": "JobSpy/linkedin",
-      "date": "2026-12-31",
-      "tags": []
-    },
-    {
       "title": "Executive Assistant to the ELT",
       "company": "CPB Contractors",
       "url": "https://www.linkedin.com/jobs/view/4499494448",
@@ -1133,6 +1175,14 @@
       "title": "Executive Administrative Assistant",
       "company": "Lenovo",
       "url": "https://www.linkedin.com/jobs/view/4498675869",
+      "source": "JobSpy/linkedin",
+      "date": "2026-12-29",
+      "tags": []
+    },
+    {
+      "title": "Executive Assistant to CEO (m/f/x)",
+      "company": "Skeleton Technologies",
+      "url": "https://www.linkedin.com/jobs/view/4507030298",
       "source": "JobSpy/linkedin",
       "date": "2026-12-29",
       "tags": []
